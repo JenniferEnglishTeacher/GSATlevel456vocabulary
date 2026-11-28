@@ -278,9 +278,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit88 verbal – virtual
 - [x] ca-unit89 visible – vocal
 - [x] ca-unit90 voluntary – whatsoever
-- [ ] ca-unit91 wicked – youthful
-- [ ] ca-unit92 sharp – heavy
-- [ ] ca-unit93 rich – flat
+- [x] ca-unit91 wicked – youthful
+- [x] ca-unit92 sharp – heavy
+- [x] ca-unit93 rich – flat
 - [ ] ca-unit94 fine – thick
 - [ ] ca-unit95 hard – cold
 - [ ] ca-unit96 warm – dark
