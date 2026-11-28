@@ -293,9 +293,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit103 common – certain
 - [x] ca-unit104 single – mean
 - [x] ca-unit105 cheap – sick
-- [ ] ca-unit106 blue – white
-- [ ] ca-unit107 grey – cool
-- [ ] ca-unit108 big – short
+- [x] ca-unit106 blue – white
+- [x] ca-unit107 grey – cool
+- [x] ca-unit108 big – short
 - [ ] ca-unit109 hard-and-fast – due
 - [ ] ca-unit110 liable – inclined
 - [ ] ca-unit111 obliged – willing
