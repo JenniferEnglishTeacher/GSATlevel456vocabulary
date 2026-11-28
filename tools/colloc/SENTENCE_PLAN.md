@@ -284,9 +284,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit94 fine – thick
 - [x] ca-unit95 hard – cold
 - [x] ca-unit96 warm – dark
-- [ ] ca-unit97 bright – deep
-- [ ] ca-unit98 broad – free
-- [ ] ca-unit99 full – clear
+- [x] ca-unit97 bright – deep
+- [x] ca-unit98 broad – free
+- [x] ca-unit99 full – clear
 - [ ] ca-unit100 fair – strong
 - [ ] ca-unit101 weak – late
 - [ ] ca-unit102 early – wrong
