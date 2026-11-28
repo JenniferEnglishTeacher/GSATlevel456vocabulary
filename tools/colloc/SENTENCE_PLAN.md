@@ -290,9 +290,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit100 fair – strong
 - [x] ca-unit101 weak – late
 - [x] ca-unit102 early – wrong
-- [ ] ca-unit103 common – certain
-- [ ] ca-unit104 single – mean
-- [ ] ca-unit105 cheap – sick
+- [x] ca-unit103 common – certain
+- [x] ca-unit104 single – mean
+- [x] ca-unit105 cheap – sick
 - [ ] ca-unit106 blue – white
 - [ ] ca-unit107 grey – cool
 - [ ] ca-unit108 big – short
