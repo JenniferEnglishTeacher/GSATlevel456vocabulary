@@ -281,9 +281,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit91 wicked – youthful
 - [x] ca-unit92 sharp – heavy
 - [x] ca-unit93 rich – flat
-- [ ] ca-unit94 fine – thick
-- [ ] ca-unit95 hard – cold
-- [ ] ca-unit96 warm – dark
+- [x] ca-unit94 fine – thick
+- [x] ca-unit95 hard – cold
+- [x] ca-unit96 warm – dark
 - [ ] ca-unit97 bright – deep
 - [ ] ca-unit98 broad – free
 - [ ] ca-unit99 full – clear
