@@ -328,9 +328,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit22 fatally – firmly
 - [x] cd-unit23 first – forever
 - [x] cd-unit24 formally – freely
-- [ ] cd-unit25 frequently – furthermore
-- [ ] cd-unit26 generally – good
-- [ ] cd-unit27 gracefully – habitually
+- [x] cd-unit25 frequently – furthermore
+- [x] cd-unit26 generally – good
+- [x] cd-unit27 gracefully – habitually
 - [ ] cd-unit28 half – harshly
 - [ ] cd-unit29 hastily – highly
 - [ ] cd-unit30 historically – hugely
