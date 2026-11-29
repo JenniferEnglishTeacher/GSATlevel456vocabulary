@@ -307,9 +307,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit1 aboard – accurately
 - [x] cd-unit2 actively – ahead
 - [x] cd-unit3 alike – alternately
-- [ ] cd-unit4 alternatively – apparently
-- [ ] cd-unit5 appropriately – awfully
-- [ ] cd-unit6 awkwardly – barely
+- [x] cd-unit4 alternatively – apparently
+- [x] cd-unit5 appropriately – awfully
+- [x] cd-unit6 awkwardly – barely
 - [ ] cd-unit7 basically – boldly
 - [ ] cd-unit8 briefly – cautiously
 - [ ] cd-unit9 certainly – clinically
