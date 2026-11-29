@@ -334,9 +334,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit28 half – harshly
 - [x] cd-unit29 hastily – highly
 - [x] cd-unit30 historically – hugely
-- [ ] cd-unit31 ideally – increasingly
-- [ ] cd-unit32 incredibly – informally
-- [ ] cd-unit33 initially – intimately
+- [x] cd-unit31 ideally – increasingly
+- [x] cd-unit32 incredibly – informally
+- [x] cd-unit33 initially – intimately
 - [ ] cd-unit34 invariably – justly
 - [ ] cd-unit35 keenly – least
 - [ ] cd-unit36 legally – likewise
