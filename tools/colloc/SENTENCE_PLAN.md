@@ -296,9 +296,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] ca-unit106 blue – white
 - [x] ca-unit107 grey – cool
 - [x] ca-unit108 big – short
-- [ ] ca-unit109 hard-and-fast – due
-- [ ] ca-unit110 liable – inclined
-- [ ] ca-unit111 obliged – willing
+- [x] ca-unit109 hard-and-fast – due
+- [x] ca-unit110 liable – inclined
+- [x] ca-unit111 obliged – willing
 - [ ] ca-unit112 responsible – tired
 - [ ] ca-unit113 busy – alive
 - [ ] ca-unit114 alone – worth
