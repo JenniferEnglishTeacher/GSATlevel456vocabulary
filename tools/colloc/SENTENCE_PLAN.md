@@ -340,9 +340,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit34 invariably – justly
 - [x] cd-unit35 keenly – least
 - [x] cd-unit36 legally – likewise
-- [ ] cd-unit37 literally – loosely
-- [ ] cd-unit38 loud – massively
-- [ ] cd-unit39 meantime – modestly
+- [x] cd-unit37 literally – loosely
+- [x] cd-unit38 loud – massively
+- [x] cd-unit39 meantime – modestly
 - [ ] cd-unit40 monthly – mysteriously
 - [ ] cd-unit41 namely – necessarily
 - [ ] cd-unit42 needlessly – normally
