@@ -264,7 +264,7 @@
   (function loadRewardGames() {
     if (window.RewardGames || (window.RewardGamesConfig && window.RewardGamesConfig.disabled) || document.querySelector('script[src*="reward-games.js"]')) return;
     window.RewardGamesConfig = Object.assign({ quietBadge: true }, window.RewardGamesConfig || {});
-    const s = document.createElement("script"); s.src = "/high-school-blank-translation-quiz/reward-games.js?v=20261129-1"; s.defer = true;
+    const s = document.createElement("script"); s.src = "/high-school-blank-translation-quiz/reward-games.js?v=20261129-2"; s.defer = true;
     document.head.appendChild(s);
   })();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
