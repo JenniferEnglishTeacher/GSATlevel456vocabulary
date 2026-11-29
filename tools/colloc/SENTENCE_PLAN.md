@@ -343,9 +343,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit37 literally – loosely
 - [x] cd-unit38 loud – massively
 - [x] cd-unit39 meantime – modestly
-- [ ] cd-unit40 monthly – mysteriously
-- [ ] cd-unit41 namely – necessarily
-- [ ] cd-unit42 needlessly – normally
+- [x] cd-unit40 monthly – mysteriously
+- [x] cd-unit41 namely – necessarily
+- [x] cd-unit42 needlessly – normally
 - [ ] cd-unit43 notably – oddly
 - [ ] cd-unit44 off – once
 - [ ] cd-unit45 only – otherwise
