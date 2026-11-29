@@ -331,9 +331,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit25 frequently – furthermore
 - [x] cd-unit26 generally – good
 - [x] cd-unit27 gracefully – habitually
-- [ ] cd-unit28 half – harshly
-- [ ] cd-unit29 hastily – highly
-- [ ] cd-unit30 historically – hugely
+- [x] cd-unit28 half – harshly
+- [x] cd-unit29 hastily – highly
+- [x] cd-unit30 historically – hugely
 - [ ] cd-unit31 ideally – increasingly
 - [ ] cd-unit32 incredibly – informally
 - [ ] cd-unit33 initially – intimately
