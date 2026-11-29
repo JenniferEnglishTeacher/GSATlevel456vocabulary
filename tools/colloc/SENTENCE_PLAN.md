@@ -322,9 +322,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit16 downtown – economically
 - [x] cd-unit17 effectively – enormously
 - [x] cd-unit18 enthusiastically – even
-- [ ] cd-unit19 eventually – exceptionally
-- [ ] cd-unit20 excessively – faintly
-- [ ] cd-unit21 fair – fast
+- [x] cd-unit19 eventually – exceptionally
+- [x] cd-unit20 excessively – faintly
+- [x] cd-unit21 fair – fast
 - [ ] cd-unit22 fatally – firmly
 - [ ] cd-unit23 first – forever
 - [ ] cd-unit24 formally – freely
