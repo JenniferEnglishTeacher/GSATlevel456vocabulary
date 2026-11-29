@@ -319,9 +319,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit13 currently – deeply
 - [x] cd-unit14 deep – differently
 - [x] cd-unit15 diligently – down
-- [ ] cd-unit16 downtown – economically
-- [ ] cd-unit17 effectively – enormously
-- [ ] cd-unit18 enthusiastically – even
+- [x] cd-unit16 downtown – economically
+- [x] cd-unit17 effectively – enormously
+- [x] cd-unit18 enthusiastically – even
 - [ ] cd-unit19 eventually – exceptionally
 - [ ] cd-unit20 excessively – faintly
 - [ ] cd-unit21 fair – fast
