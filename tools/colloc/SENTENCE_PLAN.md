@@ -313,9 +313,9 @@ Order: cv first (動詞, added 2026-11-19), then ca → cd → cn, then 會考 j
 - [x] cd-unit7 basically – boldly
 - [x] cd-unit8 briefly – cautiously
 - [x] cd-unit9 certainly – clinically
-- [ ] cd-unit10 close – comparatively
-- [ ] cd-unit11 completely – constantly
-- [ ] cd-unit12 constructively – curiously
+- [x] cd-unit10 close – comparatively
+- [x] cd-unit11 completely – constantly
+- [x] cd-unit12 constructively – curiously
 - [ ] cd-unit13 currently – deeply
 - [ ] cd-unit14 deep – differently
 - [ ] cd-unit15 diligently – down
