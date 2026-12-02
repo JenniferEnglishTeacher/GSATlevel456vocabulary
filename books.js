@@ -87,6 +87,28 @@ window.VOCAB_ZONES = {
   "names": {},
   "blurb": "英聽 21 題＋字幕＋解析"
  },
+ "xcm": {
+  "book": "capmock",
+  "prefix": "xcm",
+  "tag": "模擬",
+  "name": "會考聽力模擬題",
+  "short": "聽力模擬",
+  "num": "🎧",
+  "levelLabel": "",
+  "cls": "",
+  "family": false,
+  "headLabel": "",
+  "tile": "會考聽力模擬題",
+  "data": "cap-mock/mock-board-data.js",
+  "global": "CAP_MOCK_BOARD",
+  "exam": true,
+  "help": "會考聽力模擬試題，每回三大題 25 題：每一題有自己的播放鍵（念兩遍），可調 0.75×／0.9×／1× 速度；字幕逐句亮起，點一句就從那一句重聽。對完答案看中文解析。",
+  "page": "cap-mock/{u}.html",
+  "quiz": "cap-mock/{u}.html",
+  "units": [],
+  "names": {},
+  "blurb": "聽力模擬 25 題＋字幕＋解析"
+ },
  "l4": {
   "book": "gsat",
   "prefix": "4",
@@ -8201,6 +8223,14 @@ window.VOCAB_BOOKS = [
   "name": "會考英聽",
   "zones": [
    "xcl"
+  ],
+  "group": "cap"
+ },
+ {
+  "id": "capmock",
+  "name": "會考聽力模擬題",
+  "zones": [
+   "xcm"
   ],
   "group": "cap"
  },

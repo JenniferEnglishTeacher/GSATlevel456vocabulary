@@ -7,11 +7,11 @@
   "use strict";
   const path = location.pathname;
   const file = path.split("/").pop() || "";
-  const folder = (path.match(/\/(gsat-exam|cap-exam|gsat-listening|cap-listening)\//) || [])[1];
+  const folder = (path.match(/\/(gsat-exam|cap-exam|gsat-listening|cap-listening|cap-mock)\//) || [])[1];
   if (!folder) return;
   const year = (file.match(/(\d{2,3})/) || [])[1] || (/all/.test(file) ? "all" : "");
-  const LEVEL = { "gsat-exam": "學測歷屆", "cap-exam": "會考歷屆", "gsat-listening": "學測聽力", "cap-listening": "會考聽力" }[folder];
-  const TYPE = /listening/.test(folder) ? "Listening 聽力" : "Past exam 歷屆試題";
+  const LEVEL = { "gsat-exam": "學測歷屆", "cap-exam": "會考歷屆", "gsat-listening": "學測聽力", "cap-listening": "會考聽力", "cap-mock": "會考聽力模擬" }[folder];
+  const TYPE = /listening|mock/.test(folder) ? "Listening 聽力" : "Past exam 歷屆試題";
   const label = (document.title || "").replace(/\s+/g, " ").trim().slice(0, 80);
 
   const tracker = () => window.GsatTracker && window.GsatTracker.enabled ? window.GsatTracker : null;
