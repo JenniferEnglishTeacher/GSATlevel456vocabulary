@@ -189,7 +189,13 @@ def main():
     os.makedirs(os.path.join(OUT, 'audio'), exist_ok=True); os.makedirs(os.path.join(OUT, 'img'), exist_ok=True)
     data, times = [], {}
     for (sid, title, rule, rng), track in zip(SECS, d['tracks']):
-        items = split_track(os.path.join(src, track), len(rng))
+        man = d.get('splits', {}).get(sid)   # optional manual [a, m1, m2, b] per item when auto-split fails
+        if man:
+            sil = [x for x in silences(os.path.join(src, track), 0.4)[0] if x[1] - x[0] >= 0.4]
+            items = [dict(a=a, m1=m1, m2=m2, b=b, small=[x for x in sil if a < x[0] and x[1] < m1]) for a, m1, m2, b in man]
+            assert len(items) == len(rng), sid
+        else:
+            items = split_track(os.path.join(src, track), len(rng))
         sec = dict(id=sid, title=title, rule=rule, units=[])
         for n, it in zip(rng, items):
             q = Q[n]; assert q['ans'] in ('A', 'B', 'C'), n
