@@ -2,6 +2,7 @@
 ee4000/b<N>_words.json : the book's word list (unit, word, part of speech, Chinese meaning) - 20 words per unit.
 ee4000/b<N>_*.txt      : "#<unit>" then one "word | definition | sentence with ____ | 中譯" line per word, in the list's order
                          (Book 4 onward: "word | pos | 中文 | definition | sentence with ____ | 中譯"; its list has unit and word only).
+                         Book 5: the word list, parts of speech and 中文 follow Jennifer's sheet "4000 essential words B5 (2nd edition).xlsx".
                          These definitions and sentences were written for this site; the book's own are not used.
 One multiple-choice question per word: its sentence, with three other words of the same part of speech from the unit
 (EXCLUDE lists words too close in meaning to be offered against each other)."""
@@ -33,13 +34,27 @@ psychic psychotic sinister|minor negligible minimal|microbe pest|deterioration p
 morale mood|certify pledge vow|prohibit curb restrict|transform render|humane needy compassionate|hazard deficiency danger|
 imperative voluntary viable mandatory|psychiatric psychiatry|reflex seizure|definitive outmoded|allocate assign select|crisp appetizing|
 wavy concentric|defer suspend|output sector region|petroleum fume|industrious inventive resourceful|communal metropolitan|villain veteran acrobat|
-statute advocacy|mimic rehearse|soothe heal|survive subsist|absurd misguided|credible reputable|partner counterpart couple|technique tool"""}
+statute advocacy|mimic rehearse|soothe heal|survive subsist|absurd misguided|credible reputable|partner counterpart couple|technique tool""",
+           5: """aroma odor|arc loop|character conscience|paddle stake|admiral steward|awesome immense perfect|perfect thorough|option pastime|
+abrupt eventual|conspiracy coup|con harass|edit evaluate highlight|essay lecture|global recent|moral resolution|alpha intelligent articulate|
+buzz congregate flock|arouse embody|crime offense|efficient successful lively|slap smash|handy worthwhile sophisticated|enchant lure|equip supply|
+conflict violence|autograph signature|affect charm|equipment stuff|crumble shatter|dough mixture lump|express utter|sift sprinkle|rip scrape|
+stern vehement negative|pea raisin|chronicle relate|folklore myth religion literature|commerce economy|deplete reduce|mock persecute condemn ridicule|
+evolve multiply|incorrect obscure|medication prescription|decisive ethical esteemed|rural secluded|omit distort|skill tactic|beneficial crucial|
+comparative comprehensive|objective strategy|define paraphrase|horrifying stark fundamental|worsen linger|enhance modify|cyclone tornado typhoon|
+afflicted stricken ailing|immense vast|wreck ruin smash shatter|harass torment oppress|divine soothing|admonish torment|intelligent sly|
+enchant charm|violence disrespect|negative slight grim|stern grim|impatient idle|dominate oppress|comparative crucial|strategy formation|
+incredulous horrifying|plague organism|oppress persecute"""}
 
 
 # hand-picked wrong options for adverbs, prepositions and conjunctions, which are too few in a book to draw at random:
 # a word of the same book, or (option, pos, 中文, definition) for a word that is not in it
 _AMONG = ("among", "prep.", "在…之中", "in the middle of a group")
 _BENEATH = ("beneath", "prep.", "在…之下", "under")
+_DESPITE = ("despite", "prep.", "儘管", "without being stopped by")
+_DURING = ("during", "prep.", "在…期間", "all through a period of time")
+_BECAUSE = ("because", "conj.", "因為", "for the reason that")
+_UNTIL = ("until", "conj.", "直到", "up to the time when")
 MANUAL = {(4, "albeit"): [("because", "conj.", "因為", "for the reason that"), ("unless", "conj.", "除非", "if not"), ("until", "conj.", "直到", "up to the time when")],
           (4, "notwithstanding"): [_AMONG, _BENEATH, "unlike"],
           (4, "unlike"): ["beyond", _AMONG, _BENEATH],
@@ -49,7 +64,17 @@ MANUAL = {(4, "albeit"): [("because", "conj.", "因為", "for the reason that"),
           (4, "wild"): ["moreover", "whereby", "substantially"], (4, "whereby"): ["moreover", "ashore", "forever"],
           (4, "clockwise"): ["moreover", "whereby", "thus"], (4, "forever"): ["ashore", "clockwise", "whereby"],
           (4, "generally"): ["clockwise", "ashore", "whereby"], (4, "overall"): ["ashore", "clockwise", "whereby"],
-          (4, "ashore"): ["moreover", "whereby", "thus"], (4, "finally"): ["clockwise", "ashore", "whereby"]}
+          (4, "ashore"): ["moreover", "whereby", "thus"], (4, "finally"): ["clockwise", "ashore", "whereby"],
+          (5, "awhile"): ["justly", "whatsoever", "overhead"], (5, "whatsoever"): ["awhile", "likewise", "accordingly"],
+          (5, "altogether"): ["awhile", "likewise", "overhead"], (5, "justly"): ["overhead", "awhile", "altogether"],
+          (5, "constantly"): ["altogether", "overhead", "whatsoever"], (5, "likewise"): ["whatsoever", "overhead", "presently"],
+          (5, "overhead"): ["altogether", "likewise", "justly"], (5, "accordingly"): ["awhile", "overhead", "altogether"],
+          (5, "presently"): ["overhead", "justly", "awhile"],
+          (5, "alongside"): ["per", _DESPITE, _DURING], (5, "per"): ["alongside", _BENEATH, _DESPITE],
+          (5, "nor"): [("and", "conj.", "和；而且", "also; in addition"), ("but", "conj.", "但是", "used to show a contrast"), ("so", "conj.", "所以", "for that reason")],
+          (5, "whereas"): [_BECAUSE, ("unless", "conj.", "除非", "if not"), _UNTIL],
+          (5, "although"): [_BECAUSE, _UNTIL, ("once", "conj.", "一旦", "as soon as")],
+          (5, "etc."): [("e.g.", "abbr.", "例如", "for example"), ("i.e.", "abbr.", "也就是說", "that is; in other words"), ("vs.", "abbr.", "對；對抗", "against")]}
 
 
 def load(book):
@@ -101,7 +126,7 @@ def seats_for(n, rng):
 
 
 OUT = {}
-for book in (3, 4):
+for book in (3, 4, 5):
     units = load(book)
     close = {}
     for grp in EXCLUDE.get(book, "").replace("\n", "").split("|"):
