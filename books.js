@@ -8099,6 +8099,28 @@ window.VOCAB_ZONES = {
   },
   "help": "每個字族先看<b>字族卡</b>（每個詞類的詞性、中英文意思、🔊 發音），再看例句練習；<b>✏️ Quiz</b> 進入測驗，自己選 <b>✍️ 拼字</b>（打出正確詞類）或 <b>🔘 選擇題</b>（四選一，答完四個選項都有詞性與中英文意思）。完成後成績送給老師，答錯的字自動加入 ★ 複習清單。",
   "blurb": "490 個字族 · 1191 題 · 字族卡＋拼字／選擇題"
+ },
+ "ph": {
+  "book": "phonics",
+  "prefix": "ph",
+  "tag": "Phonics",
+  "name": "Phonics 自然發音",
+  "short": "Phonics",
+  "num": "🔤",
+  "levelLabel": "",
+  "cls": "",
+  "family": false,
+  "headLabel": "",
+  "tile": "Phonics 自然發音",
+  "data": "phonics-board-data.js",
+  "global": "PHONICS_BOARD",
+  "exam": true,
+  "help": "先學會看字讀音、聽音拼字，再背 1200 字會輕鬆很多。每張卡片是一組發音規則，點進去到 <b>Jennifer Phonics</b> 網站：<b>📖 Learn</b> 看單字＋例句＋中文、<b>🎧 Listen &amp; Spell</b> 聽音拼字、<b>🔀 Letter Shuffle</b> 字母重組、<b>✏️ Fill the Blank</b> 填空、<b>🎤 Speak</b> 開口念；每答對 5 題拿一張 🎟️ 玩 1 分鐘小遊戲。",
+  "page": "https://jenniferenglishteacher.github.io/phonics/",
+  "quiz": "https://jenniferenglishteacher.github.io/phonics/",
+  "units": [],
+  "names": {},
+  "blurb": "83 個發音規則 · 2,118 字 · 學習＋聽寫＋口說＋小遊戲"
  }
 };
 window.VOCAB_BOOKS = [
@@ -8347,6 +8369,14 @@ window.VOCAB_BOOKS = [
   "name": "國中小1200字",
   "zones": [
    "e"
+  ],
+  "group": "cap"
+ },
+ {
+  "id": "phonics",
+  "name": "Phonics 自然發音",
+  "zones": [
+   "ph"
   ],
   "group": "cap"
  }
