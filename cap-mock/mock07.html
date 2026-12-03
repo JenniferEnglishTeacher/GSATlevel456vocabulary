@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會考聽力模擬題 第7回｜逐題聽・逐句字幕・解析</title>
+<meta name="description" content="國中會考英語聽力模擬試題 第7回 25 題：逐題播放、逐句字幕、對答案與中文解析。">
+<style>
+:root{--bg:#f5f7f7;--card:#fff;--ink:#202a29;--soft:#566563;--rule:#dce3e1;--accent:#b0472e;--accent-soft:#f6e6e1;--ok:#1f7a4d;--ok-soft:#e1f2e8;--bad:#b3261e;--bad-soft:#fbe3e1;--hl:#fff1b8;--sub:#16302c;--subbg:#eef4f2;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft JhengHei","PingFang TC",Arial,sans-serif;line-height:1.6}
+a{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #067e68;outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:22px 16px 80px}
+header .crumb{font-size:14px;color:var(--soft);margin:0 0 6px}
+header .crumb a{color:var(--soft)}
+h1{font-size:26px;line-height:1.3;margin:0}
+h1 small{display:block;font-size:15px;font-weight:400;color:var(--soft);margin-top:4px}
+.lede{color:var(--soft);font-size:14px;margin:10px 0 0}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;margin:16px 0}
+.panel h2{font-size:17px;margin:0 0 6px}
+.panel ol{margin:4px 0;padding-left:22px;font-size:14.5px}
+.controls{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:6px 11px;color:var(--soft)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.tally{margin-left:auto;color:var(--soft)}
+.btn{border:1px solid var(--rule);background:#fff;border-radius:6px;padding:6px 12px;color:var(--ink)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.btn:disabled{opacity:.45;cursor:default}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+nav.toc a{font-size:13.5px;text-decoration:none;border:1px solid var(--rule);background:#fff;color:var(--ink);border-radius:5px;padding:4px 9px}
+.qmap{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.qmap a{width:34px;height:30px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rule);border-radius:5px;background:#fff;font-size:13px;text-decoration:none;color:var(--ink)}
+.qmap a.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);font-weight:700}
+.qmap a.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+section.sec{margin-top:34px;scroll-margin-top:70px}
+section.sec>h2{font-size:21px;margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.rule{font-size:14px;color:var(--soft);margin:4px 0}
+details.tip{background:var(--subbg);border-left:4px solid #3e6e52;border-radius:0 6px 6px 0;padding:8px 12px;margin:10px 0;font-size:14.5px}
+details.tip summary{cursor:pointer;font-weight:700;color:#3e6e52}
+.unit{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;margin:14px 0;scroll-margin-top:70px}
+.unit.example{border-style:dashed;background:#fbfaf6}
+.uhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.uhead h3{margin:0;font-size:17px}
+.uhead .tag{font-size:12px;color:var(--soft);border:1px solid var(--rule);border-radius:4px;padding:1px 6px}
+.player{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.play{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:8px 16px;font-weight:700;min-height:40px}
+.play.on{background:#7a2e1d}
+.play svg{width:14px;height:14px;fill:currentColor}
+.prog{flex:1;min-width:120px;height:6px;background:var(--rule);border-radius:3px;overflow:hidden;cursor:pointer}
+.prog i{display:block;height:100%;width:0;background:var(--accent)}
+.time{font-size:12.5px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
+.subtoggle{font-size:13.5px}
+.imgs img{max-width:100%;border:1px solid var(--rule);border-radius:6px;margin:8px 0;background:#fff}
+.sub{background:var(--subbg);border-radius:6px;padding:8px 10px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:16px}
+.sub[hidden]{display:none}
+.sub p{margin:0;padding:3px 6px;border-radius:4px;cursor:pointer;color:var(--sub)}
+.sub p:hover{background:#dfeae6}
+.sub p.cur{background:var(--hl);box-shadow:inset 3px 0 0 var(--accent)}
+.sub p .sp{font-family:"Segoe UI",Arial,sans-serif;font-size:12px;font-weight:700;color:var(--accent);margin-right:6px}
+.sub .hint{font-family:"Segoe UI","Microsoft JhengHei",sans-serif;font-size:12px;color:var(--soft);margin:2px 6px 4px}
+.q{margin:12px 0 4px}
+.q .qn{font-weight:700;margin-bottom:4px}
+.q .prompt{font-family:Georgia,serif;margin:0 0 4px}
+.opts{display:grid;gap:5px}
+.opts.pics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opt{display:flex;gap:8px;align-items:flex-start;text-align:left;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:7px 10px;color:var(--ink);font-family:Georgia,serif;font-size:15.5px}
+.opts.pics .opt{justify-content:center;font-family:"Segoe UI",sans-serif;font-weight:700}
+.opt b{font-family:"Segoe UI",sans-serif;color:var(--soft);min-width:26px}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;align-items:center}
+.verdict{font-weight:700}
+.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.notes{border-top:1px dashed var(--rule);margin-top:10px;padding-top:8px;font-size:14.5px}
+.note{margin:6px 0 12px}
+.note h4{margin:0 0 4px;font-size:15px}
+.note p{margin:3px 0}
+.note ul{margin:3px 0;padding-left:20px}
+.note .lab{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#3e6e52;border-radius:3px;padding:0 6px;margin:6px 0 2px}
+.note .lab.w{background:var(--bad)}.note .lab.e{background:#1d5f8a}.note .lab.v{background:#8b6b18}
+.sticky{position:sticky;top:0;z-index:5;background:rgba(245,247,247,.96);backdrop-filter:blur(4px);border-bottom:1px solid var(--rule);margin:0 -16px;padding:8px 16px}
+.sticky .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13.5px}
+.sticky .now{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--soft)}
+footer{margin-top:40px;font-size:13px;color:var(--soft)}
+.err{background:var(--bad-soft);color:var(--bad);border-radius:6px;padding:8px 10px;font-size:14px}
+@media(max-width:600px){h1{font-size:22px}.opts.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.sub{font-size:15px}}
+@media print{.player,.actions,.sticky,.controls,nav{display:none!important}.sub[hidden]{display:block!important}}
+.uhead .tag{white-space:nowrap}.opts.pics{grid-template-columns:repeat(3,minmax(0,1fr))}.note h4{color:#7a2e1d}
+</style>
+<link rel="stylesheet" href="../gsat-exam/vocab-hover.css?v=20261202a" data-gw>
+<style>.phr{columns:2;font-size:14px;margin:6px 0 0;padding-left:20px}@media(max-width:560px){.phr{columns:1}}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="crumb"><a href="../index.html#xcm">← 回 Vocabulary Board 會考聽力模擬題</a>　／　會考聽力模擬題　／　第 7 回</p>
+<p class="gw-legend" data-gw style="font-size:13px;color:#555;margin:6px 0 0">字幕、選項中的 <span class="gw gw-lj">基礎2000字</span> <span class="gw gw-lh">進階800字</span> <span class="gw gw-l3">Level 3</span> <span class="gw gw-l4">Level 4</span> 單字有底線：滑過／點一下可聽發音、看詞性與中譯，再點「🗂 字卡」看例句。</p>
+  <h1>會考聽力模擬題 第 7 回：逐題聽・逐句字幕<small>第1~4冊範圍　三大題 25 題　🎧 原音</small></h1>
+  <p class="lede">每題播放鍵播出該題的錄音（每題念兩遍，和考場一樣），字幕跟著錄音逐句亮起。</p>
+</header>
+
+<div class="sticky" id="sticky"><div class="row">
+  <span class="seg" role="group" aria-label="播放速度"><button type="button" data-rate="0.75">0.75×</button><button type="button" data-rate="0.9">0.9×</button><button type="button" data-rate="1" aria-pressed="true">1×</button></span>
+  <span class="seg" role="group" aria-label="字幕模式"><button type="button" data-sub="hide" aria-pressed="true">字幕：作答後</button><button type="button" data-sub="show">字幕：一律顯示</button></span>
+  <span class="now" id="now">尚未播放</span>
+  <span class="tally" id="tally"></span>
+</div></div>
+
+<div class="panel">
+  <h2>怎麼練習</h2>
+  <ol>
+    <li>按題目的 ▶ 播放鍵，只播這一題，念兩遍後自動停。</li>
+    <li>聽完選答案，按「對答案」。對完答案字幕和解析會打開。</li>
+    <li>聽不清楚的句子，點字幕那一行就從那一句重播；「只播這句」可以一句一句練。</li>
+    <li>想先看字幕跟讀，在上方切換成「字幕：一律顯示」。</li>
+  </ol>
+  <h2>測驗情報站</h2><ul class="phr"><li>head for 前往</li><li>How far...? 問距離多遠</li><li>You said it. 你說的沒錯。</li><li>Help yourself! 自行取用！</li><li>put away 收起</li><li>have a sound sleep 有安穩的睡眠</li></ul>
+  <div class="actions"><button type="button" class="btn" id="resetAll">全部重新作答</button><span id="audioStatus" class="rule"></span></div>
+  <div class="qmap" id="qmap" aria-label="題號一覽"></div>
+</div>
+
+<nav class="toc" id="toc" aria-label="三大題"></nav>
+<main id="app"></main>
+
+<footer>
+  <p>資料出處：會考英語聽力模擬試題 第 7 回（題本、錄音、答案與逐字稿依出版社教材）。中文解析為本站自行撰寫。本頁為非營利教學使用。</p>
+  <p>作答紀錄只存在這台裝置的瀏覽器裡。</p>
+</footer>
+</div>
+
+<audio id="aud" preload="none"></audio>
+<script>
+window.CAPL_KEY="jennifer-cap-mock-07-v1";window.HAS_AUDIO=true;
+var DATA=[{"id":"s1","title":"一、辨識句意","rule":"每題播出一個英文句子，請選出最符合描述的圖片。每題播放兩次。","units":[{"id":"q1","label":"第 1 題","qs":[{"n":1,"ans":"B"}],"sub":[["","The mother bird is feeding her babies some food."]],"notes":[{"n":1,"key":"鳥媽媽餵「寶寶們」吃東西：(B) 鳥媽媽叼著食物餵好幾隻小鳥。","wrong":["(A) 巢裡只有一隻小鳥，嘴上也沒食物；(C) 是媽媽在餵嬰兒喝奶，不是鳥。"],"words":"feed 餵；baby (babies) 寶寶"}],"audio":"audio/mock07-q01.mp3","img":["mock07-q1.png"],"alt":["(A)(B)(C) 三張圖片選項"]},{"id":"q2","label":"第 2 題","qs":[{"n":2,"ans":"A"}],"sub":[["","Mom picked some strawberries and pears on the farm this morning."]],"notes":[{"n":2,"key":"摘了「草莓和梨子」：(A) 圖框中是梨子和草莓。","wrong":["(B) 是梨子和蘋果；(C) 是草莓和蘋果。"],"words":"pick 摘；strawberry 草莓；pear 梨子；farm 農場"}],"audio":"audio/mock07-q02.mp3","img":["mock07-q2.png"],"alt":["(A)(B)(C) 三張圖片選項"]},{"id":"q3","label":"第 3 題","qs":[{"n":3,"ans":"A"}],"sub":[["","The weather was so hot that the boy swam in the river."]],"notes":[{"n":3,"key":"天氣太熱，男孩在「河裡」游泳：(A)。","wrong":["(B) 男孩在河邊騎腳踏車；(C) 他在游泳池裡游泳，不是河。"],"words":"so... that 如此…以致於；swim (swam) 游泳；river 河"}],"audio":"audio/mock07-q03.mp3","img":["mock07-q3.png"],"alt":["(A)(B)(C) 三張圖片選項"]},{"id":"q4","label":"第 4 題","qs":[{"n":4,"ans":"A"}],"sub":[["","Jill cut her finger when cooking dinner, so she cried loudly."]],"notes":[{"n":4,"key":"煮飯時「切到手指」大哭：(A) 她拿著刀、手指受傷在哭。","wrong":["(B) 她拿著鍋鏟在炒菜，看起來很生氣；(C) 鍋子掉下來，不是切到手。"],"words":"cut 切到；finger 手指；cry loudly 大哭"}],"audio":"audio/mock07-q04.mp3","img":["mock07-q4.png"],"alt":["(A)(B)(C) 三張圖片選項"]},{"id":"q5","label":"第 5 題","qs":[{"n":5,"ans":"B"}],"sub":[["","The boy was hungry and ate most of the meat pie."]],"notes":[{"n":5,"key":"吃掉「大部分」的肉派：(B) 盤子裡只剩一小塊。","wrong":["(A) 派還是完整的，男孩只是吃飽的樣子；(C) 派幾乎沒吃，只切了一小塊。"],"words":"hungry 餓的；most of 大部分；meat pie 肉派"}],"audio":"audio/mock07-q05.mp3","img":["mock07-q5.png"],"alt":["(A)(B)(C) 三張圖片選項"]}]},{"id":"s2","title":"二、基本問答","rule":"每題播出一句話或一小段對話，請選出最適合的回應。每題播放兩次。","units":[{"id":"q6","label":"第 6 題","qs":[{"n":6,"ans":"C","opts":["How much is this one?","Yes. Mine doesn't work.","No problem. But what do you need it for?"]}],"sub":[["","Bob, I need a computer with a camera. Can I borrow yours?"]],"notes":[{"n":6,"key":"向 Bob 借電腦：沒問題，但你要用來做什麼？","wrong":["(A) 是要借不是要買；(B) Yes 卻說自己的壞了，前後矛盾。"],"words":"borrow 借入；camera 相機；work 運作"}],"audio":"audio/mock07-q06.mp3"},{"id":"q7","label":"第 7 題","qs":[{"n":7,"ans":"A","opts":["Just a block away.","You can walk there.","It's next to the train station."]}],"sub":[["","How far is it from here to the gas station?"]],"notes":[{"n":7,"key":"How far 問距離：只隔一條街。","wrong":["(B) 回答交通方式；(C) 回答位置，不是距離。"],"words":"How far 多遠；gas station 加油站；block 街區"}],"audio":"audio/mock07-q07.mp3"},{"id":"q8","label":"第 8 題","qs":[{"n":8,"ans":"A","opts":["I'm doing well. How about you?","I'm reading an interesting book.","The weather is fine."]}],"sub":[["","Hi, Susan. Glad to see you here. How are you doing?"]],"notes":[{"n":8,"key":"How are you doing 問近況：我很好，你呢？","wrong":["(B) 回答正在做什麼，誤解 doing；(C) 回答天氣。"],"words":"How are you doing? 你好嗎？；glad 高興的"}],"audio":"audio/mock07-q08.mp3"},{"id":"q9","label":"第 9 題","qs":[{"n":9,"ans":"A","opts":["I went to see a doctor.","What happened to you?","I didn't see you there."]}],"sub":[["","I called you last night but there was no answer. Where were you?"]],"notes":[{"n":9,"key":"問昨晚去哪裡、為什麼沒接電話：我去看醫生了。","wrong":["(B) 反問對方怎麼了，答非所問；(C) 對方是打電話，不是在某處見面。"],"words":"call 打電話；answer 接聽"}],"audio":"audio/mock07-q09.mp3"},{"id":"q10","label":"第 10 題","qs":[{"n":10,"ans":"A","opts":["Only six of us did.","Most of us didn't do well.","There are twenty-eight boys in my class."]}],"sub":[["","How many students in your class passed the math test this time?"]],"notes":[{"n":10,"key":"How many 問幾人及格：只有六個人。","wrong":["(B) 沒說出人數；(C) 回答班上男生人數，不是及格人數。"],"words":"pass 通過；math test 數學考試"}],"audio":"audio/mock07-q10.mp3"},{"id":"q11","label":"第 11 題","qs":[{"n":11,"ans":"B","opts":["You had the wrong number.","No worries. It's OK to call him tomorrow.","Let me get her for you now."]}],"sub":[["","Uh-oh, I forgot to call back Mr. Wilson today."]],"notes":[{"n":11,"key":"忘了回電給 Wilson 先生：別擔心，明天再打也可以。","wrong":["(A) 他根本還沒打，不是打錯號碼；(C) Wilson 先生是 him，不是 her。"],"words":"forget (forgot) 忘記；call back 回電"}],"audio":"audio/mock07-q11.mp3"},{"id":"q12","label":"第 12 題","qs":[{"n":12,"ans":"C","opts":["It's my way of living, right?","You can go to Lost and Found.","Oh, look at the sign there. Go south."]}],"sub":[["","I'm sorry. Which is the way out? The park is too big. I got lost."]],"notes":[{"n":12,"key":"在園區迷路問出口：看那邊的標示，往南走。","wrong":["(A) way of living 是生活方式；(B) 失物招領處是找東西的，不是問路。"],"words":"way out 出口；get lost 迷路；sign 標示；south 南方"}],"audio":"audio/mock07-q12.mp3"},{"id":"q13","label":"第 13 題","qs":[{"n":13,"ans":"C","opts":["Me, either.","I had a very good time.","Have fun and enjoy it!"]}],"sub":[["","I feel very excited about the coming class trip."]],"notes":[{"n":13,"key":"對即將到來的校外教學很興奮：祝你玩得開心！","wrong":["(A) either 用在否定句的附和；(B) 過去式，但校外教學還沒去。"],"words":"excited 興奮的；coming 即將到來的；class trip 校外教學"}],"audio":"audio/mock07-q13.mp3"},{"id":"q14","label":"第 14 題","qs":[{"n":14,"ans":"B","opts":["Can you lend me a hand?","Oh, thank you. They all look delicious!","They are cheap and useful."]}],"sub":[["","Hi, Peggy. Welcome! There are some cookies and snacks on the table. Help yourself!"]],"notes":[{"n":14,"key":"主人請 Peggy 自己拿點心：謝謝，看起來都好好吃！","wrong":["(A) 請對方幫忙，答非所問；(C) 便宜又實用，不是形容食物。"],"words":"snack 點心；Help yourself! 自行取用！；delicious 美味的"}],"audio":"audio/mock07-q14.mp3"}]},{"id":"s3","title":"三、言談理解","rule":"每題播出一段對話或獨白，以及一個問題，請選出最適合的答案。每題播放兩次。","units":[{"id":"q15","label":"第 15 題","qs":[{"n":15,"ans":"B","opts":["At a train station.","On a train.","At a bus stop."]}],"sub":[["♪","(廣播聲)"],["W","Good evening, everyone. This is Train 321. We are heading for Taipei. We will arrive at Taipei at 9:50 p.m. During our trip, we will only stop at Taichung and Taoyuan. Be careful and don't miss your stop. We wish you a wonderful night!"],["Q","Where may you hear the talk?"]],"notes":[{"n":15,"key":"This is Train 321、旅途中只停靠臺中和桃園：在火車上聽到的廣播。","wrong":["(A) 已經在行駛途中，不是在車站；(C) 是火車，不是公車。"],"words":"head for 前往；arrive 抵達；miss 錯過；stop 停靠站"}],"audio":"audio/mock07-q15.mp3"},{"id":"q16","label":"第 16 題","qs":[{"n":16,"ans":"C","opts":["Jason.","The girl.","Jason and the girl."]}],"sub":[["M","There is water all over the floor. What's going on?"],["G","While I was drinking milk tea, Jason ran over and hit me. Then my glass fell to the ground and broke."],["M","It's terrible! You two should mop the floor right away."],["G","OK! We will."],["Q","Who should mop the floor?"]],"notes":[{"n":16,"key":"You two should mop the floor：Jason 和女孩兩人都要拖地。","wrong":["(A)(B) 只說一人，但大人說的是 you two 兩個人。"],"words":"all over 到處；hit 撞；break (broke) 破掉；mop 拖地"}],"audio":"audio/mock07-q16.mp3"},{"id":"q17","label":"第 17 題","qs":[{"n":17,"ans":"A","opts":["In a car.","In a park.","In Amy's house."]}],"sub":[["♪","(手機鈴聲)"],["M","Amy, this is Jack. I will arrive at your house in 5 minutes."],["W","OK, I have got everything ready."],["M","Would you please get me a bottle of water and wait for me out there? It's difficult to park around your house."],["W","Of course. I can't wait for today's picnic in Happy Park."],["M","Me, too. See you then."],["W","See you."],["Q","Where is Jack now?"]],"notes":[{"n":17,"key":"五分鐘後到、說 Amy 家附近不好停車：他正在開車。","wrong":["(B) 還沒到公園野餐；(C) 他還沒到 Amy 家。"],"words":"arrive 抵達；bottle 瓶；park 停車；picnic 野餐"}],"audio":"audio/mock07-q17.mp3"},{"id":"q18","label":"第 18 題","qs":[{"n":18,"ans":"B","opts":["It never gets boring.","It's not fun to play anymore.","It's an exciting racing game."]}],"sub":[["W","Are you playing the \"Super\" experience game you bought the other day?"],["M","No, it's a new game and it's exciting. I just downloaded it to my phone. It's about car racing."],["W","What about the old one, the \"Super\" experience one?"],["M","Well, it was fun to play at first. The soldiers were cool, I owned a lot of land and made a lot of money. But I had to pay a lot more to move to a higher level, I soon lost my interest in it."],["Q","How does the man feel about the old game?"]],"notes":[{"n":18,"key":"舊遊戲一開始好玩，後來要付很多錢升級，很快就失去興趣：不再好玩了。","wrong":["(A) 他已經玩膩了；(C) 刺激的賽車遊戲是新的那款。"],"words":"download 下載；racing 賽車；soldier 士兵；lose interest 失去興趣"}],"audio":"audio/mock07-q18.mp3"},{"id":"q19","label":"第 19 題","qs":[{"n":19,"ans":"A","opts":["$150.","$200.","$300."]}],"sub":[["♪","(人聲鼎沸)"],["M","Excuse me. How much are the tickets to the zoo?"],["W","For students under 12, the price is $50 each. For people above 12 years old, the price is $100 each."],["M","Thank you. I'd like three tickets for students under 12."],["W","No problem."],["Q","How much does the man need to pay for the tickets?"]],"notes":[{"n":19,"key":"12 歲以下每張 50 元，買三張：50 × 3 = 150 元。","wrong":["(B) 200 元算錯了；(C) 300 元是用 100 元票價計算。"],"words":"ticket 票；under 低於；price 價格；above 超過"}],"audio":"audio/mock07-q19.mp3"},{"id":"q20","label":"第 20 題","qs":[{"n":20,"ans":"B","opts":["Watch videos on the phone.","Stop using phone before bed.","Listen to light music on the phone."]}],"sub":[["M","You have dark circles around your eyes. You didn't sleep well last night, did you?"],["W","No, I didn't. I'm usually in bed by 11:00 but still have problems getting a good night's sleep."],["M","What do you do before bed? Do you use your phone?"],["W","Yes, I surf the Net and watch some short videos."],["M","That's not helpful. The light from your phone can keep you from having a sound sleep. You should put away your phone thirty minutes before you go to bed."],["W","Thank you. I'll try to do what you say."],["Q","What can the woman do to have a good night's sleep?"]],"notes":[{"n":20,"key":"睡前 30 分鐘把手機收起來：睡前不要用手機。","wrong":["(A) 看短影片正是讓她睡不好的原因；(C) 沒提到聽音樂。"],"words":"dark circles 黑眼圈；surf the Net 上網；keep... from 使…無法；put away 收起來"}],"audio":"audio/mock07-q20.mp3"},{"id":"q21","label":"第 21 題","qs":[{"n":21,"ans":"C"}],"sub":[["♪","(廣播聲)"],["W","Good morning, everyone! I'm Gloria. Right now we are heading north. The traffic is heavy now, so we may be a little late to our restaurant. But don't worry. In about half an hour, we'll arrive at Sky Beach, where we will stop to have our lunch at a restaurant near there and then have a fun day at the beach. Because we're still on the road, please stay in your seat and enjoy the movie we are playing."],["Q","Where can people hear the talk?"]],"notes":[{"n":21,"key":"還在路上、請待在座位上看播放的電影：在遊覽車上。","wrong":["(A) 還沒到海灘；(B) 播電影是在車上，不是電影院。"],"words":"head north 往北走；traffic 交通；arrive 抵達；stay in one's seat 待在座位上"}],"audio":"audio/mock07-q21.mp3","img":["mock07-q21.png"],"alt":["(A)(B)(C) 三張圖片選項"]},{"id":"q22","label":"第 22 題","qs":[{"n":22,"ans":"A","opts":["A sport.","A race.","A festival."]}],"sub":[["W","I just came back from the park. You know what? I saw some people climbing walls and doing cool moves."],["M","Oh, I saw that, too. That is Parkour!"],["W","What's that? I've not heard of that before."],["M","People have to move from one point to another in a very short time. They run, roll, or jump over small walls or anything on the way."],["W","That takes a lot of time to practice."],["M","You said it. But people do parkour to help them stay healthy and in good shape, and it's so much fun!"],["Q","What are the man and the woman talking about?"]],"notes":[{"n":22,"key":"跑酷：跑、滾、跳過牆，能保持健康身材：是一種運動。","wrong":["(B) 沒提到比賽；(C) 不是節慶活動。"],"words":"climb 攀爬；move 動作；roll 翻滾；in good shape 身材好"}],"audio":"audio/mock07-q22.mp3"},{"id":"q23","label":"第 23 題","qs":[{"n":23,"ans":"C","opts":["Men's socks.","Women's hats.","Women's belts."]}],"sub":[["W","Today at Giant Lion, hot buys for winter. A three-pack of gloves makes a wonderful Xmas gift for only three hundred dollars. Men's or women's hats are just two hundred dollars. And men's socks are only one hundred dollars. At these good prices, men's belts sell fast, too. Shop today for the best. Great buys at Giant Lion."],["Q","Which is NOT on sale?"]],"notes":[{"n":23,"key":"特價有手套、男女帽子、男襪、「男用」皮帶：沒提到女用皮帶。","wrong":["(A) 男襪 100 元有特價；(B) 男女帽子都是 200 元。"],"words":"hot buy 熱門商品；glove 手套；sock 襪子；belt 皮帶"}],"audio":"audio/mock07-q23.mp3"},{"id":"q24","label":"第 24 題","qs":[{"n":24,"ans":"C","opts":["Buy a shirt of a dark color.","Save money for a better shirt.","Find something else for their dad."]}],"sub":[["W","Do you think the shirt over there will be a great birthday gift for Dad?"],["M","Are you serious?"],["W","Yeah. The color is bright and it's on sale."],["M","Come on. Dad seldom wears bright colors. He usually wears something in white, black or dark gray. Also, Dad has millions of shirts already."],["W","Ha! Ha! Ha! Well, I think you're right. Let's move on to the next store."],["Q","What did the woman decide to do?"]],"notes":[{"n":24,"key":"爸爸襯衫已經很多，她說「去下一家店」：改找別的禮物。","wrong":["(A) 爸爸襯衫太多了，不再買襯衫；(B) 沒提到存錢。"],"words":"serious 認真的；bright 鮮豔的；seldom 很少；move on 繼續前往"}],"audio":"audio/mock07-q24.mp3"},{"id":"q25","label":"第 25 題","qs":[{"n":25,"ans":"A","opts":["Its business has gone worse.","Its beef noodle soup doesn't taste good.","The shopkeeper's son has been sick."]}],"sub":[["M","The restaurant across from Louie Market is going to close down next month."],["W","Why? I thought their business was good."],["M","It used to be. But since the shopkeeper, Thomas' wife was sick three months ago, their business has faced a drop. They can't find helpers in the restaurant, and their son has no interest in running a restaurant."],["W","That's sad. Their beef noodle soup is one of the best in town."],["Q","Which is true about the restaurant they are talking about?"]],"notes":[{"n":25,"key":"老闆娘生病後生意下滑：生意變差了。","wrong":["(B) 牛肉麵是城裡最好吃的之一；(C) 生病的是老闆的太太，不是兒子。"],"words":"close down 歇業；used to 過去曾經；face a drop 面臨下滑；run 經營"}],"audio":"audio/mock07-q25.mp3"}]}];
+var TIMES={"q1":{"s":0,"e":12.36,"lines":[[1.37,5.91]]},"q2":{"s":0,"e":12.49,"lines":[[1.62,5.96]]},"q3":{"s":0,"e":12.96,"lines":[[1.93,6.11]]},"q4":{"s":0,"e":14.42,"lines":[[1.66,6.97]]},"q5":{"s":0,"e":9.97,"lines":[[1.54,4.72]]},"q6":{"s":0,"e":12.91,"lines":[[1.64,6.25]]},"q7":{"s":0,"e":11.22,"lines":[[1.72,5.44]]},"q8":{"s":0,"e":12.01,"lines":[[1.77,5.84]]},"q9":{"s":0,"e":13.2,"lines":[[1.82,6.49]]},"q10":{"s":0,"e":11.56,"lines":[[1.8,5.76]]},"q11":{"s":0,"e":13.39,"lines":[[1.82,6.75]]},"q12":{"s":0,"e":16.58,"lines":[[1.95,8.32]]},"q13":{"s":0,"e":12.88,"lines":[[2.2,6.16]]},"q14":{"s":0,"e":16.04,"lines":[[1.92,7.95]]},"q15":{"s":0,"e":64.11,"lines":[[2.27,5.48],[5.18,28.0],[27.7,31.69]]},"q16":{"s":0,"e":44.72,"lines":[[2.11,6.61],[6.31,14.85],[14.55,19.62],[19.32,20.33],[20.03,22.38]]},"q17":{"s":0,"e":67.77,"lines":[[2.36,5.0],[4.7,10.63],[10.33,14.93],[14.63,23.95],[23.65,28.46],[28.16,30.71],[30.41,32.11],[31.81,33.8]]},"q18":{"s":0,"e":83.45,"lines":[[2.07,8.47],[8.17,16.86],[16.56,21.36],[21.06,38.24],[37.94,41.86]]},"q19":{"s":0,"e":58.88,"lines":[[1.95,4.61],[4.31,9.04],[8.74,18.03],[17.73,23.74],[23.44,24.78],[24.48,29.49]]},"q20":{"s":0,"e":86.25,"lines":[[1.84,8.65],[8.35,16.19],[15.89,20.08],[19.78,23.9],[23.6,35.62],[35.32,39.14],[38.84,43.19]]},"q21":{"s":0,"e":86.56,"lines":[[1.87,4.42],[4.12,40.57],[40.27,43.36]]},"q22":{"s":0,"e":91.61,"lines":[[2.71,11.34],[11.04,13.64],[13.34,18.97],[18.67,29.62],[29.32,33.69],[33.39,42.55],[42.25,45.73]]},"q23":{"s":0,"e":68.55,"lines":[[1.94,32.44],[32.14,34.4]]},"q24":{"s":0,"e":75.19,"lines":[[2.06,9.17],[8.87,10.69],[10.39,13.42],[13.12,27.92],[27.62,34.73],[34.43,37.76]]},"q25":{"s":0,"e":80.31,"lines":[[2.08,8.67],[8.37,12.19],[11.89,29.92],[29.62,34.76],[34.46,40.12]]}};
+(function(){
+"use strict";
+var KEY=window.CAPL_KEY;
+var IMG="img/";
+var state={a:{},done:{}};
+try{var s=localStorage.getItem(KEY);if(s)state=JSON.parse(s);}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+var subMode="hide";try{subMode=localStorage.getItem(KEY+"-sub")||"hide";}catch(e){}
+var aud=document.getElementById("aud");
+var app=document.getElementById("app");
+var L="ABC";
+var PLAY='<svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg>';
+var PAUSE='<svg viewBox="0 0 10 10"><path d="M1 0h3v10H1zM6 0h3v10H6z"/></svg>';
+var rate=1;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function fmt(t){t=Math.max(0,t);var m=Math.floor(t/60),s=Math.floor(t%60);return m+":"+(s<10?"0":"")+s;}
+function status(m){document.getElementById("audioStatus").textContent=m;}
+
+// ---------- speech (years without a recording) ----------
+var synth=window.speechSynthesis||null, VO={f:null,m:null};
+var FEM=/female|woman|samantha|zira|aria|jenny|ava|allison|susan|karen|moira|tessa|serena|victoria|libby|sonia|emma|michelle|google us english|google uk english female/i;
+var MAL=/\bmale\b|\bman\b|david|guy|daniel|alex|fred|mark|george|ryan|eric|christopher|tom|aaron|google uk english male/i;
+function pickVoices(){
+  if(!synth)return;var vs=synth.getVoices().filter(function(v){return /^en[-_](US|GB|AU|CA|IE)/i.test(v.lang)||/^en$/i.test(v.lang);});
+  if(!vs.length)return;
+  var us=vs.filter(function(v){return /US/i.test(v.lang);});var pool=us.length?us:vs;
+  VO.f=pool.filter(function(v){return FEM.test(v.name)&&!/male\b/i.test(v.name.replace(/female/i,""));})[0]||vs.filter(function(v){return FEM.test(v.name);})[0]||pool[0];
+  VO.m=pool.filter(function(v){return MAL.test(v.name)&&!FEM.test(v.name);})[0]||vs.filter(function(v){return MAL.test(v.name)&&!FEM.test(v.name);})[0]||null;
+}
+if(synth){pickVoices();if(synth.onvoiceschanged!==undefined)synth.onvoiceschanged=pickVoices;}
+function isMale(sp){return /^(M|M1|M2|B|Man|Boy|Anchor)$/.test(sp);}
+function sayText(t){return t.replace(/\[[^\]]*\]|\([^)]*\)/g," ").replace(/\s+/g," ").trim();}
+var ttsTok=0, ttsU=null;
+function ttsStop(){ttsTok++;if(synth)synth.cancel();if(ttsU){paint(ttsU,false);ttsU=null;}}
+function ttsRun(U,seq){ // seq: list of line indexes, -1 = pause
+  if(!synth){status("這個瀏覽器不支援語音朗讀，請改用 Chrome、Edge 或 Safari。");return;}
+  stopAudio();ttsStop();var tok=++ttsTok;ttsU=U;cur=U;paint(U,true);var k=0;
+  function next(){
+    if(tok!==ttsTok)return;
+    if(k>=seq.length){paint(U,false);ttsU=null;mark(U,-1);U.prog.firstChild.style.width="100%";return;}
+    var i=seq[k++];U.prog.firstChild.style.width=(k/seq.length*100)+"%";
+    if(i<0){mark(U,-1);setTimeout(next,1400);return;}
+    var ln=U.u.sub[i],txt=sayText(ln[1]);mark(U,i);
+    if(!txt||ln[0]==="♪"){setTimeout(next,300);return;}
+    var u=new SpeechSynthesisUtterance(txt);u.lang="en-US";u.rate=0.92*rate;
+    var male=isMale(ln[0]);
+    if(male&&VO.m){u.voice=VO.m;}else if(!male&&VO.f){u.voice=VO.f;}else if(VO.f){u.voice=VO.f;}
+    if(male&&!VO.m)u.pitch=0.7;else if(!male)u.pitch=1.1;
+    u.onend=function(){setTimeout(next,ln[0]==="Q"?500:250);};u.onerror=function(){setTimeout(next,200);};
+    synth.speak(u);
+  }
+  next();
+}
+function fullSeq(U){var a=[];U.u.sub.forEach(function(_,i){a.push(i);});return a.concat([-1],a);}
+function fromSeq(U,i){var a=[];for(var j=i;j<U.u.sub.length;j++)a.push(j);return a;}
+
+// ---------- units ----------
+var units=[], cur=null, stopAt=null, lineMode=false, lastLine=-1;
+function buildUnit(sec,u){
+  var t=u.audio?(TIMES[u.id]||null):null;
+  var box=el("div","unit");box.id=u.id;
+  var head=el("div","uhead");head.appendChild(el("h3",null,esc(u.label)));
+  head.appendChild(el("span","tag",u.audio?"🎧 原音":"🗣 語音朗讀"));
+  box.appendChild(head);
+  var pl=el("div","player");
+  var btn=el("button","play",PLAY+"<span>播放這一題</span>");btn.type="button";
+  var prog=el("div","prog");prog.appendChild(el("i"));
+  var time=el("span","time",t?("0:00 / "+fmt(t.e-t.s)):"念兩遍");
+  pl.appendChild(btn);pl.appendChild(prog);pl.appendChild(time);
+  var tg=el("button","btn subtoggle","顯示字幕");tg.type="button";pl.appendChild(tg);
+  box.appendChild(pl);
+  if(u.img){var im=el("div","imgs");u.img.forEach(function(src,i){var g=document.createElement("img");g.src=IMG+src;g.alt=(u.alt&&u.alt[i])||"";g.loading="lazy";im.appendChild(g);});box.appendChild(im);}
+  var sub=el("div","sub");sub.hidden=true;
+  sub.appendChild(el("div","hint","點任一句從那裡播放；「只播這句」可以一句一句練。"));
+  u.sub.forEach(function(line,i){var p=el("p",null,(line[0]?'<span class="sp">'+esc(line[0])+'</span>':'')+esc(line[1]));p.dataset.i=i;sub.appendChild(p);});
+  var one=el("button","btn","只播這句");one.type="button";one.style.marginTop="6px";one.disabled=true;sub.appendChild(one);
+  box.appendChild(sub);
+  var U={id:u.id,box:box,t:t,sub:sub,btn:btn,prog:prog,time:time,tg:tg,one:one,sel:-1,u:u};
+  units.push(U);
+  btn.addEventListener("click",function(){toggle(U);});
+  prog.addEventListener("click",function(ev){if(!t)return;var r=prog.getBoundingClientRect();var f=(ev.clientX-r.left)/r.width;start(U,t.s+f*(t.e-t.s),t.e,false);});
+  tg.addEventListener("click",function(){setSub(U,sub.hidden);});
+  sub.addEventListener("click",function(ev){var p=ev.target.closest("p");if(!p)return;var i=+p.dataset.i;U.sel=i;one.disabled=false;
+    if(t){var ln=t.lines[i];if(ln)start(U,ln[0],t.e,false);}else ttsRun(U,fromSeq(U,i));});
+  one.addEventListener("click",function(){if(U.sel<0)return;if(t){var ln=t.lines[U.sel];start(U,ln[0],ln[1],true);}else ttsRun(U,[U.sel]);});
+  box.appendChild(buildQ(U,u.qs));
+  return box;
+}
+function setSub(U,show){U.sub.hidden=!show;U.tg.textContent=show?"隱藏字幕":"顯示字幕";}
+function buildQ(U,qs){
+  var wrap=el("div"),picks={};
+  qs.forEach(function(q){
+    var key=String(q.n),qd=el("div","q");
+    var o=el("div","opts"+(q.opts?"":" pics"));var n=q.opts?q.opts.length:3;
+    picks[key]={q:q,ans:q.ans,btns:[]};
+    for(var i=0;i<n;i++){
+      var b=el("button","opt","<b>("+L[i]+")</b><span>"+(q.opts?esc(q.opts[i]):"")+"</span>");b.type="button";b.dataset.l=L[i];b.setAttribute("aria-pressed","false");
+      (function(b){b.addEventListener("click",function(){var P=picks[key];if(P.locked)return;
+        P.btns.forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});state.a[key]=b.dataset.l;save();});})(b);
+      picks[key].btns.push(b);o.appendChild(b);
+    }
+    qd.appendChild(o);wrap.appendChild(qd);
+    if(state.a[key])picks[key].btns.forEach(function(x){x.setAttribute("aria-pressed",String(state.a[key]===x.dataset.l));});
+  });
+  var act=el("div","actions");
+  var chk=el("button","btn primary","對答案");chk.type="button";
+  var rst=el("button","btn","重新作答");rst.type="button";
+  var ver=el("span","verdict");
+  act.appendChild(chk);act.appendChild(rst);act.appendChild(ver);wrap.appendChild(act);
+  var notes=el("div","notes");notes.hidden=true;
+  (U.u.notes||[]).forEach(function(nt){
+    var h='<div class="note"><h4>第 '+nt.n+' 題解析　答案 ('+esc(U.u.qs[0].ans)+')</h4><span class="lab">答題關鍵</span><p>'+esc(nt.key)+'</p>';
+    if(nt.wrong&&nt.wrong.length)h+='<span class="lab w">其他選項為什麼不對</span><ul>'+nt.wrong.map(function(x){return"<li>"+esc(x)+"</li>";}).join("")+"</ul>";
+    if(nt.words)h+='<span class="lab v">單字</span><p>'+esc(nt.words)+"</p>";
+    notes.insertAdjacentHTML("beforeend",h+"</div>");});
+  wrap.appendChild(notes);
+  function grade(){
+    var all=0,ok=0;
+    Object.keys(picks).forEach(function(k){var P=picks[k];P.locked=true;all++;
+      var got=(P.btns.filter(function(x){return x.getAttribute("aria-pressed")==="true";})[0]||{dataset:{}}).dataset.l||"";
+      if(got===P.ans)ok++;
+      P.btns.forEach(function(x){x.disabled=true;var l=x.dataset.l;if(P.ans===l)x.classList.add("right");else if(got===l)x.classList.add("wrong");});
+      state.done[k]=(got===P.ans)?1:0;});
+    ver.textContent=ok===all?"答對 ✓":"答錯 ✗";ver.className="verdict "+(ok===all?"ok":"bad");
+    notes.hidden=false;setSub(U,true);chk.disabled=true;save();refresh();
+  }
+  chk.addEventListener("click",function(){
+    var empty=Object.keys(picks).some(function(k){return !picks[k].btns.some(function(x){return x.getAttribute("aria-pressed")==="true";});});
+    if(empty&&!confirm("還沒選答案，確定要對答案嗎？"))return;grade();});
+  rst.addEventListener("click",function(){Object.keys(picks).forEach(function(k){var P=picks[k];P.locked=false;P.btns.forEach(function(x){x.disabled=false;x.classList.remove("right","wrong");x.setAttribute("aria-pressed","false");});delete state.a[k];delete state.done[k];});
+    ver.textContent="";chk.disabled=false;notes.hidden=true;setSub(U,subMode==="show");save();refresh();});
+  if(Object.keys(picks).every(function(k){return state.done[k]!==undefined;}))setTimeout(grade,0);
+  return wrap;
+}
+function render(){
+  var toc=document.getElementById("toc"),qm=document.getElementById("qmap");
+  DATA.forEach(function(sec){
+    var s=el("section","sec");s.id=sec.id;
+    s.appendChild(el("h2",null,esc(sec.title)));
+    s.appendChild(el("p","rule",esc(sec.rule)));
+    sec.units.forEach(function(u){s.appendChild(buildUnit(sec,u));});
+    app.appendChild(s);
+    var a=el("a",null,esc(sec.title));a.href="#"+sec.id;toc.appendChild(a);
+    sec.units.forEach(function(u){u.qs.forEach(function(q){var a=el("a",null,q.n);a.href="#"+u.id;a.dataset.n=q.n;qm.appendChild(a);});});
+  });
+  refresh();
+}
+function refresh(){
+  var tot=0,ok=0,done=0;
+  document.querySelectorAll("#qmap a").forEach(function(a){var k=a.dataset.n;tot++;a.className="";if(state.done[k]!==undefined){done++;if(state.done[k]){ok++;a.className="ok";}else a.className="bad";}});
+  document.getElementById("tally").textContent="已作答 "+done+"/"+tot+"　答對 "+ok;
+}
+function mark(U,li){
+  if(li===lastLine&&U===cur)return;lastLine=li;
+  U.sub.querySelectorAll("p").forEach(function(p){p.classList.toggle("cur",+p.dataset.i===li);});
+  if(li>=0){document.getElementById("now").textContent=U.u.label+"　"+U.u.sub[li][1];var p=U.sub.querySelector('p[data-i="'+li+'"]');if(p&&!U.sub.hidden){var r=p.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-10)p.scrollIntoView({block:"center",behavior:"smooth"});}}
+}
+
+// ---------- recorded audio ----------
+function toggle(U){
+  if(!U.t){if(ttsU===U){ttsStop();return;}ttsRun(U,fullSeq(U));return;}
+  if(cur===U&&aud&&!aud.paused){aud.pause();return;}
+  if(cur===U&&aud&&aud.currentTime>0&&aud.currentTime<U.t.e-0.2&&!lineMode&&aud.getAttribute("src")===U.u.audio){aud.play();return;}
+  start(U,U.t.s,U.t.e,false);
+}
+function stopAudio(){if(aud&&!aud.paused)aud.pause();}
+function start(U,from,to,line){
+  ttsStop();
+  if(cur&&cur!==U)paint(cur,false);
+  cur=U;stopAt=to;lineMode=line;
+  var go=function(){try{aud.currentTime=from;}catch(e){}aud.playbackRate=rate;var p=aud.play();if(p&&p.catch)p.catch(function(e){status("無法播放："+e.message);});};
+  if(aud.getAttribute("src")!==U.u.audio){aud.setAttribute("src",U.u.audio);aud.addEventListener("loadedmetadata",go,{once:true});aud.load();}
+  else if(aud.readyState<1){aud.addEventListener("loadedmetadata",go,{once:true});aud.load();}else go();
+}
+function paint(U,on){U.btn.classList.toggle("on",on);U.btn.innerHTML=(on?PAUSE+"<span>停止</span>":PLAY+"<span>播放這一題</span>");}
+if(aud){
+  aud.addEventListener("play",function(){if(cur)paint(cur,true);});
+  aud.addEventListener("pause",function(){if(cur&&cur.t)paint(cur,false);});
+  aud.addEventListener("waiting",function(){status("錄音載入中……");});
+  aud.addEventListener("playing",function(){status("");});
+  aud.addEventListener("error",function(){if(aud.getAttribute("src"))status("錄音檔無法載入，請確認網路連線。");});
+  aud.addEventListener("timeupdate",function(){
+    if(!cur||!cur.t)return;var t=aud.currentTime,T=cur.t;
+    if(stopAt!=null&&t>=stopAt){aud.pause();stopAt=null;return;}
+    var f=Math.min(1,Math.max(0,(t-T.s)/(T.e-T.s)));cur.prog.firstChild.style.width=(f*100)+"%";cur.time.textContent=fmt(t-T.s)+" / "+fmt(T.e-T.s);
+    var li=-1;for(var i=0;i<T.lines.length;i++){if(t>=T.lines[i][0]-0.05)li=i;}
+    var endFirst=T.lines[T.lines.length-1][1]+0.6;if(t>endFirst)li=-1;
+    mark(cur,li);
+  });
+}
+document.querySelectorAll("[data-rate]").forEach(function(b){b.addEventListener("click",function(){rate=+b.dataset.rate;if(aud)aud.playbackRate=rate;document.querySelectorAll("[data-rate]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});});});
+function setMode(m){subMode=m;try{localStorage.setItem(KEY+"-sub",m);}catch(e){}document.querySelectorAll("[data-sub]").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.sub===m));});
+  units.forEach(function(U){var graded=U.box.querySelector(".verdict").textContent;setSub(U,m==="show"||!!graded);});}
+document.querySelectorAll("[data-sub]").forEach(function(b){b.addEventListener("click",function(){setMode(b.dataset.sub);});});
+document.getElementById("resetAll").addEventListener("click",function(){if(!confirm("清除全部作答紀錄？"))return;state={a:{},done:{}};save();location.reload();});
+if(!window.HAS_AUDIO&&!synth)status("這個瀏覽器不支援語音朗讀，請改用 Chrome、Edge 或 Safari。");
+window.addEventListener("pagehide",function(){if(synth)synth.cancel();});
+render();setMode(subMode);
+})();
+</script>
+<script data-gw>window.GW_TARGETS=["#app"];window.GW_TAP_ONLY=".sub p";</script>
+<script src="lexicon.js?v=20261202a" data-gw></script>
+<script src="../gsat-exam/vocab-hover.js?v=20261202a" data-gw></script>
+<script src="../tracker-config.js?v=20261201a"></script>
+<script src="../tracker.js?v=20261201a"></script>
+<script src="../exam-tracker.js?v=20261202a"></script>
+</body>
+</html>
