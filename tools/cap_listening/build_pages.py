@@ -1,3 +1,4 @@
+raise SystemExit('已停用：會考英聽頁面改由 tools/cap_listen/build_pages.py 產生，執行本檔會蓋掉新版。')
 import json, re, difflib, sys, os
 sys.path.insert(0, '/home/claude/lis/work')
 from notes import notes

@@ -224,4 +224,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit('已停用：聽力模擬題頁面改由 tools/cap_listen/build_pages.py 產生，執行本檔會蓋掉新版。')
