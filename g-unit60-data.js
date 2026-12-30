@@ -49,7 +49,7 @@ window.FLASHCARD_UNITS = {
     "pos": "n.",
     "definition": "a pencil or stick of colored chalk or wax, used for drawing",
     "chinese": "蠟筆",
-    "sentence": "Little Emma opened her brand-new box of wax __________ss and began coloring the sunshine bright golden yellow.",
+    "sentence": "Little Emma opened her brand-new box of wax __________s and began coloring the sunshine bright golden yellow.",
     "translation": "小艾瑪打開了她嶄新的蠟______盒，開始將陽光塗成鮮豔的金黃色。",
     "lookup": {
      "english": "a pencil or stick of colored chalk or wax, used for drawing",

@@ -35,7 +35,7 @@ const VOCAB = [
     "pos": "n.",
     "cn_def": "蠟筆",
     "en_def": "a pencil or stick of colored chalk or wax, used for drawing",
-    "sentence": "Little Emma opened her brand-new box of wax {{BLANK}}ss and began coloring the sunshine bright golden yellow.",
+    "sentence": "Little Emma opened her brand-new box of wax {{BLANK}}s and began coloring the sunshine bright golden yellow.",
     "cn": "小艾瑪打開了她嶄新的蠟______盒，開始將陽光塗成鮮豔的金黃色。"
   },
   {

@@ -10,7 +10,7 @@ window.FLASHCARD_UNITS = {
     "pos": "n.",
     "definition": "an example or single occurrence of something",
     "chinese": "例子；實例",
-    "sentence": "The science teacher cited several clear __________ss of global warming melting polar ice sheets, convincing the entire class.",
+    "sentence": "The science teacher cited several clear __________s of global warming melting polar ice sheets, convincing the entire class.",
     "translation": "自然老師舉出了全球暖化融化極地冰原的幾個明確______，使全班同學心服口服。",
     "lookup": {
      "english": "an example or single occurrence of something",

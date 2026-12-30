@@ -11,7 +11,7 @@ const VOCAB = [
     "pos": "n.",
     "cn_def": "例子；實例",
     "en_def": "an example or single occurrence of something",
-    "sentence": "The science teacher cited several clear {{BLANK}}ss of global warming melting polar ice sheets, convincing the entire class.",
+    "sentence": "The science teacher cited several clear {{BLANK}}s of global warming melting polar ice sheets, convincing the entire class.",
     "cn": "自然老師舉出了全球暖化融化極地冰原的幾個明確______，使全班同學心服口服。"
   },
   {
