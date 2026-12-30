@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "an example or single occurrence of something",
     "chinese": "例子；實例",
     "sentence": "The science teacher cited several clear __________s of global warming melting polar ice sheets, convincing the entire class.",
-    "translation": "自然老師舉出了全球暖化融化極地冰原的幾個明確______，使全班同學心服口服。",
+    "translation": "自然老師舉出了全球暖化融化極地冰原的幾個明確例子，使全班同學心服口服。",
     "lookup": {
      "english": "an example or single occurrence of something",
      "chinese": "例子；實例"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a quick or informal test of knowledge or comprehension; to test",
     "chinese": "隨堂測驗；小考",
     "sentence": "Our geography teacher gave us an unannounced pop __________ on world capitals, but most students answered all questions correctly.",
-    "translation": "我們的地理老師對世界各國首都進行了一次突擊隨堂______，但大多數學生都正確回答了所有問題。",
+    "translation": "我們的地理老師對世界各國首都進行了一次突擊隨堂測驗，但大多數學生都正確回答了所有問題。",
     "lookup": {
      "english": "a quick or informal test of knowledge or comprehension; to test",
      "chinese": "隨堂測驗；小考"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a formal test of a person's knowledge or proficiency in a subject",
     "chinese": "考試；測驗",
     "sentence": "University students spent two weeks in the quiet library preparing for their final chemistry __________, studying late into the night.",
-    "translation": "大學生們在安靜的圖書館度過了兩週時間，準備期末化學______，每天都讀書研習到深夜。",
+    "translation": "大學生們在安靜的圖書館度過了兩週時間，準備期末化學考試，每天都讀書研習到深夜。",
     "lookup": {
      "english": "a formal test of a person's knowledge or proficiency in a subject",
      "chinese": "考試；測驗"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the number of points, goals, or runs achieved in a game; to gain points",
     "chinese": "分數；得分；成績",
     "sentence": "Kevin achieved a perfect __________ on his mathematics midterm, earning praise from both his proud parents and his teacher.",
-    "translation": "凱文在數學期中考中獲得了滿分______，贏得了自豪的父母和老師的一致讚揚。",
+    "translation": "凱文在數學期中考中獲得了滿分成績，贏得了自豪的父母和老師的一致讚揚。",
     "lookup": {
      "english": "the number of points, goals, or runs achieved in a game; to gain points",
      "chinese": "分數；得分；成績"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the best performance achieved; an account kept in writing; audio",
     "chinese": "紀錄；記錄；唱片",
     "sentence": "The Jamaican sprinter broke the world 100-meter running __________ yesterday, crossing the finish line in under ten seconds.",
-    "translation": "牙買加短跑選手昨天打破了世界百公尺賽跑______，在十秒以內衝過了終點線。",
+    "translation": "牙買加短跑選手昨天打破了世界百公尺賽跑紀錄，在十秒以內衝過了終點線。",
     "lookup": {
      "english": "the best performance achieved; an account kept in writing; audio",
      "chinese": "紀錄；記錄；唱片"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a school or class for young children, usually aged five to six",
     "chinese": "幼兒園",
     "sentence": "The excited five-year-old boy carried his colorful lunchbox into __________ this morning, meeting his new classmates cheerfully.",
-    "translation": "興奮的五歲小男孩今天早上帶著色彩繽紛的便當盒走進______，開心地與新同學們見面。",
+    "translation": "興奮的五歲小男孩今天早上帶著色彩繽紛的便當盒走進幼兒園，開心地與新同學們見面。",
     "lookup": {
      "english": "a school or class for young children, usually aged five to six",
      "chinese": "幼兒園"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a long wooden plank balanced on a central point for children to play on",
     "chinese": "翹翹板",
     "sentence": "Two happy little girls sat on opposite ends of the park __________, giggling loudly as they pushed themselves up and down.",
-    "translation": "兩個快樂的小女孩坐在公園______的兩端，一邊上下擺動一邊大聲咯咯笑著。",
+    "translation": "兩個快樂的小女孩坐在公園翹翹板的兩端，一邊上下擺動一邊大聲咯咯笑著。",
     "lookup": {
      "english": "a long wooden plank balanced on a central point for children to play on",
      "chinese": "翹翹板"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a seat suspended by ropes or chains for swinging back and forth",
     "chinese": "鞦韆；擺動",
     "sentence": "Children rushed toward the playground __________ as soon as the afternoon school bell rang, eager to soar high into the air.",
-    "translation": "下午放學鐘聲一響，孩子們便奔向操場上的______，渴望高高盪向空中。",
+    "translation": "下午放學鐘聲一響，孩子們便奔向操場上的鞦韆，渴望高高盪向空中。",
     "lookup": {
      "english": "a seat suspended by ropes or chains for swinging back and forth",
      "chinese": "鞦韆；擺動"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a small rubber bag filled with air or helium, used as a child's toy",
     "chinese": "氣球",
     "sentence": "The birthday clown handed each cheerful child a colorful helium __________ shaped like a funny cartoon animal.",
-    "translation": "生日派對上的小丑遞給每個開心的小孩一個形狀像搞笑卡通動物的彩色氦氣______。",
+    "translation": "生日派對上的小丑遞給每個開心的小孩一個形狀像搞笑卡通動物的彩色氦氣氣球。",
     "lookup": {
      "english": "a small rubber bag filled with air or helium, used as a child's toy",
      "chinese": "氣球"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the process of receiving or giving systematic instruction, especially at school",
     "chinese": "教育",
     "sentence": "The government invested millions of tax dollars into public __________, ensuring that every rural school has modern computers.",
-    "translation": "政府在公共______方面投入了數百萬稅收，確保每所偏鄉學校都能擁有現代化的電腦。",
+    "translation": "政府在公共教育方面投入了數百萬稅收，確保每所偏鄉學校都能擁有現代化的電腦。",
     "lookup": {
      "english": "the process of receiving or giving systematic instruction, especially at school",
      "chinese": "教育"

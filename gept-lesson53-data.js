@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "操作；運作；手術",
     "en_def": "the action of functioning; a medical surgery or organized process",
     "sentence": "The surgical team performed a difficult heart {{BLANK}} yesterday morning, and the patient is now resting quietly in the hospital.",
-    "cn": "手術團隊昨天早上執行了一場難度很高的心臟______，病人現在正在醫院裡安靜休養。"
+    "cn": "手術團隊昨天早上執行了一場難度很高的心臟手術，病人現在正在醫院裡安靜休養。"
   },
   {
     "word": "robot",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "機器人",
     "en_def": "a machine capable of carrying out a complex series of actions automatically",
     "sentence": "The modern electronics factory uses an intelligent industrial {{BLANK}} to assemble delicate computer parts with high precision.",
-    "cn": "這座現代電子工廠使用一台智慧型工業______，以極高的精確度組裝精密的電腦零件。"
+    "cn": "這座現代電子工廠使用一台智慧型工業機器人，以極高的精確度組裝精密的電腦零件。"
   },
   {
     "word": "maintain",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "維持；保養；維修",
     "en_def": "to cause or enable a condition or state of affairs to continue; service",
     "sentence": "Building owners must regularly {{BLANK}} their fire alarm systems, so everyone inside the high-rise can evacuate quickly in an emergency.",
-    "cn": "大樓業主必須定期______他們的火警系統，以便高樓內的所有人在緊急情況下能迅速疏散。"
+    "cn": "大樓業主必須定期維護他們的火警系統，以便高樓內的所有人在緊急情況下能迅速疏散。"
   },
   {
     "word": "produce",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "生產；製造；農產品",
     "en_def": "to make or manufacture from components or raw materials; fresh food",
     "sentence": "The fertile agricultural valley can {{BLANK}} tons of fresh sweet melons each summer, which are shipped to supermarkets nationwide.",
-    "cn": "這座肥沃的農業山谷每年夏天都能______數噸新鮮甜瓜，並運往全國各地的超市。"
+    "cn": "這座肥沃的農業山谷每年夏天都能生產數噸新鮮甜瓜，並運往全國各地的超市。"
   },
   {
     "word": "production",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "生產；製造；產量",
     "en_def": "the action of manufacturing from raw materials, or a theatrical work",
     "sentence": "The local car factory temporarily stopped automobile {{BLANK}} because of a severe worldwide shortage of essential computer chips.",
-    "cn": "這家本地汽車工廠暫時停止了汽車______，因為全球嚴重短缺關鍵電腦晶片。"
+    "cn": "這家本地汽車工廠暫時停止了汽車生產，因為全球嚴重短缺關鍵電腦晶片。"
   },
   {
     "word": "repair",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "修理；修復",
     "en_def": "to restore something damaged, faulty, or worn to a good condition",
     "sentence": "The experienced mechanic needed three hours to {{BLANK}} the cracked water pipe, and clean water flowed into our house again.",
-    "cn": "經驗豐富的技工花了三個小時才______好破裂的水管，乾淨的水隨後又流進了我們家。"
+    "cn": "經驗豐富的技工花了三個小時才修理好破裂的水管，乾淨的水隨後又流進了我們家。"
   },
   {
     "word": "ancient",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "古代的；古老的",
     "en_def": "belonging to the very distant past and no longer in existence",
     "sentence": "Archaeologists discovered an {{BLANK}} stone tomb buried deep beneath the desert sand, which contained valuable gold artifacts.",
-    "cn": "考古學家在沙漠深處發現了一座埋藏很深的______石墓，裡面藏有珍貴的黃金文物。"
+    "cn": "考古學家在沙漠深處發現了一座埋藏很深的古代石墓，裡面藏有珍貴的黃金文物。"
   },
   {
     "word": "recent",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "最近的；近來的",
     "en_def": "having happened, begun, or been done not long ago or lately",
     "sentence": "A {{BLANK}} medical study indicates that walking for thirty minutes every day greatly reduces the risk of heart disease.",
-    "cn": "一項______醫學研究指出，每天散步三十分鐘可顯著降低罹患心臟病的風險。"
+    "cn": "一項近期醫學研究指出，每天散步三十分鐘可顯著降低罹患心臟病的風險。"
   },
   {
     "word": "calendar",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "日曆；行事曆",
     "en_def": "a chart or series of pages showing the days, weeks, and months of a year",
     "sentence": "Teacher Linda marked the upcoming school sports day on her desk {{BLANK}}, reminding all the students to practice running.",
-    "cn": "琳達老師在她桌上的______上標記了即將到來的學校運動會，提醒所有學生練習跑步。"
+    "cn": "琳達老師在她桌上的日曆上標記了即將到來的學校運動會，提醒所有學生練習跑步。"
   },
   {
     "word": "period",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "期間；時代；句點",
     "en_def": "a length or portion of time; a punctuation mark",
     "sentence": "The famous artist lived in Paris for a brief {{BLANK}} during his youth, where he created his finest oil paintings.",
-    "cn": "這位著名藝術家在青年時期曾在巴黎度過了一段短暫的______，在那裡他創作了他最好的油畫。"
+    "cn": "這位著名藝術家在青年時期曾在巴黎度過了一段短暫的時期，在那裡他創作了他最好的油畫。"
   }
 ];
 

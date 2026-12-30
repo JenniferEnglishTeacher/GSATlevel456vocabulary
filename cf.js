@@ -101,6 +101,7 @@
   function questionNode(item, onAnswer) {
     const { q, g, z, u } = item;
     const box = el("div", "cf-q");
+    box.dataset.words = `${z}-${u}`; // whose words file the pop-up uses (cf-wrong.html mixes units)
     const kind = q.k === "cz" ? "例句選對字" : "判斷真意";
     let prompt;
     if (q.k === "cz") prompt = `<p class="cf-q-ask">選出最適合填入空格的字：</p><p class="cf-q-text">${esc(q.q).replace("_____", '<span class="cf-blank">_____</span>')}</p>`;

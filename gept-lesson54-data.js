@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "每日的；日常的",
     "en_def": "done, produced, or occurring every day or every weekday",
     "sentence": "The city newspaper publishes a {{BLANK}} evening edition, providing commuters with the latest traffic and economic news.",
-    "cn": "這家市立報社發行______晚報，為通勤族提供最新的交通與經濟新聞。"
+    "cn": "這家市立報社發行每日晚報，為通勤族提供最新的交通與經濟新聞。"
   },
   {
     "word": "weekly",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "每週的；週報",
     "en_def": "done, produced, or occurring once every week",
     "sentence": "Our English teacher assigned a {{BLANK}} reading journal, and each student must summarize a storybook every Friday.",
-    "cn": "我們的英語老師指派了一份______閱讀日誌，每位學生每週五都必須總結一本故事書。"
+    "cn": "我們的英語老師指派了一份每週閱讀日誌，每位學生每週五都必須總結一本故事書。"
   },
   {
     "word": "weekday",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "平日；工作日",
     "en_def": "any day of the week except Sunday and Saturday",
     "sentence": "The public library is usually very quiet on a {{BLANK}}, but on weekends it fills with noisy children and readers.",
-    "cn": "公共圖書館在______通常非常安靜，但一到週末就擠滿了喧鬧的孩子和讀者。"
+    "cn": "公共圖書館在平日通常非常安靜，但一到週末就擠滿了喧鬧的孩子和讀者。"
   },
   {
     "word": "monthly",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "每月的；月刊",
     "en_def": "done, produced, or occurring once every month",
     "sentence": "My family pays a fixed {{BLANK}} rent for our downtown apartment, which is due on the first day of each calendar month.",
-    "cn": "我的家人為我們市中心的公寓支付固定的______租金，該租金在每個曆月的第一天到期。"
+    "cn": "我的家人為我們市中心的公寓支付固定的每月租金，該租金在每個曆月的第一天到期。"
   },
   {
     "word": "yearly",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "每年的；一年一度的",
     "en_def": "done, produced, or occurring once every year; annual",
     "sentence": "The international tech company holds its {{BLANK}} sales convention in Tokyo, inviting top regional branch managers.",
-    "cn": "這家跨國科技公司在東京舉辦其______銷售大會，邀請各地的優秀分公司經理。"
+    "cn": "這家跨國科技公司在東京舉辦其年度銷售大會，邀請各地的優秀分公司經理。"
   },
   {
     "word": "century",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "世紀；一百年",
     "en_def": "a period of one hundred years",
     "sentence": "This majestic Gothic cathedral was built in the twelfth {{BLANK}}, and its stone towers have stood firm for hundreds of years.",
-    "cn": "這座宏偉的哥德式大教堂建於十二______，其石塔數百年來一直屹立不搖。"
+    "cn": "這座宏偉的哥德式大教堂建於十二世紀，其石塔數百年來一直屹立不搖。"
   },
   {
     "word": "midnight",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "午夜；半夜十二點",
     "en_def": "twelve o'clock in the middle of the night",
     "sentence": "The diligent university student stayed up until {{BLANK}} studying chemistry, but she still woke up early the next morning.",
-    "cn": "那位勤奮的大學生熬夜研讀化學直到______，但第二天早晨她依然很早就醒來了。"
+    "cn": "那位勤奮的大學生熬夜研讀化學直到午夜，但第二天早晨她依然很早就醒來了。"
   },
   {
     "word": "dawn",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "黎明；拂曉；破曉",
     "en_def": "the first appearance of light in the sky before sunrise",
     "sentence": "Fishermen launched their wooden boats into the bay at {{BLANK}}, hoping to catch fresh tuna before the morning sun rose high.",
-    "cn": "漁民們在______將木船駛入海灣，希望能趕在清晨太陽升起之前捕獲新鮮的鮪魚。"
+    "cn": "漁民們在黎明時分將木船駛入海灣，希望能趕在清晨太陽升起之前捕獲新鮮的鮪魚。"
   },
   {
     "word": "course",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "課程；路線；進程",
     "en_def": "a series of lessons or lectures; path or trajectory",
     "sentence": "Mary enrolled in an intensive conversation {{BLANK}} this winter, and her spoken English improved significantly in eight weeks.",
-    "cn": "瑪麗今年冬天報名了一門密集會話______，她的英語口說能力在八週內有了顯著進步。"
+    "cn": "瑪麗今年冬天報名了一門密集會話課程，她的英語口說能力在八週內有了顯著進步。"
   },
   {
     "word": "subject",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "學科；科目；主題",
     "en_def": "a branch of knowledge studied in a school or college; topic",
     "sentence": "Mathematics is my brother's favorite academic {{BLANK}}, because he loves solving challenging number puzzles and geometry problems.",
-    "cn": "數學是我弟弟最喜歡的學術______，因為他熱愛解答具有挑戰性的數字謎題和幾何題目。"
+    "cn": "數學是我弟弟最喜歡的學術科目，因為他熱愛解答具有挑戰性的數字謎題和幾何題目。"
   }
 ];
 

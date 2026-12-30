@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a machine with moving parts that converts power into motion",
     "chinese": "引擎；發動機",
     "sentence": "The driver turned the key to start the car __________, and the vehicle moved smoothly onto the highway toward Taipei.",
-    "translation": "司機轉動鑰匙發動了汽車______，車輛便平穩地駛上前往台北的公路。",
+    "translation": "司機轉動鑰匙發動了汽車引擎，車輛便平穩地駛上前往台北的公路。",
     "lookup": {
      "english": "a machine with moving parts that converts power into motion",
      "chinese": "引擎；發動機"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a tough, elastic substance made from the sap of tropical trees",
     "chinese": "橡膠；橡膠的",
     "sentence": "Waterproof boots are usually made of thick __________, so factory workers can keep their feet dry when working in wet areas.",
-    "translation": "防水靴通常由厚______製成，因此工廠工人在潮濕區域工作時能保持雙腳乾燥。",
+    "translation": "防水靴通常由厚橡膠製成，因此工廠工人在潮濕區域工作時能保持雙腳乾燥。",
     "lookup": {
      "english": "a tough, elastic substance made from the sap of tropical trees",
      "chinese": "橡膠；橡膠的"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a circular object that revolves on an axle to allow movement",
     "chinese": "車輪；方向盤",
     "sentence": "The bicycle mechanic quickly replaced the damaged front __________ so that the boy could ride safely around the neighborhood.",
-    "translation": "自行車技工迅速更換了損壞的前______，好讓小男孩可以在社區附近安全騎車。",
+    "translation": "自行車技工迅速更換了損壞的前輪，好讓小男孩可以在社區附近安全騎車。",
     "lookup": {
      "english": "a circular object that revolves on an axle to allow movement",
      "chinese": "車輪；方向盤"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a strong, hard magnetic silver-gray metal; to smooth clothes",
     "chinese": "鐵；熨斗；熨燙",
     "sentence": "My grandmother asked me to __________ my school uniform shirts before Monday morning so they would look neat and clean.",
-    "translation": "我祖母要求我在星期一早上之前先______好學校制服襯衫，這樣看起來才會整潔乾淨。",
+    "translation": "我祖母要求我在星期一早上之前先熨燙好學校制服襯衫，這樣看起來才會整潔乾淨。",
     "lookup": {
      "english": "a strong, hard magnetic silver-gray metal; to smooth clothes",
      "chinese": "鐵；熨斗；熨燙"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a solid material that is hard, shiny, and good at conducting heat",
     "chinese": "金屬；金屬製的",
     "sentence": "Heavy cooking pots are usually made of strong __________, and they conduct heat quickly over an open kitchen fire.",
-    "translation": "厚重的烹飪鍋通常由堅固的______製成，它們在開放的廚房爐火上能快速導熱。",
+    "translation": "厚重的烹飪鍋通常由堅固的金屬製成，它們在開放的廚房爐火上能快速導熱。",
     "lookup": {
      "english": "a solid material that is hard, shiny, and good at conducting heat",
      "chinese": "金屬；金屬製的"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "physical strength or power; to compel someone to do something",
     "chinese": "力量；武力；強迫",
     "sentence": "The fierce typhoon wind struck the coastal town with enormous __________, and several old trees were blown down onto the street.",
-    "translation": "猛烈的颱風以巨大的______襲擊了沿海小鎮，幾棵老樹被吹倒在街道上。",
+    "translation": "猛烈的颱風以巨大的力量襲擊了沿海小鎮，幾棵老樹被吹倒在街道上。",
     "lookup": {
      "english": "physical strength or power; to compel someone to do something",
      "chinese": "力量；武力；強迫"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the ability to do something or act in a particular way; energy",
     "chinese": "力量；電力；權力",
     "sentence": "The sudden summer thunderstorm knocked down electrical wires, and the whole neighborhood lost electrical __________ for two hours.",
-    "translation": "突如其來的夏日雷陣雨擊斷了電線，整個社區失去了電______長達兩小時。",
+    "translation": "突如其來的夏日雷陣雨擊斷了電線，整個社區失去了電力長達兩小時。",
     "lookup": {
      "english": "the ability to do something or act in a particular way; energy",
      "chinese": "力量；電力；權力"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "having great power, strength, influence, or physical force",
     "chinese": "強大的；強而有力的",
     "sentence": "The cargo truck has a very __________ diesel engine, so it can easily carry tons of heavy building supplies up steep mountain roads.",
-    "translation": "這輛貨車配備了非常______的柴油引擎，因此能輕鬆運載數噸沉重的建築材料攀登陡峭山路。",
+    "translation": "這輛貨車配備了非常強大的柴油引擎，因此能輕鬆運載數噸沉重的建築材料攀登陡峭山路。",
     "lookup": {
      "english": "having great power, strength, influence, or physical force",
      "chinese": "強大的；強而有力的"

@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "amount of sound; a single book in a set; quantity of space",
     "chinese": "音量；卷；冊；容量",
     "sentence": "The library was very quiet, so the librarian asked the student to turn down the __________ on his headphones.",
-    "translation": "圖書館裡非常安靜，因此圖書館員要求那位學生將耳機上的______調小。",
+    "translation": "圖書館裡非常安靜，因此圖書館員要求那位學生將耳機上的音量調小。",
     "lookup": {
      "english": "amount of sound; a single book in a set; quantity of space",
      "chinese": "音量；卷；冊；容量"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a sheet of information in the form of a table, graph, or diagram",
     "chinese": "圖表；排行榜",
     "sentence": "The economics teacher projected a detailed bar __________ on the screen, showing the steady rise in inflation over ten years.",
-    "translation": "經濟學老師在螢幕上投影了一張詳細的長條______，顯示過去十年來通貨膨脹的持續上升。",
+    "translation": "經濟學老師在螢幕上投影了一張詳細的長條圖，顯示過去十年來通貨膨脹的持續上升。",
     "lookup": {
      "english": "a sheet of information in the form of a table, graph, or diagram",
      "chinese": "圖表；排行榜"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the name of a book, composition, or other artistic work; formal rank",
     "chinese": "標題；書名；頭銜",
     "sentence": "The mystery novel had an intriguing book __________, which immediately caught my attention at the university bookstore.",
-    "translation": "這本懸疑小說有一個引人入勝的書______，在大學書店裡立刻吸引了我的注意。",
+    "translation": "這本懸疑小說有一個引人入勝的書名，在大學書店裡立刻吸引了我的注意。",
     "lookup": {
      "english": "the name of a book, composition, or other artistic work; formal rank",
      "chinese": "標題；書名；頭銜"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a matter dealt with in a text, discourse, or conversation; subject",
     "chinese": "主題；話題",
     "sentence": "Renewable solar energy was the chosen __________ for our debate, and each student presented evidence regarding installation costs.",
-    "translation": "可再生太陽能是我們這次辯論所選定的______，每位學生都提出了有關安裝成本的證據。",
+    "translation": "可再生太陽能是我們這次辯論所選定的主題，每位學生都提出了有關安裝成本的證據。",
     "lookup": {
      "english": "a matter dealt with in a text, discourse, or conversation; subject",
      "chinese": "主題；話題"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a brief record of points written down; a short informal letter",
     "chinese": "筆記；便條；注意",
     "sentence": "During the lecture, diligent students took careful __________s on key vocabulary, reviewing them thoroughly before the exam.",
-    "translation": "在演講期間，勤奮的學生們認真記下了重點單字的______，並在考試前徹底複習。",
+    "translation": "在演講期間，勤奮的學生們認真記下了重點單字的筆記，並在考試前徹底複習。",
     "lookup": {
      "english": "a brief record of points written down; a short informal letter",
      "chinese": "筆記；便條；注意"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a piece of written, printed, or electronic matter providing information",
     "chinese": "文件；公文；證件",
     "sentence": "The lawyer asked his client to sign the legal __________ before submitting the property contract to the city court.",
-    "translation": "律師要求其客戶在將不動產合約提交給地方法院之前，先簽署這份法律______。",
+    "translation": "律師要求其客戶在將不動產合約提交給地方法院之前，先簽署這份法律文件。",
     "lookup": {
      "english": "a piece of written, printed, or electronic matter providing information",
      "chinese": "文件；公文；證件"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a mark or character used as a conventional representation of an object",
     "chinese": "象徵；符號",
     "sentence": "The white dove is recognized worldwide as a gentle __________ of peace, often released at international sporting events.",
-    "translation": "白鴿在全世界都被公認為和平的溫柔______，經常在國際體育賽事中被放飛。",
+    "translation": "白鴿在全世界都被公認為和平的溫柔象徵，經常在國際體育賽事中被放飛。",
     "lookup": {
      "english": "a mark or character used as a conventional representation of an object",
      "chinese": "象徵；符號"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "what is meant by a word, text, concept, or action; significance",
     "chinese": "意思；含義；意義",
     "sentence": "When you encounter an unfamiliar English word while reading, you should look up its exact __________ in a dictionary.",
-    "translation": "當你在閱讀時遇到不熟悉的英文字詞時，你應該在字典裡查閱其確切的______。",
+    "translation": "當你在閱讀時遇到不熟悉的英文字詞時，你應該在字典裡查閱其確切的意思。",
     "lookup": {
      "english": "what is meant by a word, text, concept, or action; significance",
      "chinese": "意思；含義；意義"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a view or judgment formed about something, not necessarily based on fact",
     "chinese": "意見；看法",
     "sentence": "Everyone in the seminar was encouraged to express an honest __________ about the new school dress code policy.",
-    "translation": "研討會上的每個人都被鼓勵針對學校的新制服政策發表坦率的______。",
+    "translation": "研討會上的每個人都被鼓勵針對學校的新制服政策發表坦率的意見。",
     "lookup": {
      "english": "a view or judgment formed about something, not necessarily based on fact",
      "chinese": "意見；看法"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "facts provided or learned about something or someone; data",
     "chinese": "資訊；消息；資料",
     "sentence": "The tourist visitor center provides travelers with free map brochures and useful __________ about scenic local mountain trails.",
-    "translation": "遊客服務中心為旅客提供免費的地圖手冊以及關於本地風景優美的山徑的實用______。",
+    "translation": "遊客服務中心為旅客提供免費的地圖手冊以及關於本地風景優美的山徑的實用資訊。",
     "lookup": {
      "english": "facts provided or learned about something or someone; data",
      "chinese": "資訊；消息；資料"

@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "引擎；發動機",
     "en_def": "a machine with moving parts that converts power into motion",
     "sentence": "The driver turned the key to start the car {{BLANK}}, and the vehicle moved smoothly onto the highway toward Taipei.",
-    "cn": "司機轉動鑰匙發動了汽車______，車輛便平穩地駛上前往台北的公路。"
+    "cn": "司機轉動鑰匙發動了汽車引擎，車輛便平穩地駛上前往台北的公路。"
   },
   {
     "word": "rubber",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "橡膠；橡膠的",
     "en_def": "a tough, elastic substance made from the sap of tropical trees",
     "sentence": "Waterproof boots are usually made of thick {{BLANK}}, so factory workers can keep their feet dry when working in wet areas.",
-    "cn": "防水靴通常由厚______製成，因此工廠工人在潮濕區域工作時能保持雙腳乾燥。"
+    "cn": "防水靴通常由厚橡膠製成，因此工廠工人在潮濕區域工作時能保持雙腳乾燥。"
   },
   {
     "word": "wheel",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "車輪；方向盤",
     "en_def": "a circular object that revolves on an axle to allow movement",
     "sentence": "The bicycle mechanic quickly replaced the damaged front {{BLANK}} so that the boy could ride safely around the neighborhood.",
-    "cn": "自行車技工迅速更換了損壞的前______，好讓小男孩可以在社區附近安全騎車。"
+    "cn": "自行車技工迅速更換了損壞的前輪，好讓小男孩可以在社區附近安全騎車。"
   },
   {
     "word": "iron",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "鐵；熨斗；熨燙",
     "en_def": "a strong, hard magnetic silver-gray metal; to smooth clothes",
     "sentence": "My grandmother asked me to {{BLANK}} my school uniform shirts before Monday morning so they would look neat and clean.",
-    "cn": "我祖母要求我在星期一早上之前先______好學校制服襯衫，這樣看起來才會整潔乾淨。"
+    "cn": "我祖母要求我在星期一早上之前先熨燙好學校制服襯衫，這樣看起來才會整潔乾淨。"
   },
   {
     "word": "metal",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "金屬；金屬製的",
     "en_def": "a solid material that is hard, shiny, and good at conducting heat",
     "sentence": "Heavy cooking pots are usually made of strong {{BLANK}}, and they conduct heat quickly over an open kitchen fire.",
-    "cn": "厚重的烹飪鍋通常由堅固的______製成，它們在開放的廚房爐火上能快速導熱。"
+    "cn": "厚重的烹飪鍋通常由堅固的金屬製成，它們在開放的廚房爐火上能快速導熱。"
   },
   {
     "word": "force",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "力量；武力；強迫",
     "en_def": "physical strength or power; to compel someone to do something",
     "sentence": "The fierce typhoon wind struck the coastal town with enormous {{BLANK}}, and several old trees were blown down onto the street.",
-    "cn": "猛烈的颱風以巨大的______襲擊了沿海小鎮，幾棵老樹被吹倒在街道上。"
+    "cn": "猛烈的颱風以巨大的力量襲擊了沿海小鎮，幾棵老樹被吹倒在街道上。"
   },
   {
     "word": "power",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "力量；電力；權力",
     "en_def": "the ability to do something or act in a particular way; energy",
     "sentence": "The sudden summer thunderstorm knocked down electrical wires, and the whole neighborhood lost electrical {{BLANK}} for two hours.",
-    "cn": "突如其來的夏日雷陣雨擊斷了電線，整個社區失去了電______長達兩小時。"
+    "cn": "突如其來的夏日雷陣雨擊斷了電線，整個社區失去了電力長達兩小時。"
   },
   {
     "word": "powerful",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "強大的；強而有力的",
     "en_def": "having great power, strength, influence, or physical force",
     "sentence": "The cargo truck has a very {{BLANK}} diesel engine, so it can easily carry tons of heavy building supplies up steep mountain roads.",
-    "cn": "這輛貨車配備了非常______的柴油引擎，因此能輕鬆運載數噸沉重的建築材料攀登陡峭山路。"
+    "cn": "這輛貨車配備了非常強大的柴油引擎，因此能輕鬆運載數噸沉重的建築材料攀登陡峭山路。"
   }
 ];
 

@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a formal address or discourse delivered to an audience",
     "chinese": "演講；演說",
     "sentence": "The brave student president delivered an inspiring __________ at the graduation ceremony, encouraging everyone to pursue their dreams.",
-    "translation": "勇敢的學生會長在畢業典禮上發表了一場振奮人心的______，鼓勵大家勇敢追求夢想。",
+    "translation": "勇敢的學生會長在畢業典禮上發表了一場振奮人心的演講，鼓勵大家勇敢追求夢想。",
     "lookup": {
      "english": "a formal address or discourse delivered to an audience",
      "chinese": "演講；演說"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "to talk about something with another person or in a group",
     "chinese": "討論；商討",
     "sentence": "The marketing team will gather in the conference room to __________ new promotional strategies for our summer campaign.",
-    "translation": "行銷團隊將在會議室集合，以______我們夏季活動的新宣傳策略。",
+    "translation": "行銷團隊將在會議室集合，以討論我們夏季活動的新宣傳策略。",
     "lookup": {
      "english": "to talk about something with another person or in a group",
      "chinese": "討論；商討"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the action or process of talking about something to reach a decision",
     "chinese": "討論；研討",
     "sentence": "After two hours of lively class __________, students finally reached a consensus on the topic of their science project.",
-    "translation": "經過兩小時熱烈的課堂______後，學生們終於就他們的科學專案主題達成了共識。",
+    "translation": "經過兩小時熱烈的課堂討論後，學生們終於就他們的科學專案主題達成了共識。",
     "lookup": {
      "english": "the action or process of talking about something to reach a decision",
      "chinese": "討論；研討"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a formal discussion on a particular matter in a public meeting",
     "chinese": "辯論；爭辯",
     "sentence": "The two political candidates participated in a televised presidential __________, exchanging opinions on education and taxation.",
-    "translation": "兩位政治候選人參加了一場電視轉播的總統大選______，就教育與稅收問題交換意見。",
+    "translation": "兩位政治候選人參加了一場電視轉播的總統大選辯論，就教育與稅收問題交換意見。",
     "lookup": {
      "english": "a formal discussion on a particular matter in a public meeting",
      "chinese": "辯論；爭辯"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a printed publication containing news, feature articles, and advertisements",
     "chinese": "報紙",
     "sentence": "My grandfather enjoys reading the morning __________ over hot tea, checking local sports scores and economic editorials.",
-    "translation": "我祖父喜歡邊喝熱茶邊看早______，查看本地體育比分與經濟社論。",
+    "translation": "我祖父喜歡邊喝熱茶邊看早報，查看本地體育比分與經濟社論。",
     "lookup": {
      "english": "a printed publication containing news, feature articles, and advertisements",
      "chinese": "報紙"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a periodical publication containing articles and illustrations",
     "chinese": "雜誌；期刊",
     "sentence": "Sarah subscribed to a popular fashion __________, and she eagerly waits for the glossy issue to arrive in the mail every month.",
-    "translation": "莎拉訂閱了一本受歡迎的時尚______，每個月都熱切期盼精裝期號寄到信箱。",
+    "translation": "莎拉訂閱了一本受歡迎的時尚雜誌，每個月都熱切期盼精裝期號寄到信箱。",
     "lookup": {
      "english": "a periodical publication containing articles and illustrations",
      "chinese": "雜誌；期刊"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a formal account or statement of the results of an investigation; to state",
     "chinese": "報告；報導",
     "sentence": "The environmental agency published an alarming __________ on river pollution, urging the government to shut down illegal factories.",
-    "translation": "環保局發布了一份關於河流污染的令人警惕的______，敦促政府關閉非法工廠。",
+    "translation": "環保局發布了一份關於河流污染的令人警惕的報告，敦促政府關閉非法工廠。",
     "lookup": {
      "english": "a formal account or statement of the results of an investigation; to state",
      "chinese": "報告；報導"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a piece of writing included with others in a newspaper or magazine",
     "chinese": "文章；報導；冠詞",
     "sentence": "David wrote an insightful __________ about artificial intelligence, which was featured prominently on the front page of the journal.",
-    "translation": "戴維寫了一篇關於人工智慧的深刻______，該文顯著地刊登在期刊的頭版上。",
+    "translation": "戴維寫了一篇關於人工智慧的深刻文章，該文顯著地刊登在期刊的頭版上。",
     "lookup": {
      "english": "a piece of writing included with others in a newspaper or magazine",
      "chinese": "文章；報導；冠詞"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "an individual thing or person regarded as single and complete; book division",
     "chinese": "單元；單位",
     "sentence": "Our English textbook is divided into twelve thematic __________s, each focusing on practical everyday conversational skills.",
-    "translation": "我們的英文教科書分為十二個主題______，每個單元都著重於實用的日常會話技能。",
+    "translation": "我們的英文教科書分為十二個主題單元，每個單元都著重於實用的日常會話技能。",
     "lookup": {
      "english": "an individual thing or person regarded as single and complete; book division",
      "chinese": "單元；單位"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a main division of a book, typically with a number or title",
     "chinese": "章節；篇章",
     "sentence": "Before going to sleep, I read the final dramatic __________ of the adventure novel to find out if the hero survived.",
-    "translation": "在睡覺之前，我讀完了這本冒險小說最後一個引人入勝的______，以查明主人公是否生還。",
+    "translation": "在睡覺之前，我讀完了這本冒險小說最後一個引人入勝的章節，以查明主人公是否生還。",
     "lookup": {
      "english": "a main division of a book, typically with a number or title",
      "chinese": "章節；篇章"

@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a picture made using a camera; to take a picture",
     "chinese": "照片；相片；攝影",
     "sentence": "The tourist asked a friendly passerby to take a __________ of his family standing in front of Taipei 101.",
-    "translation": "這位遊客請一位好心的路人幫他站在台北101前面的家人拍一張______。",
+    "translation": "這位遊客請一位好心的路人幫他站在台北101前面的家人拍一張照片。",
     "lookup": {
      "english": "a picture made using a camera; to take a picture",
      "chinese": "照片；相片；攝影"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a visual representation of something produced on a surface; photo",
     "chinese": "圖片；畫像；照片",
     "sentence": "The children drew a colorful __________ of a green dragon and pinned it proudly to the classroom art board.",
-    "translation": "孩子們畫了一張綠色飛龍的彩色______，並自豪地用圖釘釘在教室的藝術展示欄上。",
+    "translation": "孩子們畫了一張綠色飛龍的彩色圖畫，並自豪地用圖釘釘在教室的藝術展示欄上。",
     "lookup": {
      "english": "a visual representation of something produced on a surface; photo",
      "chinese": "圖片；畫像；照片"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the action or skill of using paint; a painted picture",
     "chinese": "油畫；繪畫；畫作",
     "sentence": "The national art gallery purchased an expensive oil __________ painted by a renowned eighteenth-century European master.",
-    "translation": "國家美術館購買了一幅由十八世紀著名的歐洲繪畫大師所創作的昂貴油畫______。",
+    "translation": "國家美術館購買了一幅由十八世紀著名的歐洲繪畫大師所創作的昂貴油畫作品。",
     "lookup": {
      "english": "the action or skill of using paint; a painted picture",
      "chinese": "油畫；繪畫；畫作"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a pencil or stick of colored chalk or wax, used for drawing",
     "chinese": "蠟筆",
     "sentence": "Little Emma opened her brand-new box of wax __________s and began coloring the sunshine bright golden yellow.",
-    "translation": "小艾瑪打開了她嶄新的蠟______盒，開始將陽光塗成鮮豔的金黃色。",
+    "translation": "小艾瑪打開了她嶄新的蠟筆盒，開始將陽光塗成鮮豔的金黃色。",
     "lookup": {
      "english": "a pencil or stick of colored chalk or wax, used for drawing",
      "chinese": "蠟筆"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a printed statement of the money owed for goods or services; paper money",
     "chinese": "帳單；紙鈔；法案",
     "sentence": "After finishing our delicious Italian dinner, father asked the polite waiter to bring our dinner __________.",
-    "translation": "在享用完美味的義大利晚餐後，父親請有禮貌的服務生送上我們的晚餐______。",
+    "translation": "在享用完美味的義大利晚餐後，父親請有禮貌的服務生送上我們的晚餐帳單。",
     "lookup": {
      "english": "a printed statement of the money owed for goods or services; paper money",
      "chinese": "帳單；紙鈔；法案"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "money in coins or notes, as distinct from checks, credit cards, or debt",
     "chinese": "現金；兌現",
     "sentence": "The night market stall only accepts payment in __________, so tourists should carry sufficient coins and paper notes.",
-    "translation": "夜市攤位只接受用______付款，因此遊客應該隨身攜帶足夠的硬幣與紙鈔。",
+    "translation": "夜市攤位只接受用現金付款，因此遊客應該隨身攜帶足夠的硬幣與紙鈔。",
     "lookup": {
      "english": "money in coins or notes, as distinct from checks, credit cards, or debt",
      "chinese": "現金；兌現"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a flat, typically round piece of metal with an official stamp, used as money",
     "chinese": "硬幣；投幣",
     "sentence": "I dropped a ten-dollar metal __________ into the vending machine, and a can of cold green tea dropped into the tray.",
-    "translation": "我將一枚十元金屬______投入販賣機，一罐冰綠茶隨即便掉進托盤中。",
+    "translation": "我將一枚十元金屬硬幣投入販賣機，一罐冰綠茶隨即便掉進托盤中。",
     "lookup": {
      "english": "a flat, typically round piece of metal with an official stamp, used as money",
      "chinese": "硬幣；投幣"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "money received, especially on a regular basis, for work or investments",
     "chinese": "收入；所得",
     "sentence": "A progressive tax system requires families with higher annual __________ to pay a larger proportion of their earnings in tax.",
-    "translation": "累進稅率制度要求每年有較高______的家庭繳納其薪資所得中較大比例的稅款。",
+    "translation": "累進稅率制度要求每年有較高收入的家庭繳納其薪資所得中較大比例的稅款。",
     "lookup": {
      "english": "money received, especially on a regular basis, for work or investments",
      "chinese": "收入；所得"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a price asked for goods or services; to demand an amount",
     "chinese": "費用；收費；控告；衝鋒",
     "sentence": "The hotel provides free Wi-Fi internet access to all guests without any additional hourly __________.",
-    "translation": "這家飯店向所有住客提供免費無線網路連線服務，完全不收任何額外的每小時______。",
+    "translation": "這家飯店向所有住客提供免費無線網路連線服務，完全不收任何額外的每小時費用。",
     "lookup": {
      "english": "a price asked for goods or services; to demand an amount",
      "chinese": "費用；收費；控告；衝鋒"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a payment made to a professional person or institution for advice or services",
     "chinese": "規費；手續費；學雜費",
     "sentence": "University students must pay their tuition __________ at the bank before the first week of classes begins.",
-    "translation": "大學生必須在開學第一週上課開始前，至銀行繳清他們的學雜______。",
+    "translation": "大學生必須在開學第一週上課開始前，至銀行繳清他們的學雜費。",
     "lookup": {
      "english": "a payment made to a professional person or institution for advice or services",
      "chinese": "規費；手續費；學雜費"

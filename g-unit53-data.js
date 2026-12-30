@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the action of functioning; a medical surgery or organized process",
     "chinese": "操作；運作；手術",
     "sentence": "The surgical team performed a difficult heart __________ yesterday morning, and the patient is now resting quietly in the hospital.",
-    "translation": "手術團隊昨天早上執行了一場難度很高的心臟______，病人現在正在醫院裡安靜休養。",
+    "translation": "手術團隊昨天早上執行了一場難度很高的心臟手術，病人現在正在醫院裡安靜休養。",
     "lookup": {
      "english": "the action of functioning; a medical surgery or organized process",
      "chinese": "操作；運作；手術"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a machine capable of carrying out a complex series of actions automatically",
     "chinese": "機器人",
     "sentence": "The modern electronics factory uses an intelligent industrial __________ to assemble delicate computer parts with high precision.",
-    "translation": "這座現代電子工廠使用一台智慧型工業______，以極高的精確度組裝精密的電腦零件。",
+    "translation": "這座現代電子工廠使用一台智慧型工業機器人，以極高的精確度組裝精密的電腦零件。",
     "lookup": {
      "english": "a machine capable of carrying out a complex series of actions automatically",
      "chinese": "機器人"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "to cause or enable a condition or state of affairs to continue; service",
     "chinese": "維持；保養；維修",
     "sentence": "Building owners must regularly __________ their fire alarm systems, so everyone inside the high-rise can evacuate quickly in an emergency.",
-    "translation": "大樓業主必須定期______他們的火警系統，以便高樓內的所有人在緊急情況下能迅速疏散。",
+    "translation": "大樓業主必須定期維護他們的火警系統，以便高樓內的所有人在緊急情況下能迅速疏散。",
     "lookup": {
      "english": "to cause or enable a condition or state of affairs to continue; service",
      "chinese": "維持；保養；維修"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "to make or manufacture from components or raw materials; fresh food",
     "chinese": "生產；製造；農產品",
     "sentence": "The fertile agricultural valley can __________ tons of fresh sweet melons each summer, which are shipped to supermarkets nationwide.",
-    "translation": "這座肥沃的農業山谷每年夏天都能______數噸新鮮甜瓜，並運往全國各地的超市。",
+    "translation": "這座肥沃的農業山谷每年夏天都能生產數噸新鮮甜瓜，並運往全國各地的超市。",
     "lookup": {
      "english": "to make or manufacture from components or raw materials; fresh food",
      "chinese": "生產；製造；農產品"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the action of manufacturing from raw materials, or a theatrical work",
     "chinese": "生產；製造；產量",
     "sentence": "The local car factory temporarily stopped automobile __________ because of a severe worldwide shortage of essential computer chips.",
-    "translation": "這家本地汽車工廠暫時停止了汽車______，因為全球嚴重短缺關鍵電腦晶片。",
+    "translation": "這家本地汽車工廠暫時停止了汽車生產，因為全球嚴重短缺關鍵電腦晶片。",
     "lookup": {
      "english": "the action of manufacturing from raw materials, or a theatrical work",
      "chinese": "生產；製造；產量"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "to restore something damaged, faulty, or worn to a good condition",
     "chinese": "修理；修復",
     "sentence": "The experienced mechanic needed three hours to __________ the cracked water pipe, and clean water flowed into our house again.",
-    "translation": "經驗豐富的技工花了三個小時才______好破裂的水管，乾淨的水隨後又流進了我們家。",
+    "translation": "經驗豐富的技工花了三個小時才修理好破裂的水管，乾淨的水隨後又流進了我們家。",
     "lookup": {
      "english": "to restore something damaged, faulty, or worn to a good condition",
      "chinese": "修理；修復"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "belonging to the very distant past and no longer in existence",
     "chinese": "古代的；古老的",
     "sentence": "Archaeologists discovered an __________ stone tomb buried deep beneath the desert sand, which contained valuable gold artifacts.",
-    "translation": "考古學家在沙漠深處發現了一座埋藏很深的______石墓，裡面藏有珍貴的黃金文物。",
+    "translation": "考古學家在沙漠深處發現了一座埋藏很深的古代石墓，裡面藏有珍貴的黃金文物。",
     "lookup": {
      "english": "belonging to the very distant past and no longer in existence",
      "chinese": "古代的；古老的"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "having happened, begun, or been done not long ago or lately",
     "chinese": "最近的；近來的",
     "sentence": "A __________ medical study indicates that walking for thirty minutes every day greatly reduces the risk of heart disease.",
-    "translation": "一項______醫學研究指出，每天散步三十分鐘可顯著降低罹患心臟病的風險。",
+    "translation": "一項近期醫學研究指出，每天散步三十分鐘可顯著降低罹患心臟病的風險。",
     "lookup": {
      "english": "having happened, begun, or been done not long ago or lately",
      "chinese": "最近的；近來的"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a chart or series of pages showing the days, weeks, and months of a year",
     "chinese": "日曆；行事曆",
     "sentence": "Teacher Linda marked the upcoming school sports day on her desk __________, reminding all the students to practice running.",
-    "translation": "琳達老師在她桌上的______上標記了即將到來的學校運動會，提醒所有學生練習跑步。",
+    "translation": "琳達老師在她桌上的日曆上標記了即將到來的學校運動會，提醒所有學生練習跑步。",
     "lookup": {
      "english": "a chart or series of pages showing the days, weeks, and months of a year",
      "chinese": "日曆；行事曆"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a length or portion of time; a punctuation mark",
     "chinese": "期間；時代；句點",
     "sentence": "The famous artist lived in Paris for a brief __________ during his youth, where he created his finest oil paintings.",
-    "translation": "這位著名藝術家在青年時期曾在巴黎度過了一段短暫的______，在那裡他創作了他最好的油畫。",
+    "translation": "這位著名藝術家在青年時期曾在巴黎度過了一段短暫的時期，在那裡他創作了他最好的油畫。",
     "lookup": {
      "english": "a length or portion of time; a punctuation mark",
      "chinese": "期間；時代；句點"
