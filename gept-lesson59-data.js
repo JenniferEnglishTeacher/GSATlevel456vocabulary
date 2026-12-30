@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "出席；參加；就讀",
     "en_def": "to be present at an event, meeting, or function; to go regularly",
     "sentence": "All international students must {{BLANK}} the orientation seminar on Monday morning to learn about campus safety rules.",
-    "cn": "所有國際學生必須______星期一早上的新生說明會，以了解校園安全規定。"
+    "cn": "所有國際學生必須參加星期一早上的新生說明會，以了解校園安全規定。"
   },
   {
     "word": "attention",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "注意；專注力；注意力",
     "en_def": "notice taken of someone or something; mental focus or awareness",
     "sentence": "The chemistry professor raised her voice to capture the {{BLANK}} of the noisy students sitting in the back row.",
-    "cn": "化學教授提高了說話的音量，以吸引坐在後排吵鬧學生的______。"
+    "cn": "化學教授提高了說話的音量，以吸引坐在後排吵鬧學生的注意。"
   },
   {
     "word": "college",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "學院；大學",
     "en_def": "an educational institution offering higher education or professional training",
     "sentence": "After graduating from high school, my older sister decided to attend a prestigious medical {{BLANK}} in Taipei.",
-    "cn": "高中畢業之後，我的姊姊決定前往台北一所著名的醫科______就讀。"
+    "cn": "高中畢業之後，我的姊姊決定前往台北一所著名的醫科學院就讀。"
   },
   {
     "word": "university",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "大學；綜合大學",
     "en_def": "a high-level educational institution where students study for degrees",
     "sentence": "National Taiwan {{BLANK}} is renowned worldwide for its distinguished professors, advanced research, and historic library.",
-    "cn": "國立台灣______以其傑出的教授、尖端的研究和歷史悠久的圖書館而聞名全球。"
+    "cn": "國立台灣大學以其傑出的教授、尖端的研究和歷史悠久的圖書館而聞名全球。"
   },
   {
     "word": "department",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "學系；部門；科系",
     "en_def": "a specialized division of a large organization, university, or store",
     "sentence": "Professor Lin has served as the chairperson of the English {{BLANK}} for five years, designing creative literature courses.",
-    "cn": "林教授擔任英國語文______主任已有五年之久，期間設計了許多富創意的文學課程。"
+    "cn": "林教授擔任英國語文學系主任已有五年之久，期間設計了許多富創意的文學課程。"
   },
   {
     "word": "semester",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "學期",
     "en_def": "a half-year term in a school or college, typically lasting 15 to 18 weeks",
     "sentence": "During the spring {{BLANK}}, students take five academic courses and participate in several extracurricular clubs.",
-    "cn": "在春季______期間，學生修讀五門學術課程，並參與數個課外社團。"
+    "cn": "在春季學期期間，學生修讀五門學術課程，並參與數個課外社團。"
   },
   {
     "word": "term",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "學期；任期；專門術語",
     "en_def": "a fixed or limited period for which something lasts; word or phrase",
     "sentence": "The mayor's four-year official {{BLANK}} will conclude next December, and citizens will elect a new city leader.",
-    "cn": "市長為期四年的法定公職______將於明年十二月結束，市民屆時將選出新的城市領導人。"
+    "cn": "市長為期四年的法定公職任期將於明年十二月結束，市民屆時將選出新的城市領導人。"
   },
   {
     "word": "campus",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "校園；校區",
     "en_def": "the grounds and buildings of a university, college, or school",
     "sentence": "Students love relaxing on the grassy lawns of the university {{BLANK}} between afternoon classes when the weather is sunny.",
-    "cn": "天氣晴朗時，學生們喜歡在下午課堂空檔於大學______青翠的草坪上放鬆休息。"
+    "cn": "天氣晴朗時，學生們喜歡在下午課堂空檔於大學校園青翠的草坪上放鬆休息。"
   },
   {
     "word": "gym",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "體育館；健身房",
     "en_def": "a gymnasium; a hall or building equipped for physical exercise and sports",
     "sentence": "Jason works out at the neighborhood fitness {{BLANK}} three times a week, lifting weights and running on the treadmill.",
-    "cn": "傑森每週前往社區健身______運動三次，進行重量訓練並在跑步機上跑步。"
+    "cn": "傑森每週前往社區健身中心運動三次，進行重量訓練並在跑步機上跑步。"
   },
   {
     "word": "hall",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "大廳；禮堂；走廊",
     "en_def": "a large room used for public gatherings, lectures, or concerts; corridor",
     "sentence": "Hundreds of eager concertgoers filled the grand performance {{BLANK}} to enjoy the philharmonic orchestra's symphony.",
-    "cn": "數百名熱切的音樂會觀眾擠滿了宏偉的演出______，欣賞愛樂樂團的交響樂。"
+    "cn": "數百名熱切的音樂會觀眾擠滿了宏偉的演出廳，欣賞愛樂樂團的交響樂。"
   }
 ];
 

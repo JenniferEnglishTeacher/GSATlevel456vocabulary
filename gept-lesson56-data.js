@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "演講；演說",
     "en_def": "a formal address or discourse delivered to an audience",
     "sentence": "The brave student president delivered an inspiring {{BLANK}} at the graduation ceremony, encouraging everyone to pursue their dreams.",
-    "cn": "勇敢的學生會長在畢業典禮上發表了一場振奮人心的______，鼓勵大家勇敢追求夢想。"
+    "cn": "勇敢的學生會長在畢業典禮上發表了一場振奮人心的演講，鼓勵大家勇敢追求夢想。"
   },
   {
     "word": "discuss",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "討論；商討",
     "en_def": "to talk about something with another person or in a group",
     "sentence": "The marketing team will gather in the conference room to {{BLANK}} new promotional strategies for our summer campaign.",
-    "cn": "行銷團隊將在會議室集合，以______我們夏季活動的新宣傳策略。"
+    "cn": "行銷團隊將在會議室集合，以討論我們夏季活動的新宣傳策略。"
   },
   {
     "word": "discussion",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "討論；研討",
     "en_def": "the action or process of talking about something to reach a decision",
     "sentence": "After two hours of lively class {{BLANK}}, students finally reached a consensus on the topic of their science project.",
-    "cn": "經過兩小時熱烈的課堂______後，學生們終於就他們的科學專案主題達成了共識。"
+    "cn": "經過兩小時熱烈的課堂討論後，學生們終於就他們的科學專案主題達成了共識。"
   },
   {
     "word": "debate",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "辯論；爭辯",
     "en_def": "a formal discussion on a particular matter in a public meeting",
     "sentence": "The two political candidates participated in a televised presidential {{BLANK}}, exchanging opinions on education and taxation.",
-    "cn": "兩位政治候選人參加了一場電視轉播的總統大選______，就教育與稅收問題交換意見。"
+    "cn": "兩位政治候選人參加了一場電視轉播的總統大選辯論，就教育與稅收問題交換意見。"
   },
   {
     "word": "newspaper",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "報紙",
     "en_def": "a printed publication containing news, feature articles, and advertisements",
     "sentence": "My grandfather enjoys reading the morning {{BLANK}} over hot tea, checking local sports scores and economic editorials.",
-    "cn": "我祖父喜歡邊喝熱茶邊看早______，查看本地體育比分與經濟社論。"
+    "cn": "我祖父喜歡邊喝熱茶邊看早報，查看本地體育比分與經濟社論。"
   },
   {
     "word": "magazine",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "雜誌；期刊",
     "en_def": "a periodical publication containing articles and illustrations",
     "sentence": "Sarah subscribed to a popular fashion {{BLANK}}, and she eagerly waits for the glossy issue to arrive in the mail every month.",
-    "cn": "莎拉訂閱了一本受歡迎的時尚______，每個月都熱切期盼精裝期號寄到信箱。"
+    "cn": "莎拉訂閱了一本受歡迎的時尚雜誌，每個月都熱切期盼精裝期號寄到信箱。"
   },
   {
     "word": "report",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "報告；報導",
     "en_def": "a formal account or statement of the results of an investigation; to state",
     "sentence": "The environmental agency published an alarming {{BLANK}} on river pollution, urging the government to shut down illegal factories.",
-    "cn": "環保局發布了一份關於河流污染的令人警惕的______，敦促政府關閉非法工廠。"
+    "cn": "環保局發布了一份關於河流污染的令人警惕的報告，敦促政府關閉非法工廠。"
   },
   {
     "word": "article",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "文章；報導；冠詞",
     "en_def": "a piece of writing included with others in a newspaper or magazine",
     "sentence": "David wrote an insightful {{BLANK}} about artificial intelligence, which was featured prominently on the front page of the journal.",
-    "cn": "戴維寫了一篇關於人工智慧的深刻______，該文顯著地刊登在期刊的頭版上。"
+    "cn": "戴維寫了一篇關於人工智慧的深刻文章，該文顯著地刊登在期刊的頭版上。"
   },
   {
     "word": "unit",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "單元；單位",
     "en_def": "an individual thing or person regarded as single and complete; book division",
     "sentence": "Our English textbook is divided into twelve thematic {{BLANK}}s, each focusing on practical everyday conversational skills.",
-    "cn": "我們的英文教科書分為十二個主題______，每個單元都著重於實用的日常會話技能。"
+    "cn": "我們的英文教科書分為十二個主題單元，每個單元都著重於實用的日常會話技能。"
   },
   {
     "word": "chapter",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "章節；篇章",
     "en_def": "a main division of a book, typically with a number or title",
     "sentence": "Before going to sleep, I read the final dramatic {{BLANK}} of the adventure novel to find out if the hero survived.",
-    "cn": "在睡覺之前，我讀完了這本冒險小說最後一個引人入勝的______，以查明主人公是否生還。"
+    "cn": "在睡覺之前，我讀完了這本冒險小說最後一個引人入勝的章節，以查明主人公是否生還。"
   }
 ];
 

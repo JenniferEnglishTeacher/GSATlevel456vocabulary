@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "香港",
     "en_def": "a major international financial center and city in southern China",
     "sentence": "Many international banking companies set up their regional headquarters in {{BLANK}} because of its active harbor and free trade.",
-    "cn": "許多國際銀行公司因為其繁忙的港口和自由貿易而在______設立了區域總部。"
+    "cn": "許多國際銀行公司因為其繁忙的港口和自由貿易而在香港設立了區域總部。"
   },
   {
     "word": "New York",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "紐約",
     "en_def": "the most populous city and financial center in the United States",
     "sentence": "The Broadway theater district in {{BLANK}} attracts millions of tourists every year, and people come from everywhere to watch musical shows.",
-    "cn": "______的百老匯劇院區每年吸引數百萬遊客，人們從各地前來觀賞音樂劇。"
+    "cn": "紐約的百老匯劇院區每年吸引數百萬遊客，人們從各地前來觀賞音樂劇。"
   },
   {
     "word": "Paris",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "巴黎",
     "en_def": "the capital city of France, famous for fashion and art",
     "sentence": "We enjoyed drinking hot coffee at an outdoor cafe in {{BLANK}}, and later in the afternoon we walked toward the famous Eiffel Tower.",
-    "cn": "我們在______的一家戶外咖啡館享用熱咖啡，隨後在下午走向著名的艾菲爾鐵塔。"
+    "cn": "我們在巴黎的一家戶外咖啡館享用熱咖啡，隨後在下午走向著名的艾菲爾鐵塔。"
   },
   {
     "word": "London",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "倫敦",
     "en_def": "the capital city of the United Kingdom, located on the River Thames",
     "sentence": "Tourists gathered along the River Thames in {{BLANK}} to take photographs of Big Ben, but a sudden fog covered the historic bridge.",
-    "cn": "遊客聚集在______泰晤士河畔拍攝大笨鐘的照片，但一陣突如其來的濃霧籠罩了這座歷史悠久的大橋。"
+    "cn": "遊客聚集在倫敦泰晤士河畔拍攝大笨鐘的照片，但一陣突如其來的濃霧籠罩了這座歷史悠久的大橋。"
   },
   {
     "word": "international",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "國際的",
     "en_def": "relating to, involving, or between two or more nations",
     "sentence": "The foreign trade fair was an important {{BLANK}} event for local exporters, and business leaders signed multiple trade agreements there.",
-    "cn": "這場對外貿易展覽會對本地出口商而言是一次重要的______盛事，商業領袖在會上簽署了多項貿易協議。"
+    "cn": "這場對外貿易展覽會對本地出口商而言是一次重要的國際盛事，商業領袖在會上簽署了多項貿易協議。"
   },
   {
     "word": "tool",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "工具",
     "en_def": "a handheld device used to carry out a particular mechanical function",
     "sentence": "The clever mechanic selected the correct repair {{BLANK}} from his heavy toolbox, and he tightened the loose metal screw on the engine.",
-    "cn": "這位熟練的技工從他沉重的工具箱中挑選出正確的維修______，並鎖緊了引擎上鬆動的金屬螺絲。"
+    "cn": "這位熟練的技工從他沉重的工具箱中挑選出正確的維修工具，並鎖緊了引擎上鬆動的金屬螺絲。"
   },
   {
     "word": "instrument",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "儀器；樂器",
     "en_def": "a tool or device used for delicate scientific, medical, or musical work",
     "sentence": "The hospital laboratory installed a precise scientific {{BLANK}} yesterday, and doctors can now test medical samples much faster.",
-    "cn": "這家醫院實驗室昨天安裝了一台精密的科學______，醫生們現在可以更快地檢測醫療樣本。"
+    "cn": "這家醫院實驗室昨天安裝了一台精密的科學儀器，醫生們現在可以更快地檢測醫療樣本。"
   },
   {
     "word": "hammer",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "鐵鎚；鎚打",
     "en_def": "a heavy hand tool with a metal head used for pounding nails",
     "sentence": "The carpenter used a steel {{BLANK}} to drive several long nails into the wooden frame, and the bookshelf became very steady.",
-    "cn": "木匠使用一把鋼______將幾根長釘敲進木框中，書架頓時變得非常穩固。"
+    "cn": "木匠使用一把鋼鎚將幾根長釘敲進木框中，書架頓時變得非常穩固。"
   },
   {
     "word": "rope",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "繩索",
     "en_def": "a strong, thick cord made by twisting together strands of hemp or wire",
     "sentence": "The brave mountain climbers tied a strong nylon {{BLANK}} around their waists, so they could safely cross the dangerous snowy ridge.",
-    "cn": "勇敢的登山客在腰間繫上堅韌的尼龍______，這樣他們就能安全地穿越危險的積雪山脊。"
+    "cn": "勇敢的登山客在腰間繫上堅韌的尼龍繩索，這樣他們就能安全地穿越危險的積雪山脊。"
   },
   {
     "word": "pump",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "幫浦；抽水機；充氣",
     "en_def": "a mechanical machine used to move liquids or gases; to move fluid",
     "sentence": "My bicycle tire was completely flat this morning, so my brother used a hand {{BLANK}} to fill it with air before school.",
-    "cn": "我的腳踏車輪胎今天早上完全沒氣了，所以我哥哥在上學前用一把手動______幫它充飽氣。"
+    "cn": "我的腳踏車輪胎今天早上完全沒氣了，所以我哥哥在上學前用一把手動打氣筒幫它充飽氣。"
   }
 ];
 

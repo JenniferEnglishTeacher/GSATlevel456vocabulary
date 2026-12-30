@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "照片；相片；攝影",
     "en_def": "a picture made using a camera; to take a picture",
     "sentence": "The tourist asked a friendly passerby to take a {{BLANK}} of his family standing in front of Taipei 101.",
-    "cn": "這位遊客請一位好心的路人幫他站在台北101前面的家人拍一張______。"
+    "cn": "這位遊客請一位好心的路人幫他站在台北101前面的家人拍一張照片。"
   },
   {
     "word": "picture",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "圖片；畫像；照片",
     "en_def": "a visual representation of something produced on a surface; photo",
     "sentence": "The children drew a colorful {{BLANK}} of a green dragon and pinned it proudly to the classroom art board.",
-    "cn": "孩子們畫了一張綠色飛龍的彩色______，並自豪地用圖釘釘在教室的藝術展示欄上。"
+    "cn": "孩子們畫了一張綠色飛龍的彩色圖畫，並自豪地用圖釘釘在教室的藝術展示欄上。"
   },
   {
     "word": "painting",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "油畫；繪畫；畫作",
     "en_def": "the action or skill of using paint; a painted picture",
     "sentence": "The national art gallery purchased an expensive oil {{BLANK}} painted by a renowned eighteenth-century European master.",
-    "cn": "國家美術館購買了一幅由十八世紀著名的歐洲繪畫大師所創作的昂貴油畫______。"
+    "cn": "國家美術館購買了一幅由十八世紀著名的歐洲繪畫大師所創作的昂貴油畫作品。"
   },
   {
     "word": "crayon",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "蠟筆",
     "en_def": "a pencil or stick of colored chalk or wax, used for drawing",
     "sentence": "Little Emma opened her brand-new box of wax {{BLANK}}s and began coloring the sunshine bright golden yellow.",
-    "cn": "小艾瑪打開了她嶄新的蠟______盒，開始將陽光塗成鮮豔的金黃色。"
+    "cn": "小艾瑪打開了她嶄新的蠟筆盒，開始將陽光塗成鮮豔的金黃色。"
   },
   {
     "word": "bill",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "帳單；紙鈔；法案",
     "en_def": "a printed statement of the money owed for goods or services; paper money",
     "sentence": "After finishing our delicious Italian dinner, father asked the polite waiter to bring our dinner {{BLANK}}.",
-    "cn": "在享用完美味的義大利晚餐後，父親請有禮貌的服務生送上我們的晚餐______。"
+    "cn": "在享用完美味的義大利晚餐後，父親請有禮貌的服務生送上我們的晚餐帳單。"
   },
   {
     "word": "cash",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "現金；兌現",
     "en_def": "money in coins or notes, as distinct from checks, credit cards, or debt",
     "sentence": "The night market stall only accepts payment in {{BLANK}}, so tourists should carry sufficient coins and paper notes.",
-    "cn": "夜市攤位只接受用______付款，因此遊客應該隨身攜帶足夠的硬幣與紙鈔。"
+    "cn": "夜市攤位只接受用現金付款，因此遊客應該隨身攜帶足夠的硬幣與紙鈔。"
   },
   {
     "word": "coin",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "硬幣；投幣",
     "en_def": "a flat, typically round piece of metal with an official stamp, used as money",
     "sentence": "I dropped a ten-dollar metal {{BLANK}} into the vending machine, and a can of cold green tea dropped into the tray.",
-    "cn": "我將一枚十元金屬______投入販賣機，一罐冰綠茶隨即便掉進托盤中。"
+    "cn": "我將一枚十元金屬硬幣投入販賣機，一罐冰綠茶隨即便掉進托盤中。"
   },
   {
     "word": "income",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "收入；所得",
     "en_def": "money received, especially on a regular basis, for work or investments",
     "sentence": "A progressive tax system requires families with higher annual {{BLANK}} to pay a larger proportion of their earnings in tax.",
-    "cn": "累進稅率制度要求每年有較高______的家庭繳納其薪資所得中較大比例的稅款。"
+    "cn": "累進稅率制度要求每年有較高收入的家庭繳納其薪資所得中較大比例的稅款。"
   },
   {
     "word": "charge",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "費用；收費；控告；衝鋒",
     "en_def": "a price asked for goods or services; to demand an amount",
     "sentence": "The hotel provides free Wi-Fi internet access to all guests without any additional hourly {{BLANK}}.",
-    "cn": "這家飯店向所有住客提供免費無線網路連線服務，完全不收任何額外的每小時______。"
+    "cn": "這家飯店向所有住客提供免費無線網路連線服務，完全不收任何額外的每小時費用。"
   },
   {
     "word": "fee",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "規費；手續費；學雜費",
     "en_def": "a payment made to a professional person or institution for advice or services",
     "sentence": "University students must pay their tuition {{BLANK}} at the bank before the first week of classes begins.",
-    "cn": "大學生必須在開學第一週上課開始前，至銀行繳清他們的學雜______。"
+    "cn": "大學生必須在開學第一週上課開始前，至銀行繳清他們的學雜費。"
   }
 ];
 

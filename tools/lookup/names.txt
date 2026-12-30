@@ -1,0 +1,868 @@
+albert|艾伯特|a boy's or man's name
+alexander|亞歷山大|a boy's or man's name
+amanda|阿曼達|a girl's or woman's name
+anderson|安德森|a family name
+ben|班|a boy's or man's name
+brenda|布蘭達|a girl's or woman's name
+brian|布萊恩|a boy's or man's name
+catherine|凱瑟琳|a girl's or woman's name
+david|大衛|a boy's or man's name
+davis|戴維斯|a family name
+einstein|愛因斯坦（著名物理學家）|Albert Einstein, a famous scientist
+emily|艾蜜莉|a girl's or woman's name
+emma|艾瑪|a girl's or woman's name
+graham|葛拉漢|a boy's or man's name; a family name
+helen|海倫|a girl's or woman's name
+huang|黃（姓氏）|a Chinese family name
+jack|傑克|a boy's or man's name
+jason|傑森|a boy's or man's name
+jenny|珍妮|a girl's or woman's name
+jerry|傑瑞|a boy's or man's name
+jessica|潔西卡|a girl's or woman's name
+jimmy|吉米|a boy's or man's name
+jonathan|強納森|a boy's or man's name
+kevin|凱文|a boy's or man's name
+kevin's|凱文的|belonging to Kevin
+laura|蘿拉|a girl's or woman's name
+lin|林（姓氏）|a Chinese family name
+lincoln|林肯（美國第十六任總統）|Abraham Lincoln, the 16th president of the United States
+linda|琳達|a girl's or woman's name
+lisa|麗莎|a girl's or woman's name
+lucas|盧卡斯|a boy's or man's name
+maria|瑪麗亞|a girl's or woman's name
+mary|瑪麗|a girl's or woman's name
+michael|麥可|a boy's or man's name
+miller|米勒（姓氏）|a family name
+mozart|莫札特（奧地利作曲家）|a famous Austrian composer
+oliver|奧利佛|a boy's or man's name
+peter|彼得|a boy's or man's name
+peter's|彼得的|belonging to Peter
+rachel|瑞秋|a girl's or woman's name
+robert|羅伯特|a boy's or man's name
+robert's|羅伯特的|belonging to Robert
+samuel|山繆|a boy's or man's name
+sarah|莎拉|a girl's or woman's name
+shakespeare|莎士比亞（英國劇作家）|a famous English writer of plays and poems
+tchaikovsky|柴可夫斯基（俄國作曲家）|a famous Russian composer
+teresa|德蕾莎|a girl's or woman's name
+tom|湯姆|a boy's or man's name
+watson|華生|a family name
+alzheimer's|阿茲海默症（的）|a disease that slowly damages memory and thinking
+atlantic|大西洋（的）|the ocean between America and Europe/Africa
+broadway|百老匯（紐約劇院區）|the famous theater area in New York
+california|加州|a state on the west coast of the United States
+changhua|彰化|a county in central Taiwan
+dahu|大湖（苗栗縣）|a township in Miaoli, Taiwan, famous for strawberries
+eiffel|艾菲爾（鐵塔）|the Eiffel Tower is a famous tower in Paris
+eurasia|歐亞大陸|the land area of Europe and Asia together
+fifa|國際足球總會|the organization that runs world soccer
+hollywood|好萊塢|the center of the American movie industry
+hong|香港（Hong Kong）|Hong Kong, a large city in southern China
+kong|香港（Hong Kong）|Hong Kong, a large city in southern China
+kenting|墾丁|a beach area in southern Taiwan
+kyoto|京都|an old city in Japan with many temples
+lala|拉拉（山）|Lala Mountain, in Taoyuan, Taiwan
+louvre|羅浮宮|a famous art museum in Paris
+manhattan|曼哈頓|the central area of New York City
+mediterranean|地中海（的）|the sea between Europe and Africa
+munich|慕尼黑|a large city in southern Germany
+nobel|諾貝爾（獎）|the Nobel Prize is a famous international prize
+pacific|太平洋（的）|the largest ocean in the world
+siberia|西伯利亞|a very cold area of Russia
+taichung|臺中|a large city in central Taiwan
+tainan|臺南|a city in southern Taiwan
+taipei|臺北|the capital city of Taiwan
+taoyuan|桃園|a city in northern Taiwan
+thames|泰晤士河|the river that runs through London
+thanksgiving|感恩節|a holiday when American families eat a big meal together
+tokyo|東京|the capital city of Japan
+york|紐約（New York）|New York, a very large city in the United States
+kaohsiung|高雄|a city in southern Taiwan
+hualien|花蓮|a county in eastern Taiwan
+hsinchu|新竹|a city in northern Taiwan
+yangmingshan|陽明山|a mountain area in Taipei
+keelung|基隆|a port city in northern Taiwan
+taitung|臺東|a county in southeastern Taiwan
+penghu|澎湖|a group of islands off western Taiwan
+yilan|宜蘭|a county in northeastern Taiwan
+taroko|太魯閣|a national park in Hualien
+alishan|阿里山|a mountain area in Chiayi
+jiufen|九份|an old hill town in northern Taiwan
+nantou|南投|a county in central Taiwan
+yushan|玉山|the highest mountain in Taiwan
+tamsui|淡水|a riverside district of New Taipei
+danshui|淡水|a riverside district of New Taipei
+daan|大安|a district of Taipei
+da'an|大安|a district of Taipei
+beitou|北投|a district of Taipei known for hot springs
+pingtung|屏東|a county in southern Taiwan
+chiayi|嘉義|a city in southern Taiwan
+kinmen|金門|a group of islands near China
+lukang|鹿港|an old town in Changhua
+zhongshan|中山|a district or road name in Taipei
+pingxi|平溪|a district known for sky lanterns
+hehuan|合歡（山）|a high mountain in central Taiwan
+hehuanshan|合歡山|a high mountain in central Taiwan
+yingge|鶯歌|a district known for pottery
+miaoli|苗栗|a county in Taiwan
+hengchun|恆春|a town in southern Taiwan
+ximending|西門町|a shopping area in Taipei
+dihua|迪化（街）|an old shopping street in Taipei
+xinyi|信義|a district of Taipei
+dadaocheng|大稻埕|an old trading area in Taipei
+bitan|碧潭|a lake area in New Taipei
+banqiao|板橋|a district of New Taipei
+neihu|內湖|a district of Taipei
+matsu|馬祖|a group of islands of Taiwan
+donggang|東港|a fishing town in Pingtung
+shilin|士林|a district of Taipei known for its night market
+yunlin|雲林|a county in Taiwan
+shoushan|壽山|a mountain in Kaohsiung
+songshan|松山|a district of Taipei
+anping|安平|a historic area of Tainan
+wanhua|萬華|an old district of Taipei
+bopiliao|剝皮寮|a historic block in Taipei
+nangang|南港|a district of Taipei
+sanchong|三重|a district of New Taipei
+chishang|池上|a rice-growing town in Taitung
+pinglin|坪林|a tea-growing district of New Taipei
+yehliu|野柳|a cape known for strange rocks
+eluanbi|鵝鑾鼻|the southern tip of Taiwan
+shifen|十分|a place known for its waterfall and sky lanterns
+qixingtan|七星潭|a beach in Hualien
+xiaoliuqiu|小琉球|a small island off Pingtung
+liuqiu|琉球（鄉）|a small island off Pingtung
+longshan|龍山（寺）|a famous temple in Taipei
+baihe|白河|a district known for lotus flowers
+dajia|大甲|a town known for its Mazu parade
+linkou|林口|a district of New Taipei
+wulai|烏來|a hot spring area in New Taipei
+maokong|貓空|a tea-growing hill area in Taipei
+changi|樟宜|the airport area of Singapore
+sanyi|三義|a town known for wood carving
+xin|信；新|part of a Chinese name
+youbike|YouBike 微笑單車|a public bike-sharing service in Taiwan
+easycard|悠遊卡|a card for paying on buses and trains in Taiwan
+vietnam|越南|a country in Southeast Asia
+osaka|大阪|a city in Japan
+africa|非洲|a continent
+seoul|首爾|the capital of South Korea
+thailand|泰國|a country in Southeast Asia
+greek|希臘的；希臘語|of Greece; its language or people
+greeks|希臘人|people from Greece
+roman|羅馬的；羅馬人|of Rome
+romans|羅馬人|people of ancient Rome
+brazil|巴西|a large country in South America
+brazilian|巴西的；巴西人|of Brazil
+thai|泰國的；泰語|of Thailand
+italy|義大利|a country in Europe
+india|印度|a large country in Asia
+bangkok|曼谷|the capital of Thailand
+bali|峇里島|an island in Indonesia
+egypt|埃及|a country in North Africa
+egyptian|埃及的；埃及人|of Egypt
+rome|羅馬|the capital of Italy
+berlin|柏林|the capital of Germany
+spain|西班牙|a country in Europe
+greece|希臘|a country in Europe
+american|美國的；美國人|of the United States
+latin|拉丁文；拉丁的|the language of ancient Rome
+olympics|奧運|a big sports event held every four years
+formosan|臺灣的（福爾摩沙的）|of Taiwan
+indian|印度的；印度人|of India
+okinawa|沖繩|a group of islands in Japan
+mexico|墨西哥|a country south of the USA
+mexican|墨西哥的；墨西哥人|of Mexico
+vietnamese|越南的；越南語|of Vietnam
+hokkaido|北海道|the northern island of Japan
+indonesia|印尼|a country in Southeast Asia
+indonesian|印尼的；印尼人|of Indonesia
+scotland|蘇格蘭|a country in the north of Britain
+scottish|蘇格蘭的|of Scotland
+youtube|YouTube 影音網站|a website for watching videos
+milan|米蘭|a city in Italy
+swiss|瑞士的；瑞士人|of Switzerland
+switzerland|瑞士|a country in Europe
+vienna|維也納|the capital of Austria
+austrian|奧地利的|of Austria
+shanghai|上海|a large city in China
+zealand|紐西蘭（New Zealand）|part of "New Zealand", a country in the Pacific
+iceland|冰島|an island country in Europe
+everest|聖母峰|the highest mountain in the world
+antarctica|南極洲|the continent around the South Pole
+los|洛杉磯（Los Angeles）|part of "Los Angeles"
+angeles|洛杉磯（Los Angeles）|part of "Los Angeles"
+toeic|多益測驗|an English test for work
+toefl|托福測驗|an English test for studying abroad
+ielts|雅思測驗|an English test for studying abroad
+gept|全民英檢|an English test in Taiwan
+gsat|學科能力測驗|Taiwan's college entrance test
+texas|德州|a state in the USA
+hawaii|夏威夷|a group of islands in the USA
+hawaiian|夏威夷的|of Hawaii
+norway|挪威|a country in northern Europe
+hakka|客家（人／話）|a group of Chinese people and their language
+toronto|多倫多|a city in Canada
+amis|阿美族|an indigenous people of Taiwan
+atayal|泰雅族|an indigenous people of Taiwan
+geneva|日內瓦|a city in Switzerland
+amazon|亞馬遜（河／公司）|a great river in South America; an online shop
+dubai|杜拜|a city in the UAE
+malaysia|馬來西亞|a country in Southeast Asia
+malaysian|馬來西亞的|of Malaysia
+malay|馬來語；馬來人|the language or people of Malaysia
+fuji|富士（山）|the highest mountain in Japan
+chicago|芝加哥|a city in the USA
+sydney|雪梨|a city in Australia
+washington|華盛頓|the US capital; the first US president
+las|拉斯維加斯（Las Vegas）|part of "Las Vegas"
+vegas|拉斯維加斯（Las Vegas）|part of "Las Vegas"
+oxford|牛津|a university city in England
+cambridge|劍橋|a university city in England
+harvard|哈佛|a famous university in the USA
+yale|耶魯|a famous university in the USA
+instagram|IG 社群平台|an app for sharing photos
+florida|佛羅里達州|a state in the USA
+disneyland|迪士尼樂園|a famous theme park
+disney|迪士尼|a famous film company
+kenya|肯亞|a country in Africa
+sichuan|四川|a province in China
+beijing|北京|the capital of China
+madrid|馬德里|the capital of Spain
+dutch|荷蘭的；荷蘭人|of the Netherlands
+netherlands|荷蘭|a country in Europe
+holland|荷蘭|another name for the Netherlands
+ii|二世；第二|the second
+frankfurt|法蘭克福|a city in Germany
+ireland|愛爾蘭|a country in Europe
+chile|智利|a country in South America
+himalayas|喜馬拉雅山脈|the highest mountains in the world
+uk|英國|the United Kingdom
+usa|美國|the United States of America
+vancouver|溫哥華|a city in Canada
+manila|馬尼拉|the capital of the Philippines
+athens|雅典|the capital of Greece
+poland|波蘭|a country in Europe
+alaska|阿拉斯加|a northern state of the USA
+boston|波士頓|a city in the USA
+nasa|美國太空總署|the US space agency
+peru|祕魯|a country in South America
+finland|芬蘭|a country in northern Europe
+siberian|西伯利亞的|of Siberia
+hanoi|河內|the capital of Vietnam
+arbor|植樹（節）|used in "Arbor Day", a day for planting trees
+sahara|撒哈拉沙漠|a huge desert in Africa
+welsh|威爾斯的|of Wales
+covid|新冠肺炎|a disease that spread worldwide from 2019
+buckingham|白金漢（宮）|the palace of the British king or queen
+manchester|曼徹斯特|a city in England
+portuguese|葡萄牙的；葡萄牙語|of Portugal
+portugal|葡萄牙|a country in Europe
+copenhagen|哥本哈根|the capital of Denmark
+denmark|丹麥|a country in northern Europe
+danish|丹麥的|of Denmark
+titanic|鐵達尼號|a famous ship that sank in 1912
+ethiopia|衣索比亞|a country in Africa
+venice|威尼斯|a city in Italy built on water
+victorian|維多利亞時代的|of the time of Queen Victoria
+quebec|魁北克|a French-speaking part of Canada
+wikipedia|維基百科|a free encyclopedia on the internet
+belgian|比利時的|of Belgium
+ukraine|烏克蘭|a country in Europe
+lebanon|黎巴嫩|a country in the Middle East
+nba|美國職籃|the top basketball league in the USA
+nepal|尼泊爾|a country between India and China
+pope|教宗|the head of the Catholic Church
+uno|UNO 紙牌；聯合國|a card game
+soviet|蘇聯的|of the former Soviet Union
+saudi|沙烏地阿拉伯的|of Saudi Arabia
+arabia|（沙烏地）阿拉伯|part of "Saudi Arabia"
+arabic|阿拉伯語|the language of the Arab world
+richter|芮氏（地震規模）|a scale for measuring earthquakes
+phuket|普吉島|an island in Thailand
+toyota|豐田（汽車）|a Japanese car company
+halley|哈雷（彗星）|the name of a famous comet
+liverpool|利物浦|a city in England
+denver|丹佛|a city in the USA
+sapporo|札幌|a city in northern Japan
+lisbon|里斯本|the capital of Portugal
+sweden|瑞典|a country in northern Europe
+swedish|瑞典的|of Sweden
+seine|塞納河|the river in Paris
+fujian|福建|a province in China
+americas|美洲|North and South America
+amsterdam|阿姆斯特丹|a city in the Netherlands
+chengdu|成都|a city in China
+morocco|摩洛哥|a country in North Africa
+montreal|蒙特婁|a city in Canada
+phoenician|腓尼基人（的）|an ancient trading people
+moscow|莫斯科|the capital of Russia
+ghana|迦納|a country in Africa
+dame|夫人；聖母院（Notre-Dame）|a title for a woman; part of "Notre-Dame"
+notre|聖母院（Notre-Dame）|part of "Notre-Dame", a church in Paris
+bbc|英國廣播公司|the British broadcasting company
+guatemala|瓜地馬拉|a country in Central America
+panama|巴拿馬|a country in Central America
+alps|阿爾卑斯山|high mountains in Europe
+greenland|格陵蘭|the largest island in the world
+edinburgh|愛丁堡|the capital of Scotland
+hokkien|閩南語；福建話|a Chinese language spoken in Taiwan and Fujian
+mariana|馬里亞納（海溝）|the deepest part of the ocean
+ddt|DDT（殺蟲劑）|a strong insect poison
+octoberfest|啤酒節|a German beer festival
+wuhan|武漢|a city in China
+australian|澳洲的；澳洲人|of Australia
+mekong|湄公河|a long river in Southeast Asia
+aborigine|原住民|one of the first people of a land
+yellowstone|黃石公園|a national park in the USA
+chernobyl|車諾比|the place of a nuclear accident in 1986
+g'day|你好（澳洲用語）|an Australian greeting
+macau|澳門|a city near Hong Kong
+parisian|巴黎的；巴黎人|of Paris
+versailles|凡爾賽宮|a palace near Paris
+cebu|宿霧|an island in the Philippines
+ci|慈（濟）|part of a name
+czech|捷克的|of the Czech Republic
+cambodia|柬埔寨|a country in Southeast Asia
+jakarta|雅加達|a city in Indonesia
+stonehenge|巨石陣|an ancient ring of stones in England
+kansas|堪薩斯州|a state in the USA
+seattle|西雅圖|a city in the USA
+narita|成田（機場）|an airport near Tokyo
+mikado|天皇|an old name for the emperor of Japan
+busan|釜山|a port city in South Korea
+netflix|Netflix 影音平台|a service for watching films online
+papua|巴布亞（紐幾內亞）|part of "Papua New Guinea"
+guinea|幾內亞|part of "Papua New Guinea"; a country in Africa
+italian|義大利的；義大利人|of Italy
+coca|可口（可樂）|part of "Coca-Cola"
+paypal|PayPal 線上支付|a way to pay online
+stockholm|斯德哥爾摩|the capital of Sweden
+bangladesh|孟加拉|a country in South Asia
+nang|峴港（Da Nang）|part of "Da Nang", a city in Vietnam
+muslim|穆斯林|a person who follows Islam
+kaso|卡索|a person's name
+mumbai|孟買|a city in India
+trafalgar|特拉法加（廣場）|a famous square in London
+haiti|海地|a country in the Caribbean
+dalai|達賴（喇嘛）|part of "Dalai Lama"
+lama|喇嘛|a Buddhist teacher of Tibet
+madagascar|馬達加斯加|a large island country off Africa
+hangul|韓文字母|the Korean alphabet
+nigeria|奈及利亞|a country in Africa
+englishes|各種英語|different kinds of English
+tahiti|大溪地|an island in the Pacific
+greenwich|格林威治|a place in London used for world time
+tyrannosaurus|暴龍|a very large meat-eating dinosaur
+rex|暴龍（T. rex）|part of "Tyrannosaurus rex"
+rotterdam|鹿特丹|a port city in the Netherlands
+wwf|世界自然基金會|a group that protects nature
+wimbledon|溫布頓（網球賽）|a famous tennis event in London
+tiktok|抖音|an app for short videos
+babylonian|巴比倫人（的）|of ancient Babylon
+colombia|哥倫比亞|a country in South America
+christian|基督徒；基督教的|a person who follows Christ
+yom|贖罪日（Yom Kippur）|part of a Jewish holy day
+kippur|贖罪日（Yom Kippur）|part of a Jewish holy day
+sterling|英鎊|British money
+virginia|維吉尼亞州|a state in the USA
+ishigaki|石垣島|an island in Japan
+bayview|灣景（地名）|the name of a place
+african|非洲的；非洲人|of Africa
+orleans|紐奧良（New Orleans）|part of "New Orleans", a city in the USA
+autobahn|德國高速公路|a German highway
+uber|優步|a service for ordering car rides
+caesarean|剖腹產|an operation to take a baby out of the mother
+cuban|古巴的|of Cuba
+hindi|印地語|a language of India
+tamil|坦米爾語|a language of South India
+neanderthal|尼安德塔人|an early kind of human
+colorado|科羅拉多州|a state in the USA
+sunwave|Sunwave（公司名）|the name of a company
+ebola|伊波拉（病毒）|a very dangerous virus
+viking|維京人|an old northern European sea people
+hiroshima|廣島|a city in Japan
+nike|耐吉|a sports brand
+sony|索尼|a Japanese electronics company
+wyoming|懷俄明州|a state in the USA
+freudian|佛洛伊德的|connected with Freud
+tasmanian|塔斯馬尼亞的|of Tasmania
+tgv|法國高鐵|the French high-speed train
+lyon|里昂|a city in France
+marseille|馬賽|a port city in France
+martian|火星的；火星人|of the planet Mars
+tesla|特斯拉|an electric car company
+homo|人屬（homo sapiens 智人）|part of "homo sapiens", modern humans
+nacht|夜（德語）|"night" in German
+rio|里約|a city in Brazil
+bai|白|a family name
+palau|帛琉|an island country in the Pacific
+pleiades|昴宿星團|a group of stars
+niagara|尼加拉（瀑布）|famous waterfalls in North America
+pyrrhic|得不償失的（勝利）|(of a victory) won at too great a cost
+ramadan|齋戒月|the holy month when Muslims do not eat in the day
+fanboys|對等連接詞口訣|a way to remember for, and, nor, but, or, yet, so
+mmm|嗯（好吃）|a sound showing something tastes good
+koran|可蘭經|the holy book of Islam
+argentina|阿根廷|a country in South America
+beatles|披頭四|a famous British band
+jamaica|牙買加|an island country in the Caribbean
+parthenon|帕德嫩神廟|an ancient temple in Athens
+persia|波斯|the old name for Iran
+penang|檳城|an island in Malaysia
+brisbane|布里斯本|a city in Australia
+ecuador|厄瓜多|a country in South America
+bhutan|不丹|a small country in the Himalayas
+harbin|哈爾濱|a cold city in China
+mayan|馬雅的|of an ancient people of Central America
+hebrew|希伯來文|the language of Israel
+mesopotamia|美索不達米亞|an ancient land between two rivers
+taoism|道教|a Chinese religion
+ramsar|拉姆薩（濕地公約）|an agreement to protect wetlands
+prix|大獎賽（Grand Prix）|part of "Grand Prix", a big race
+caribbean|加勒比海（的）|the sea and islands east of Central America
+melbourne|墨爾本|a city in Australia
+turkish|土耳其的|of Turkey
+serengeti|塞倫蓋提|a great plain in Tanzania
+shenkeng|深坑|a district known for stinky tofu
+isle|小島|a small island
+mongolian|蒙古的|of Mongolia
+microsoft|微軟|a computer software company
+kuiper|古柏（帶）|an area of icy objects beyond Neptune
+cairo|開羅|the capital of Egypt
+californian|加州的|of California
+israel|以色列|a country in the Middle East
+babel|巴別塔|a tower in a Bible story
+fastship|FastShip（公司名）|the name of a company
+klingon|克林貢語|a language made up for Star Trek
+trans|跨；橫越|across
+vladivostok|海參崴|a port city in Russia
+suez|蘇伊士（運河）|a canal in Egypt
+galápagos|加拉巴哥群島|islands off South America with rare animals
+wagyu|和牛|high-quality Japanese beef
+bc|西元前|before Christ
+detroit|底特律|a city in the USA
+baghdad|巴格達|the capital of Iraq
+belize|貝里斯|a country in Central America
+banff|班夫|a national park in Canada
+colosseum|羅馬競技場|an ancient stadium in Rome
+mapo|麻婆（豆腐）|part of "mapo tofu", a spicy dish
+nile|尼羅河|a long river in Africa
+tao|達悟族；道|an indigenous people of Taiwan
+nevada|內華達州|a state in the USA
+jupiter|木星|the largest planet
+states|（美國）州；國家|parts of the USA; countries
+en|往…途中（en route）|part of "en route", on the way
+el|El（西班牙語冠詞；El Niño 聖嬰現象）|part of Spanish names, such as El Niño
+de|…的（法語、西班牙語）|"of" in French and Spanish names
+la|La（法語、西班牙語冠詞）|"the" in French and Spanish names
+le|Le（法語冠詞）|"the" in French names
+es|（字尾）|a word ending
+al|（字尾）；人名|a word ending; a man's name
+amy|艾咪|a person's name
+lee|李|a person's name
+ken|肯|a person's name
+mia|米亞|a person's name
+leo|里歐|a person's name
+daniel|丹尼爾|a person's name
+sam|山姆|a person's name
+wu|吳|a person's name
+tim|提姆|a person's name
+kelly|凱莉|a person's name
+tina|蒂娜|a person's name
+mei|美|a person's name
+ling|玲|a person's name
+ting|婷|a person's name
+ming|明|a person's name
+yu|玉|a person's name
+wei|偉|a person's name
+hao|豪|a person's name
+chi|琪|a person's name
+wen|文|a person's name
+yi|怡|a person's name
+jie|傑|a person's name
+xuan|萱|a person's name
+han|涵|a person's name
+chen|陳|a person's name
+wang|王|a person's name
+henry|亨利|a person's name
+marcus|馬可斯|a person's name
+chloe|克蘿伊|a person's name
+lucy|露西|a person's name
+eric|艾瑞克|a person's name
+mike|麥克|a person's name
+wendy|溫蒂|a person's name
+andy|安迪|a person's name
+anna|安娜|a person's name
+tommy|湯米|a person's name
+john|約翰|a person's name
+annie|安妮|a person's name
+jane|珍|a person's name
+harry|哈利|a person's name
+jim|吉姆|a person's name
+martin|馬丁|a person's name
+susan|蘇珊|a person's name
+joe|喬|a person's name
+george|喬治|a person's name
+alice|愛麗絲|a person's name
+ryan|萊恩|a person's name
+steve|史蒂夫|a person's name
+thomas|湯瑪斯|a person's name
+ho|何|a person's name
+ann|安|a person's name
+nina|妮娜|a person's name
+paul|保羅|a person's name
+judy|茱蒂|a person's name
+ethan|伊森|a person's name
+ella|艾拉|a person's name
+kai|凱|a person's name
+luther|路德|a person's name
+kim|金|a person's name
+james|詹姆士|a person's name
+tony|湯尼|a person's name
+karen|凱倫|a person's name
+max|麥克斯|a person's name
+cindy|辛蒂|a person's name
+tanaka|田中|a person's name
+gary|蓋瑞|a person's name
+lopez|羅培茲|a person's name
+victoria|維多利亞|a person's name
+jeremy|傑瑞米|a person's name
+ted|泰德|a person's name
+hsu|許|a person's name
+alex|艾力克斯|a person's name
+jay|傑|a person's name
+vincent|文森|a person's name
+sophie|蘇菲|a person's name
+romeo|羅密歐|a person's name
+juliet|茱麗葉|a person's name
+elizabeth|伊莉莎白|a person's name
+chang|張|a person's name
+jordan|喬丹|a person's name
+kao|高|a person's name
+howard|霍華德|a person's name
+veronica|薇若妮卡|a person's name
+qing|晴|a person's name
+santa|聖誕老人（Santa Claus）|a person's name
+claus|聖誕老人（Santa Claus）|a person's name
+dan|丹|a person's name
+julia|茱莉亞|a person's name
+alan|艾倫|a person's name
+kate|凱特|a person's name
+carl|卡爾|a person's name
+nancy|南西|a person's name
+oscar|奧斯卡|a person's name
+tang|唐|a person's name
+adams|亞當斯|a person's name
+rick|瑞克|a person's name
+kenji|健二|a person's name
+allen|艾倫|a person's name
+rowling|羅琳|a person's name
+charles|查爾斯|a person's name
+sara|莎拉|a person's name
+harrison|哈里森|a person's name
+mona|蒙娜|a person's name
+bob|鮑伯|a person's name
+weber|韋伯|a person's name
+danny|丹尼|a person's name
+shawn|尚恩|a person's name
+angela|安琪拉|a person's name
+sophia|蘇菲亞|a person's name
+maya|瑪雅|a person's name
+richard|理查|a person's name
+olivia|奧莉維亞|a person's name
+carrie|凱莉|a person's name
+maggie|瑪姬|a person's name
+michelle|蜜雪兒|a person's name
+nathan|內森|a person's name
+arthur|亞瑟|a person's name
+bobo|波波|a person's name
+colin|柯林|a person's name
+minh|明|a person's name
+lulu|露露|a person's name
+fred|佛瑞德|a person's name
+betty|貝蒂|a person's name
+jake|傑克|a person's name
+abraham|亞伯拉罕|a person's name
+debbie|黛比|a person's name
+ian|伊恩|a person's name
+kyle|凱爾|a person's name
+martha|瑪莎|a person's name
+patrick|派翠克|a person's name
+ford|福特|a person's name
+zoe|柔伊|a person's name
+fiona|費歐娜|a person's name
+tsai|蔡|a person's name
+doug|道格|a person's name
+hsin|欣|a person's name
+goodall|古德（珍古德）|a person's name
+sean|尚恩|a person's name
+william|威廉|a person's name
+stephen|史蒂芬|a person's name
+carla|卡拉|a person's name
+harold|哈洛德|a person's name
+rebecca|蕾貝卡|a person's name
+irene|艾琳|a person's name
+nelson|納爾遜|a person's name
+mandela|曼德拉|a person's name
+tammy|塔米|a person's name
+wilson|威爾森|a person's name
+wang's|王|a person's name
+vivian|薇薇安|a person's name
+hsiao|蕭|a person's name
+yuan|袁|a person's name
+mina|米娜|a person's name
+allan|亞倫|a person's name
+janice|珍妮絲|a person's name
+chien|簡|a person's name
+li|李|a person's name
+donna|唐娜|a person's name
+edward|愛德華|a person's name
+charlie|查理|a person's name
+chou|周|a person's name
+gina|吉娜|a person's name
+aaron|亞倫|a person's name
+bruce|布魯斯|a person's name
+marsha|瑪莎|a person's name
+patel|帕特爾|a person's name
+billy|比利|a person's name
+vicki|薇琪|a person's name
+liz|莉茲|a person's name
+marie|瑪麗|a person's name
+dana|黛娜|a person's name
+wong|黃|a person's name
+neil|尼爾|a person's name
+armstrong|阿姆斯壯|a person's name
+ellen|艾倫|a person's name
+eddie|艾迪|a person's name
+sammy|山米|a person's name
+sharon|雪倫|a person's name
+adam|亞當|a person's name
+ito|伊藤|a person's name
+steven|史蒂芬|a person's name
+jean|珍|a person's name
+greg|葛瑞格|a person's name
+hank|漢克|a person's name
+wright|萊特|a person's name
+vinnie|文尼|a person's name
+yuki|由紀|a person's name
+jennifer|珍妮佛|a person's name
+doris|桃樂絲|a person's name
+jan|珍|a person's name
+jia|佳|a person's name
+reggie|雷吉|a person's name
+harris|哈里斯|a person's name
+nigel|奈傑爾|a person's name
+karl|卡爾|a person's name
+leroy|勒羅伊|a person's name
+nadia|娜迪亞|a person's name
+phil|菲爾|a person's name
+tyson|泰森|a person's name
+jon|強|a person's name
+sally|莎莉|a person's name
+chris|克里斯|a person's name
+gordian|戈爾迪（難解的結 Gordian knot）|a person's name
+leslie|萊斯莉|a person's name
+julie|茱莉|a person's name
+katherine|凱瑟琳|a person's name
+cynthia|辛西亞|a person's name
+gail|蓋兒|a person's name
+julius|尤利烏斯|a person's name
+augustus|奧古斯都|a person's name
+kay|凱|a person's name
+taylor|泰勒|a person's name
+johnson|強森|a person's name
+andrew|安德魯|a person's name
+timmy|提米|a person's name
+manny|曼尼|a person's name
+pam|潘|a person's name
+blair|布萊爾|a person's name
+roy|羅伊|a person's name
+stan|史丹|a person's name
+isaac|艾薩克|a person's name
+abby|艾比|a person's name
+ricky|瑞奇|a person's name
+francine|法蘭欣|a person's name
+gus|葛斯|a person's name
+hawking|霍金|a person's name
+jonson|強生|a person's name
+thompson|湯普森|a person's name
+pete|彼特|a person's name
+francis|法蘭西斯|a person's name
+peterson|彼得森|a person's name
+ralph|拉爾夫|a person's name
+fleming|弗萊明|a person's name
+barney|巴尼|a person's name
+jenner|金納|a person's name
+georgina|喬吉娜|a person's name
+nate|奈特|a person's name
+hans|漢斯|a person's name
+andersen|安徒生|a person's name
+brandon|布蘭登|a person's name
+timothy|提摩西|a person's name
+jonah|約拿|a person's name
+mitch|米契|a person's name
+davies|戴維斯|a person's name
+nicole|妮可|a person's name
+hugh|休|a person's name
+jackman|傑克曼|a person's name
+beth|貝絲|a person's name
+terry|泰瑞|a person's name
+eva|伊娃|a person's name
+vince|文斯|a person's name
+brad|布萊德|a person's name
+benjamin|班傑明|a person's name
+shaquille|俠客|a person's name
+o'neal|歐尼爾|a person's name
+dave|戴夫|a person's name
+julian|朱利安|a person's name
+alfred|阿爾弗雷德|a person's name
+wegener|韋格納|a person's name
+lauren|蘿倫|a person's name
+pearson|皮爾森|a person's name
+luke|路克|a person's name
+dolly|桃莉|a person's name
+edwards|愛德華茲|a person's name
+lai|賴|a person's name
+yang|楊|a person's name
+ron|榮恩|a person's name
+austen|奧斯汀|a person's name
+spielberg|史匹柏|a person's name
+lam|林|a person's name
+ada|愛達|a person's name
+lovelace|洛夫萊斯|a person's name
+randall|藍道|a person's name
+evan|伊凡|a person's name
+lionel|萊諾|a person's name
+dustin|達斯汀|a person's name
+jesse|傑西|a person's name
+florence|佛羅倫斯|a person's name
+hiro|阿廣|a person's name
+kenny|肯尼|a person's name
+sherry|雪莉|a person's name
+mac|麥克|a person's name
+jeffrey|傑佛瑞|a person's name
+anne|安|a person's name
+clara|克拉拉|a person's name
+faraday|法拉第|a person's name
+felix|菲力克斯|a person's name
+higgins|希金斯|a person's name
+winnie|維尼|a person's name
+carol|卡蘿|a person's name
+jackie|傑克|a person's name
+chan|陳|a person's name
+leah|莉亞|a person's name
+tran|陳|a person's name
+jacob|雅各|a person's name
+mandy|曼蒂|a person's name
+bessemer|柏塞麥|a person's name
+smith|史密斯|a person's name
+jackson|傑克森|a person's name
+bobby|巴比|a person's name
+hayao|駿|a person's name
+miyazaki|宮崎（駿）|a person's name
+owen|歐文|a person's name
+willowbrook|柳溪鎮|a person's name
+diane|黛安|a person's name
+darren|戴倫|a person's name
+ferris|費里斯（Ferris wheel 摩天輪）|a person's name
+jessie|潔西|a person's name
+larry|賴瑞|a person's name
+sancho|桑丘|a person's name
+panza|潘薩|a person's name
+quixote|唐吉訶德|a person's name
+don|唐|a person's name
+connie|康妮|a person's name
+joyce|喬伊絲|a person's name
+candace|坎蒂絲|a person's name
+diana|黛安娜|a person's name
+jill|吉兒|a person's name
+marvin|馬文|a person's name
+mullet|馬利特|a person's name
+sandra|珊卓拉|a person's name
+downing|唐寧|a person's name
+matt|麥特|a person's name
+patricia|派翠西亞|a person's name
+nguyen|阮|a person's name
+pasteur|巴斯德|a person's name
+rita|麗塔|a person's name
+valerie|維樂莉|a person's name
+viola|薇奧拉|a person's name
+allison|艾莉森|a person's name
+sasha|薩沙|a person's name
+liao|廖|a person's name
+kitty|凱蒂|a person's name
+yat|逸（仙）|a person's name
+marjorie|瑪喬麗|a person's name
+josh|喬許|a person's name
+jasper|賈斯柏|a person's name
+mimi|咪咪|a person's name
+morse|摩斯|a person's name
+rina|莉娜|a person's name
+jared|傑瑞德|a person's name
+sofia|蘇菲亞|a person's name
+muhammad|穆罕默德|a person's name
+joey|喬伊|a person's name
+rosa|羅莎|a person's name
+phuong|芳|a person's name
+ren|仁|a person's name
+tai|泰|a person's name
+lu|陸|a person's name
+liu|劉|a person's name
+mackay|馬偕|a person's name
+xu|許|a person's name
+hui|惠|a person's name
+quang|光|a person's name
+bach|巴哈|a person's name
+beethoven|貝多芬|a person's name
+brahms|布拉姆斯|a person's name
+darwin|達爾文|a person's name
+edison|愛迪生|a person's name
+newton|牛頓|a person's name
+picasso|畢卡索|a person's name
+monet|莫內|a person's name
+gogh|梵谷|a person's name
+vinci|達文西|a person's name
+da|達（文西）|a person's name
+leonardo|李奧納多|a person's name
+confucius|孔子|a person's name
+twain|馬克吐溫|a person's name
+dickens|狄更斯|a person's name
+tolstoy|托爾斯泰|a person's name
+socrates|蘇格拉底|a person's name
+plato|柏拉圖|a person's name
+galileo|伽利略|a person's name
+columbus|哥倫布|a person's name
+caesar|凱撒|a person's name
+carnegie|卡內基|a person's name
+curie|居禮|a person's name
+rubik|魯比克（魔術方塊）|a person's name
+brunel|布魯內爾|a person's name
+wordsworth|華茲華斯|a person's name
+sherlock|夏洛克|a person's name
+holmes|福爾摩斯|a person's name
+hamlet|哈姆雷特|a person's name
+macbeth|馬克白|a person's name
+othello|奧賽羅|a person's name
+cinderella|灰姑娘|a person's name
+jesus|耶穌|a person's name
+buddha|佛陀|a person's name
+aesop|伊索|a person's name
+achilles|阿基里斯|a person's name
+midas|邁達斯（點石成金的國王）|a person's name
+damocles|達摩克利斯|a person's name
+zeus|宙斯|a person's name
+athena|雅典娜|a person's name
+apollo|阿波羅|a person's name
+orion|獵戶座|a person's name
+mazu|媽祖|a person's name
+chang'e|嫦娥|a person's name
+biden|拜登|a person's name
+obama|歐巴馬|a person's name
+freud|佛洛伊德|a person's name
+rick's|瑞克|a person's name
+jenkins|詹金斯|a person's name
+handschuh|漢德舒|a person's name
+benz|賓士|a person's name
+montessori|蒙特梭利|a person's name
+alzheimer|阿茲海默症|a brain disease that makes people forget

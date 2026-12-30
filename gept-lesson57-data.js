@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "音量；卷；冊；容量",
     "en_def": "amount of sound; a single book in a set; quantity of space",
     "sentence": "The library was very quiet, so the librarian asked the student to turn down the {{BLANK}} on his headphones.",
-    "cn": "圖書館裡非常安靜，因此圖書館員要求那位學生將耳機上的______調小。"
+    "cn": "圖書館裡非常安靜，因此圖書館員要求那位學生將耳機上的音量調小。"
   },
   {
     "word": "chart",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "圖表；排行榜",
     "en_def": "a sheet of information in the form of a table, graph, or diagram",
     "sentence": "The economics teacher projected a detailed bar {{BLANK}} on the screen, showing the steady rise in inflation over ten years.",
-    "cn": "經濟學老師在螢幕上投影了一張詳細的長條______，顯示過去十年來通貨膨脹的持續上升。"
+    "cn": "經濟學老師在螢幕上投影了一張詳細的長條圖，顯示過去十年來通貨膨脹的持續上升。"
   },
   {
     "word": "title",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "標題；書名；頭銜",
     "en_def": "the name of a book, composition, or other artistic work; formal rank",
     "sentence": "The mystery novel had an intriguing book {{BLANK}}, which immediately caught my attention at the university bookstore.",
-    "cn": "這本懸疑小說有一個引人入勝的書______，在大學書店裡立刻吸引了我的注意。"
+    "cn": "這本懸疑小說有一個引人入勝的書名，在大學書店裡立刻吸引了我的注意。"
   },
   {
     "word": "topic",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "主題；話題",
     "en_def": "a matter dealt with in a text, discourse, or conversation; subject",
     "sentence": "Renewable solar energy was the chosen {{BLANK}} for our debate, and each student presented evidence regarding installation costs.",
-    "cn": "可再生太陽能是我們這次辯論所選定的______，每位學生都提出了有關安裝成本的證據。"
+    "cn": "可再生太陽能是我們這次辯論所選定的主題，每位學生都提出了有關安裝成本的證據。"
   },
   {
     "word": "note",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "筆記；便條；注意",
     "en_def": "a brief record of points written down; a short informal letter",
     "sentence": "During the lecture, diligent students took careful {{BLANK}}s on key vocabulary, reviewing them thoroughly before the exam.",
-    "cn": "在演講期間，勤奮的學生們認真記下了重點單字的______，並在考試前徹底複習。"
+    "cn": "在演講期間，勤奮的學生們認真記下了重點單字的筆記，並在考試前徹底複習。"
   },
   {
     "word": "document",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "文件；公文；證件",
     "en_def": "a piece of written, printed, or electronic matter providing information",
     "sentence": "The lawyer asked his client to sign the legal {{BLANK}} before submitting the property contract to the city court.",
-    "cn": "律師要求其客戶在將不動產合約提交給地方法院之前，先簽署這份法律______。"
+    "cn": "律師要求其客戶在將不動產合約提交給地方法院之前，先簽署這份法律文件。"
   },
   {
     "word": "symbol",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "象徵；符號",
     "en_def": "a mark or character used as a conventional representation of an object",
     "sentence": "The white dove is recognized worldwide as a gentle {{BLANK}} of peace, often released at international sporting events.",
-    "cn": "白鴿在全世界都被公認為和平的溫柔______，經常在國際體育賽事中被放飛。"
+    "cn": "白鴿在全世界都被公認為和平的溫柔象徵，經常在國際體育賽事中被放飛。"
   },
   {
     "word": "meaning",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "意思；含義；意義",
     "en_def": "what is meant by a word, text, concept, or action; significance",
     "sentence": "When you encounter an unfamiliar English word while reading, you should look up its exact {{BLANK}} in a dictionary.",
-    "cn": "當你在閱讀時遇到不熟悉的英文字詞時，你應該在字典裡查閱其確切的______。"
+    "cn": "當你在閱讀時遇到不熟悉的英文字詞時，你應該在字典裡查閱其確切的意思。"
   },
   {
     "word": "opinion",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "意見；看法",
     "en_def": "a view or judgment formed about something, not necessarily based on fact",
     "sentence": "Everyone in the seminar was encouraged to express an honest {{BLANK}} about the new school dress code policy.",
-    "cn": "研討會上的每個人都被鼓勵針對學校的新制服政策發表坦率的______。"
+    "cn": "研討會上的每個人都被鼓勵針對學校的新制服政策發表坦率的意見。"
   },
   {
     "word": "information",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "資訊；消息；資料",
     "en_def": "facts provided or learned about something or someone; data",
     "sentence": "The tourist visitor center provides travelers with free map brochures and useful {{BLANK}} about scenic local mountain trails.",
-    "cn": "遊客服務中心為旅客提供免費的地圖手冊以及關於本地風景優美的山徑的實用______。"
+    "cn": "遊客服務中心為旅客提供免費的地圖手冊以及關於本地風景優美的山徑的實用資訊。"
   }
 ];
 

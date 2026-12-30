@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "done, produced, or occurring every day or every weekday",
     "chinese": "每日的；日常的",
     "sentence": "The city newspaper publishes a __________ evening edition, providing commuters with the latest traffic and economic news.",
-    "translation": "這家市立報社發行______晚報，為通勤族提供最新的交通與經濟新聞。",
+    "translation": "這家市立報社發行每日晚報，為通勤族提供最新的交通與經濟新聞。",
     "lookup": {
      "english": "done, produced, or occurring every day or every weekday",
      "chinese": "每日的；日常的"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "done, produced, or occurring once every week",
     "chinese": "每週的；週報",
     "sentence": "Our English teacher assigned a __________ reading journal, and each student must summarize a storybook every Friday.",
-    "translation": "我們的英語老師指派了一份______閱讀日誌，每位學生每週五都必須總結一本故事書。",
+    "translation": "我們的英語老師指派了一份每週閱讀日誌，每位學生每週五都必須總結一本故事書。",
     "lookup": {
      "english": "done, produced, or occurring once every week",
      "chinese": "每週的；週報"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "any day of the week except Sunday and Saturday",
     "chinese": "平日；工作日",
     "sentence": "The public library is usually very quiet on a __________, but on weekends it fills with noisy children and readers.",
-    "translation": "公共圖書館在______通常非常安靜，但一到週末就擠滿了喧鬧的孩子和讀者。",
+    "translation": "公共圖書館在平日通常非常安靜，但一到週末就擠滿了喧鬧的孩子和讀者。",
     "lookup": {
      "english": "any day of the week except Sunday and Saturday",
      "chinese": "平日；工作日"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "done, produced, or occurring once every month",
     "chinese": "每月的；月刊",
     "sentence": "My family pays a fixed __________ rent for our downtown apartment, which is due on the first day of each calendar month.",
-    "translation": "我的家人為我們市中心的公寓支付固定的______租金，該租金在每個曆月的第一天到期。",
+    "translation": "我的家人為我們市中心的公寓支付固定的每月租金，該租金在每個曆月的第一天到期。",
     "lookup": {
      "english": "done, produced, or occurring once every month",
      "chinese": "每月的；月刊"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "done, produced, or occurring once every year; annual",
     "chinese": "每年的；一年一度的",
     "sentence": "The international tech company holds its __________ sales convention in Tokyo, inviting top regional branch managers.",
-    "translation": "這家跨國科技公司在東京舉辦其______銷售大會，邀請各地的優秀分公司經理。",
+    "translation": "這家跨國科技公司在東京舉辦其年度銷售大會，邀請各地的優秀分公司經理。",
     "lookup": {
      "english": "done, produced, or occurring once every year; annual",
      "chinese": "每年的；一年一度的"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a period of one hundred years",
     "chinese": "世紀；一百年",
     "sentence": "This majestic Gothic cathedral was built in the twelfth __________, and its stone towers have stood firm for hundreds of years.",
-    "translation": "這座宏偉的哥德式大教堂建於十二______，其石塔數百年來一直屹立不搖。",
+    "translation": "這座宏偉的哥德式大教堂建於十二世紀，其石塔數百年來一直屹立不搖。",
     "lookup": {
      "english": "a period of one hundred years",
      "chinese": "世紀；一百年"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "twelve o'clock in the middle of the night",
     "chinese": "午夜；半夜十二點",
     "sentence": "The diligent university student stayed up until __________ studying chemistry, but she still woke up early the next morning.",
-    "translation": "那位勤奮的大學生熬夜研讀化學直到______，但第二天早晨她依然很早就醒來了。",
+    "translation": "那位勤奮的大學生熬夜研讀化學直到午夜，但第二天早晨她依然很早就醒來了。",
     "lookup": {
      "english": "twelve o'clock in the middle of the night",
      "chinese": "午夜；半夜十二點"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the first appearance of light in the sky before sunrise",
     "chinese": "黎明；拂曉；破曉",
     "sentence": "Fishermen launched their wooden boats into the bay at __________, hoping to catch fresh tuna before the morning sun rose high.",
-    "translation": "漁民們在______將木船駛入海灣，希望能趕在清晨太陽升起之前捕獲新鮮的鮪魚。",
+    "translation": "漁民們在黎明時分將木船駛入海灣，希望能趕在清晨太陽升起之前捕獲新鮮的鮪魚。",
     "lookup": {
      "english": "the first appearance of light in the sky before sunrise",
      "chinese": "黎明；拂曉；破曉"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a series of lessons or lectures; path or trajectory",
     "chinese": "課程；路線；進程",
     "sentence": "Mary enrolled in an intensive conversation __________ this winter, and her spoken English improved significantly in eight weeks.",
-    "translation": "瑪麗今年冬天報名了一門密集會話______，她的英語口說能力在八週內有了顯著進步。",
+    "translation": "瑪麗今年冬天報名了一門密集會話課程，她的英語口說能力在八週內有了顯著進步。",
     "lookup": {
      "english": "a series of lessons or lectures; path or trajectory",
      "chinese": "課程；路線；進程"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a branch of knowledge studied in a school or college; topic",
     "chinese": "學科；科目；主題",
     "sentence": "Mathematics is my brother's favorite academic __________, because he loves solving challenging number puzzles and geometry problems.",
-    "translation": "數學是我弟弟最喜歡的學術______，因為他熱愛解答具有挑戰性的數字謎題和幾何題目。",
+    "translation": "數學是我弟弟最喜歡的學術科目，因為他熱愛解答具有挑戰性的數字謎題和幾何題目。",
     "lookup": {
      "english": "a branch of knowledge studied in a school or college; topic",
      "chinese": "學科；科目；主題"

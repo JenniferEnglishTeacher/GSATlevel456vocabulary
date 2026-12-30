@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a major international financial center and city in southern China",
     "chinese": "香港",
     "sentence": "Many international banking companies set up their regional headquarters in __________ because of its active harbor and free trade.",
-    "translation": "許多國際銀行公司因為其繁忙的港口和自由貿易而在______設立了區域總部。",
+    "translation": "許多國際銀行公司因為其繁忙的港口和自由貿易而在香港設立了區域總部。",
     "lookup": {
      "english": "a major international financial center and city in southern China",
      "chinese": "香港"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the most populous city and financial center in the United States",
     "chinese": "紐約",
     "sentence": "The Broadway theater district in __________ attracts millions of tourists every year, and people come from everywhere to watch musical shows.",
-    "translation": "______的百老匯劇院區每年吸引數百萬遊客，人們從各地前來觀賞音樂劇。",
+    "translation": "紐約的百老匯劇院區每年吸引數百萬遊客，人們從各地前來觀賞音樂劇。",
     "lookup": {
      "english": "the most populous city and financial center in the United States",
      "chinese": "紐約"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the capital city of France, famous for fashion and art",
     "chinese": "巴黎",
     "sentence": "We enjoyed drinking hot coffee at an outdoor cafe in __________, and later in the afternoon we walked toward the famous Eiffel Tower.",
-    "translation": "我們在______的一家戶外咖啡館享用熱咖啡，隨後在下午走向著名的艾菲爾鐵塔。",
+    "translation": "我們在巴黎的一家戶外咖啡館享用熱咖啡，隨後在下午走向著名的艾菲爾鐵塔。",
     "lookup": {
      "english": "the capital city of France, famous for fashion and art",
      "chinese": "巴黎"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the capital city of the United Kingdom, located on the River Thames",
     "chinese": "倫敦",
     "sentence": "Tourists gathered along the River Thames in __________ to take photographs of Big Ben, but a sudden fog covered the historic bridge.",
-    "translation": "遊客聚集在______泰晤士河畔拍攝大笨鐘的照片，但一陣突如其來的濃霧籠罩了這座歷史悠久的大橋。",
+    "translation": "遊客聚集在倫敦泰晤士河畔拍攝大笨鐘的照片，但一陣突如其來的濃霧籠罩了這座歷史悠久的大橋。",
     "lookup": {
      "english": "the capital city of the United Kingdom, located on the River Thames",
      "chinese": "倫敦"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "relating to, involving, or between two or more nations",
     "chinese": "國際的",
     "sentence": "The foreign trade fair was an important __________ event for local exporters, and business leaders signed multiple trade agreements there.",
-    "translation": "這場對外貿易展覽會對本地出口商而言是一次重要的______盛事，商業領袖在會上簽署了多項貿易協議。",
+    "translation": "這場對外貿易展覽會對本地出口商而言是一次重要的國際盛事，商業領袖在會上簽署了多項貿易協議。",
     "lookup": {
      "english": "relating to, involving, or between two or more nations",
      "chinese": "國際的"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a handheld device used to carry out a particular mechanical function",
     "chinese": "工具",
     "sentence": "The clever mechanic selected the correct repair __________ from his heavy toolbox, and he tightened the loose metal screw on the engine.",
-    "translation": "這位熟練的技工從他沉重的工具箱中挑選出正確的維修______，並鎖緊了引擎上鬆動的金屬螺絲。",
+    "translation": "這位熟練的技工從他沉重的工具箱中挑選出正確的維修工具，並鎖緊了引擎上鬆動的金屬螺絲。",
     "lookup": {
      "english": "a handheld device used to carry out a particular mechanical function",
      "chinese": "工具"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a tool or device used for delicate scientific, medical, or musical work",
     "chinese": "儀器；樂器",
     "sentence": "The hospital laboratory installed a precise scientific __________ yesterday, and doctors can now test medical samples much faster.",
-    "translation": "這家醫院實驗室昨天安裝了一台精密的科學______，醫生們現在可以更快地檢測醫療樣本。",
+    "translation": "這家醫院實驗室昨天安裝了一台精密的科學儀器，醫生們現在可以更快地檢測醫療樣本。",
     "lookup": {
      "english": "a tool or device used for delicate scientific, medical, or musical work",
      "chinese": "儀器；樂器"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a heavy hand tool with a metal head used for pounding nails",
     "chinese": "鐵鎚；鎚打",
     "sentence": "The carpenter used a steel __________ to drive several long nails into the wooden frame, and the bookshelf became very steady.",
-    "translation": "木匠使用一把鋼______將幾根長釘敲進木框中，書架頓時變得非常穩固。",
+    "translation": "木匠使用一把鋼鎚將幾根長釘敲進木框中，書架頓時變得非常穩固。",
     "lookup": {
      "english": "a heavy hand tool with a metal head used for pounding nails",
      "chinese": "鐵鎚；鎚打"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a strong, thick cord made by twisting together strands of hemp or wire",
     "chinese": "繩索",
     "sentence": "The brave mountain climbers tied a strong nylon __________ around their waists, so they could safely cross the dangerous snowy ridge.",
-    "translation": "勇敢的登山客在腰間繫上堅韌的尼龍______，這樣他們就能安全地穿越危險的積雪山脊。",
+    "translation": "勇敢的登山客在腰間繫上堅韌的尼龍繩索，這樣他們就能安全地穿越危險的積雪山脊。",
     "lookup": {
      "english": "a strong, thick cord made by twisting together strands of hemp or wire",
      "chinese": "繩索"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a mechanical machine used to move liquids or gases; to move fluid",
     "chinese": "幫浦；抽水機；充氣",
     "sentence": "My bicycle tire was completely flat this morning, so my brother used a hand __________ to fill it with air before school.",
-    "translation": "我的腳踏車輪胎今天早上完全沒氣了，所以我哥哥在上學前用一把手動______幫它充飽氣。",
+    "translation": "我的腳踏車輪胎今天早上完全沒氣了，所以我哥哥在上學前用一把手動打氣筒幫它充飽氣。",
     "lookup": {
      "english": "a mechanical machine used to move liquids or gases; to move fluid",
      "chinese": "幫浦；抽水機；充氣"

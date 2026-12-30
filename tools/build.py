@@ -32,7 +32,8 @@ def group_range(cfg):
 def card_page(zid, g, title, back, with_index):
     """Flashcard page for one group of any zone."""
     idx = f'  <script src="gsat-words.js?v={V}"></script>\n' if with_index else ""
-    words = f'  <script src="g-unit{g}-words.js?v={V}"></script>\n' if zid == "g" else ""  # built by tools/gept_lookup/build.py
+    # the pop-up of the example sentences: the unit's words file is built by tools/lookup/build.py
+    words = f'  <script src="{zid}-unit{g}-words.js?v={V}"></script>\n  <script src="word-pop.js?v={V}"></script>\n'
     return f"""<!doctype html>
 <html lang="en">
 <head>

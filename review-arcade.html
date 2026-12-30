@@ -279,6 +279,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 40px;padding-left:max(16px
 <script src="tracker-config.js?v=20261114b"></script>
 <script src="tracker.js?v=20261114d"></script>
 <script src="vendor/xlsx.full.min.js"></script>
+<script src="word-pop.js?v=20261231b"></script>
 <script src="books.js?v=20261204a"></script>
 <script src="l4-dashboard-data.js?v=20261114b"></script>
 <script src="l5-dashboard-data.js?v=20261114b"></script>
@@ -512,7 +513,7 @@ function next(){
   $('#qCat').textContent=q.cat;
   $('#qBook').textContent=`${cfg.name} · ${cfg.unit} ${q.card.unit}`;
   $('#qLabel').textContent=q.label;
-  const t=$('#qText');t.className='sentence'+(q.long?' long':'')+(q.big?' big':'');
+  const t=$('#qText');t.dataset.words=`${q.card.book}-${q.card.unit}`;t.className='sentence'+(q.long?' long':'')+(q.big?' big':'');
   if(q.listen){
     t.innerHTML=`<button class="btn dark listen" id="listenBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>播放單字</button>`;
     $('#listenBtn').onclick=()=>speak(q.card.w,.8);
@@ -531,7 +532,7 @@ function wordCard(c){
   const cfg=BOOKS[c.book];
   const href=`${cfg.page(c.unit)}#w=${encodeURIComponent(c.w)}`;
   const onList=readStore(STORE_KEY,[]).includes(c.key);
-  return `<div class="wcard"><span class="w">${esc(c.w)}</span><span class="p">${esc(c.p||'')}</span>　<span class="zh">${esc(c.c||'')}</span><br>${esc(c.d||'')}
+  return `<div class="wcard" data-words="${esc(c.book)}-${esc(c.unit)}"><span class="w">${esc(c.w)}</span><span class="p">${esc(c.p||'')}</span>　<span class="zh">${esc(c.c||'')}</span><br>${esc(c.d||'')}
     ${c.s?`<div class="ex">${esc(c.s)}<i>${esc(c.t||'')}</i></div>`:''}
     <div class="row"><button class="mini" type="button" data-say="w">🔊 單字</button>${c.s?'<button class="mini" type="button" data-say="s">🔊 例句</button>':''}<a class="mini" href="${href}" target="_blank" rel="noopener">🗂 開字卡</a>${onList?'<button class="mini" type="button" data-drop="1">✓ 已經會了，移出複習清單</button>':''}</div></div>`;
 }
@@ -607,7 +608,7 @@ function finish(){
   $('#sTotal').textContent=state.log.length;$('#sRight').textContent=state.right;$('#sWrong').textContent=state.wrong;$('#sScore').textContent=state.score;
   const wrongs=state.log.filter(r=>!r.ok);
   $('#wrongCount').textContent=state.wrong?`${state.wrong} 個字`:'';
-  $('#wrongList').innerHTML=wrongs.length?wrongs.map(r=>{const c=r.card,cfg=BOOKS[c.book];return `<div class="wrong-item">
+  $('#wrongList').innerHTML=wrongs.length?wrongs.map(r=>{const c=r.card,cfg=BOOKS[c.book];return `<div class="wrong-item" data-words="${esc(c.book)}-${esc(c.unit)}">
     <div class="wi-head"><span class="wi-w">${esc(c.w)}</span><span class="wi-p">${esc(c.p||'')}</span><span class="wi-zh">${esc(c.c||'')}</span><span class="wi-p">${esc(cfg.name)} · ${esc(cfg.unit)} ${esc(c.unit)}</span></div>
     ${c.d?`<div class="wi-def">${esc(c.d)}</div>`:''}
     ${c.s?`<div class="wi-ex">${esc(c.s)}</div>`:''}

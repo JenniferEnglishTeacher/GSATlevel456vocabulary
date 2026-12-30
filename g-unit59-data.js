@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "to be present at an event, meeting, or function; to go regularly",
     "chinese": "出席；參加；就讀",
     "sentence": "All international students must __________ the orientation seminar on Monday morning to learn about campus safety rules.",
-    "translation": "所有國際學生必須______星期一早上的新生說明會，以了解校園安全規定。",
+    "translation": "所有國際學生必須參加星期一早上的新生說明會，以了解校園安全規定。",
     "lookup": {
      "english": "to be present at an event, meeting, or function; to go regularly",
      "chinese": "出席；參加；就讀"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "notice taken of someone or something; mental focus or awareness",
     "chinese": "注意；專注力；注意力",
     "sentence": "The chemistry professor raised her voice to capture the __________ of the noisy students sitting in the back row.",
-    "translation": "化學教授提高了說話的音量，以吸引坐在後排吵鬧學生的______。",
+    "translation": "化學教授提高了說話的音量，以吸引坐在後排吵鬧學生的注意。",
     "lookup": {
      "english": "notice taken of someone or something; mental focus or awareness",
      "chinese": "注意；專注力；注意力"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "an educational institution offering higher education or professional training",
     "chinese": "學院；大學",
     "sentence": "After graduating from high school, my older sister decided to attend a prestigious medical __________ in Taipei.",
-    "translation": "高中畢業之後，我的姊姊決定前往台北一所著名的醫科______就讀。",
+    "translation": "高中畢業之後，我的姊姊決定前往台北一所著名的醫科學院就讀。",
     "lookup": {
      "english": "an educational institution offering higher education or professional training",
      "chinese": "學院；大學"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a high-level educational institution where students study for degrees",
     "chinese": "大學；綜合大學",
     "sentence": "National Taiwan __________ is renowned worldwide for its distinguished professors, advanced research, and historic library.",
-    "translation": "國立台灣______以其傑出的教授、尖端的研究和歷史悠久的圖書館而聞名全球。",
+    "translation": "國立台灣大學以其傑出的教授、尖端的研究和歷史悠久的圖書館而聞名全球。",
     "lookup": {
      "english": "a high-level educational institution where students study for degrees",
      "chinese": "大學；綜合大學"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a specialized division of a large organization, university, or store",
     "chinese": "學系；部門；科系",
     "sentence": "Professor Lin has served as the chairperson of the English __________ for five years, designing creative literature courses.",
-    "translation": "林教授擔任英國語文______主任已有五年之久，期間設計了許多富創意的文學課程。",
+    "translation": "林教授擔任英國語文學系主任已有五年之久，期間設計了許多富創意的文學課程。",
     "lookup": {
      "english": "a specialized division of a large organization, university, or store",
      "chinese": "學系；部門；科系"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a half-year term in a school or college, typically lasting 15 to 18 weeks",
     "chinese": "學期",
     "sentence": "During the spring __________, students take five academic courses and participate in several extracurricular clubs.",
-    "translation": "在春季______期間，學生修讀五門學術課程，並參與數個課外社團。",
+    "translation": "在春季學期期間，學生修讀五門學術課程，並參與數個課外社團。",
     "lookup": {
      "english": "a half-year term in a school or college, typically lasting 15 to 18 weeks",
      "chinese": "學期"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a fixed or limited period for which something lasts; word or phrase",
     "chinese": "學期；任期；專門術語",
     "sentence": "The mayor's four-year official __________ will conclude next December, and citizens will elect a new city leader.",
-    "translation": "市長為期四年的法定公職______將於明年十二月結束，市民屆時將選出新的城市領導人。",
+    "translation": "市長為期四年的法定公職任期將於明年十二月結束，市民屆時將選出新的城市領導人。",
     "lookup": {
      "english": "a fixed or limited period for which something lasts; word or phrase",
      "chinese": "學期；任期；專門術語"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the grounds and buildings of a university, college, or school",
     "chinese": "校園；校區",
     "sentence": "Students love relaxing on the grassy lawns of the university __________ between afternoon classes when the weather is sunny.",
-    "translation": "天氣晴朗時，學生們喜歡在下午課堂空檔於大學______青翠的草坪上放鬆休息。",
+    "translation": "天氣晴朗時，學生們喜歡在下午課堂空檔於大學校園青翠的草坪上放鬆休息。",
     "lookup": {
      "english": "the grounds and buildings of a university, college, or school",
      "chinese": "校園；校區"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a gymnasium; a hall or building equipped for physical exercise and sports",
     "chinese": "體育館；健身房",
     "sentence": "Jason works out at the neighborhood fitness __________ three times a week, lifting weights and running on the treadmill.",
-    "translation": "傑森每週前往社區健身______運動三次，進行重量訓練並在跑步機上跑步。",
+    "translation": "傑森每週前往社區健身中心運動三次，進行重量訓練並在跑步機上跑步。",
     "lookup": {
      "english": "a gymnasium; a hall or building equipped for physical exercise and sports",
      "chinese": "體育館；健身房"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a large room used for public gatherings, lectures, or concerts; corridor",
     "chinese": "大廳；禮堂；走廊",
     "sentence": "Hundreds of eager concertgoers filled the grand performance __________ to enjoy the philharmonic orchestra's symphony.",
-    "translation": "數百名熱切的音樂會觀眾擠滿了宏偉的演出______，欣賞愛樂樂團的交響樂。",
+    "translation": "數百名熱切的音樂會觀眾擠滿了宏偉的演出廳，欣賞愛樂樂團的交響樂。",
     "lookup": {
      "english": "a large room used for public gatherings, lectures, or concerts; corridor",
      "chinese": "大廳；禮堂；走廊"

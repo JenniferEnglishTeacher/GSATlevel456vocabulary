@@ -11,7 +11,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the scientific study of living organisms and life processes",
     "chinese": "生物學",
     "sentence": "Students in the advanced __________ class dissected a frog yesterday to examine how its internal organs function.",
-    "translation": "進階______課的學生昨天解剖了一隻青蛙，以檢視其內部器官如何運作。",
+    "translation": "進階生物課的學生昨天解剖了一隻青蛙，以檢視其內部器官如何運作。",
     "lookup": {
      "english": "the scientific study of living organisms and life processes",
      "chinese": "生物學"
@@ -24,7 +24,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the study of the physical features of the earth and its atmosphere",
     "chinese": "地理學",
     "sentence": "Our teacher used a colorful globe during our __________ lesson to explain how ocean currents affect global weather patterns.",
-    "translation": "我們的老師在______課上使用彩色地球儀，向大家解釋洋流如何影響全球天氣型態。",
+    "translation": "我們的老師在地理課上使用彩色地球儀，向大家解釋洋流如何影響全球天氣型態。",
     "lookup": {
      "english": "the study of the physical features of the earth and its atmosphere",
      "chinese": "地理學"
@@ -37,7 +37,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the scientific study of matter, energy, motion, and force",
     "chinese": "物理學",
     "sentence": "Albert Einstein made revolutionary contributions to modern __________, altering how scientists understand time and gravity.",
-    "translation": "愛因斯坦對現代______做出了革命性的貢獻，改變了科學家對時間和引力的理解。",
+    "translation": "愛因斯坦對現代物理學做出了革命性的貢獻，改變了科學家對時間和引力的理解。",
     "lookup": {
      "english": "the scientific study of matter, energy, motion, and force",
      "chinese": "物理學"
@@ -50,7 +50,7 @@ window.FLASHCARD_UNITS = {
     "definition": "physical education; instruction in physical exercise and sports at school",
     "chinese": "體育；體育課",
     "sentence": "The boys played basketball during their afternoon __________ class, while the girls practiced volleyball on the court.",
-    "translation": "男生們在下午的______課上打籃球，而女生們則在球場上練習排球。",
+    "translation": "男生們在下午的體育課上打籃球，而女生們則在球場上練習排球。",
     "lookup": {
      "english": "physical education; instruction in physical exercise and sports at school",
      "chinese": "體育；體育課"
@@ -63,7 +63,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the systematic study of the physical and natural world through observation",
     "chinese": "科學",
     "sentence": "Medical __________ has developed effective vaccines that protect millions of children from dangerous infectious diseases.",
-    "translation": "醫學______已經研發出有效的疫苗，保護數百萬兒童免受危險傳染病的侵害。",
+    "translation": "醫學科學已經研發出有效的疫苗，保護數百萬兒童免受危險傳染病的侵害。",
     "lookup": {
      "english": "the systematic study of the physical and natural world through observation",
      "chinese": "科學"
@@ -76,7 +76,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the official standard form of Chinese spoken across Taiwan and China",
     "chinese": "國語；華語；普通話",
     "sentence": "The foreign exchange student practiced speaking __________ every day, and she can now order food fluently at night markets.",
-    "translation": "那位外籍交換學生每天練習講______，她現在在夜市點餐已經非常流利了。",
+    "translation": "那位外籍交換學生每天練習講國語，她現在在夜市點餐已經非常流利了。",
     "lookup": {
      "english": "the official standard form of Chinese spoken across Taiwan and China",
      "chinese": "國語；華語；普通話"
@@ -89,7 +89,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a set of letters used for writing a language",
     "chinese": "字母表",
     "sentence": "Kindergarten children sing a cheerful song to memorize the twenty-six letters of the English __________.",
-    "translation": "幼兒園的孩子們唱著歡快的歌曲，以背熟英語______的二十六個字母。",
+    "translation": "幼兒園的孩子們唱著歡快的歌曲，以背熟英語字母表的二十六個字母。",
     "lookup": {
      "english": "a set of letters used for writing a language",
      "chinese": "字母表"
@@ -102,7 +102,7 @@ window.FLASHCARD_UNITS = {
     "definition": "the body of words known and used by a particular person or group",
     "chinese": "字彙；單字",
     "sentence": "Reading English novels every week helps students expand their active __________, making writing essays much easier.",
-    "translation": "每週閱讀英文小說有助於學生擴充他們的積極______，讓撰寫作文變得容易許多。",
+    "translation": "每週閱讀英文小說有助於學生擴充他們的積極字彙，讓撰寫作文變得容易許多。",
     "lookup": {
      "english": "the body of words known and used by a particular person or group",
      "chinese": "字彙；單字"
@@ -115,7 +115,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a piece of writing that expresses feelings and ideas using rhythm and metaphor",
     "chinese": "詩歌；韻文",
     "sentence": "Emily wrote a romantic __________ about the golden autumn sunset and recited it aloud in front of her classmates.",
-    "translation": "艾蜜莉寫了一首關於金黃秋日落日的浪漫______，並在同學們面前大聲朗誦出來。",
+    "translation": "艾蜜莉寫了一首關於金黃秋日落日的浪漫詩，並在同學們面前大聲朗誦出來。",
     "lookup": {
      "english": "a piece of writing that expresses feelings and ideas using rhythm and metaphor",
      "chinese": "詩歌；韻文"
@@ -128,7 +128,7 @@ window.FLASHCARD_UNITS = {
     "definition": "a fictitious prose narrative of book length, typically representing characters",
     "chinese": "小說",
     "sentence": "The young writer spent two years writing an exciting mystery __________, which quickly became a national bestseller.",
-    "translation": "這位年輕作家花了兩年時間撰寫了一本刺激的懸疑______，該書很快便成為全國暢銷書。",
+    "translation": "這位年輕作家花了兩年時間撰寫了一本刺激的懸疑小說，該書很快便成為全國暢銷書。",
     "lookup": {
      "english": "a fictitious prose narrative of book length, typically representing characters",
      "chinese": "小說"

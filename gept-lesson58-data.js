@@ -12,7 +12,7 @@ const VOCAB = [
     "cn_def": "例子；實例",
     "en_def": "an example or single occurrence of something",
     "sentence": "The science teacher cited several clear {{BLANK}}s of global warming melting polar ice sheets, convincing the entire class.",
-    "cn": "自然老師舉出了全球暖化融化極地冰原的幾個明確______，使全班同學心服口服。"
+    "cn": "自然老師舉出了全球暖化融化極地冰原的幾個明確例子，使全班同學心服口服。"
   },
   {
     "word": "quiz",
@@ -20,7 +20,7 @@ const VOCAB = [
     "cn_def": "隨堂測驗；小考",
     "en_def": "a quick or informal test of knowledge or comprehension; to test",
     "sentence": "Our geography teacher gave us an unannounced pop {{BLANK}} on world capitals, but most students answered all questions correctly.",
-    "cn": "我們的地理老師對世界各國首都進行了一次突擊隨堂______，但大多數學生都正確回答了所有問題。"
+    "cn": "我們的地理老師對世界各國首都進行了一次突擊隨堂測驗，但大多數學生都正確回答了所有問題。"
   },
   {
     "word": "exam",
@@ -28,7 +28,7 @@ const VOCAB = [
     "cn_def": "考試；測驗",
     "en_def": "a formal test of a person's knowledge or proficiency in a subject",
     "sentence": "University students spent two weeks in the quiet library preparing for their final chemistry {{BLANK}}, studying late into the night.",
-    "cn": "大學生們在安靜的圖書館度過了兩週時間，準備期末化學______，每天都讀書研習到深夜。"
+    "cn": "大學生們在安靜的圖書館度過了兩週時間，準備期末化學考試，每天都讀書研習到深夜。"
   },
   {
     "word": "score",
@@ -36,7 +36,7 @@ const VOCAB = [
     "cn_def": "分數；得分；成績",
     "en_def": "the number of points, goals, or runs achieved in a game; to gain points",
     "sentence": "Kevin achieved a perfect {{BLANK}} on his mathematics midterm, earning praise from both his proud parents and his teacher.",
-    "cn": "凱文在數學期中考中獲得了滿分______，贏得了自豪的父母和老師的一致讚揚。"
+    "cn": "凱文在數學期中考中獲得了滿分成績，贏得了自豪的父母和老師的一致讚揚。"
   },
   {
     "word": "record",
@@ -44,7 +44,7 @@ const VOCAB = [
     "cn_def": "紀錄；記錄；唱片",
     "en_def": "the best performance achieved; an account kept in writing; audio",
     "sentence": "The Jamaican sprinter broke the world 100-meter running {{BLANK}} yesterday, crossing the finish line in under ten seconds.",
-    "cn": "牙買加短跑選手昨天打破了世界百公尺賽跑______，在十秒以內衝過了終點線。"
+    "cn": "牙買加短跑選手昨天打破了世界百公尺賽跑紀錄，在十秒以內衝過了終點線。"
   },
   {
     "word": "kindergarten",
@@ -52,7 +52,7 @@ const VOCAB = [
     "cn_def": "幼兒園",
     "en_def": "a school or class for young children, usually aged five to six",
     "sentence": "The excited five-year-old boy carried his colorful lunchbox into {{BLANK}} this morning, meeting his new classmates cheerfully.",
-    "cn": "興奮的五歲小男孩今天早上帶著色彩繽紛的便當盒走進______，開心地與新同學們見面。"
+    "cn": "興奮的五歲小男孩今天早上帶著色彩繽紛的便當盒走進幼兒園，開心地與新同學們見面。"
   },
   {
     "word": "seesaw",
@@ -60,7 +60,7 @@ const VOCAB = [
     "cn_def": "翹翹板",
     "en_def": "a long wooden plank balanced on a central point for children to play on",
     "sentence": "Two happy little girls sat on opposite ends of the park {{BLANK}}, giggling loudly as they pushed themselves up and down.",
-    "cn": "兩個快樂的小女孩坐在公園______的兩端，一邊上下擺動一邊大聲咯咯笑著。"
+    "cn": "兩個快樂的小女孩坐在公園翹翹板的兩端，一邊上下擺動一邊大聲咯咯笑著。"
   },
   {
     "word": "swing",
@@ -68,7 +68,7 @@ const VOCAB = [
     "cn_def": "鞦韆；擺動",
     "en_def": "a seat suspended by ropes or chains for swinging back and forth",
     "sentence": "Children rushed toward the playground {{BLANK}} as soon as the afternoon school bell rang, eager to soar high into the air.",
-    "cn": "下午放學鐘聲一響，孩子們便奔向操場上的______，渴望高高盪向空中。"
+    "cn": "下午放學鐘聲一響，孩子們便奔向操場上的鞦韆，渴望高高盪向空中。"
   },
   {
     "word": "balloon",
@@ -76,7 +76,7 @@ const VOCAB = [
     "cn_def": "氣球",
     "en_def": "a small rubber bag filled with air or helium, used as a child's toy",
     "sentence": "The birthday clown handed each cheerful child a colorful helium {{BLANK}} shaped like a funny cartoon animal.",
-    "cn": "生日派對上的小丑遞給每個開心的小孩一個形狀像搞笑卡通動物的彩色氦氣______。"
+    "cn": "生日派對上的小丑遞給每個開心的小孩一個形狀像搞笑卡通動物的彩色氦氣氣球。"
   },
   {
     "word": "education",
@@ -84,7 +84,7 @@ const VOCAB = [
     "cn_def": "教育",
     "en_def": "the process of receiving or giving systematic instruction, especially at school",
     "sentence": "The government invested millions of tax dollars into public {{BLANK}}, ensuring that every rural school has modern computers.",
-    "cn": "政府在公共______方面投入了數百萬稅收，確保每所偏鄉學校都能擁有現代化的電腦。"
+    "cn": "政府在公共教育方面投入了數百萬稅收，確保每所偏鄉學校都能擁有現代化的電腦。"
   }
 ];
 

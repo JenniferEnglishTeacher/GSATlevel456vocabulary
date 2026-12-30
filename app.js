@@ -1,6 +1,4 @@
 const units = window.FLASHCARD_UNITS;
-const localLookup = window.LOCAL_LOOKUP || {};
-const sentenceWords = window.SENTENCE_WORDS || null; // pop-up meanings for every word of the example sentences
 
 // Which zone this page belongs to (books.js lists every zone: 學測 Level 4/5/6, 國中小2000, …).
 const ZONES = window.VOCAB_ZONES || {};
@@ -247,7 +245,7 @@ function flipCard() {
 function render() {
   const data = units[state.unit];
   const card = currentCard();
-  if (wordPop) hideWordPop(0);
+  WordPop.hide(0);
   els.unitTitle.textContent = data.title;
   els.unitSelect.value = state.unit;
   state.flipped = true;
@@ -764,33 +762,25 @@ function makeSentenceNodes(card, text) {
   if (!wordForms) buildBarronsForms();
   // The card's own sentence: the blank becomes the highlighted answer (a word or a whole phrase).
   if (text == null && /_{4,}/.test(card.sentence)) {
+    const answer = card.answer || card.word;
     const [before, ...rest] = card.sentence.split(/_{4,}/);
+    // "____s", "____ed": the ending belongs to the answer (grape + s), shown as one word
+    let after = rest.join(answer);
+    const [ending] = after.match(/^(s|es|d|ed|ing|ly)\b/) || [""];
+    after = after.slice(ending.length);
     const target = document.createElement("button");
     target.type = "button";
     target.className = "barrons-word target";
-    target.textContent = card.answer || card.word;
-    if (sentenceWords) {
-      // "____s" = the plural of the answer (grape + s), shown as one word
-      let after = rest.join(card.answer || card.word);
-      const plural = /^s\b/.test(after);
-      if (plural) after = after.slice(1);
-      if (plural && !/s$/.test(target.textContent)) target.textContent += "s";
-      bindPopWord(target, {
-        word: card.word, pos: `${card.pos} · this card 本字卡`, english: card.definition, chinese: card.chinese, say: target.textContent
-      });
-      return [...makeSentenceNodes(card, before), target, ...makeSentenceNodes(card, after)];
-    }
-    target.title = `This card's word: ${card.word}`;
-    target.addEventListener("pointerenter", event => {
-      if (event.pointerType !== "mouse") return;
-      setLookup(card.word, card.lookup.english, card.lookup.chinese);
+    target.textContent = answer.endsWith(ending) ? answer
+      : /[^aeiou]y$/.test(answer) && /d$/.test(ending) ? answer.replace(/y$/, "ied") : answer + ending;
+    WordPop.bind(target, {
+      word: card.word, pos: `${card.pos} · this card 本字卡`, english: card.definition, chinese: card.chinese, say: target.textContent
     });
-    target.addEventListener("click", event => { event.stopPropagation(); speak(card.answer || card.word); });
-    return [...makeSentenceNodes(card, before), target, ...makeSentenceNodes(card, rest.join(card.answer || card.word))];
+    return [...makeSentenceNodes(card, before), target, ...makeSentenceNodes(card, after)];
   }
   const sentence = text == null ? fillSentence(card) : text;
   const phrasePart = barronsPhrases.map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
-  const wordPart = "[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'-]*";
+  const wordPart = "[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’-]*";
   const splitter = new RegExp(`(${phrasePart ? phrasePart + "|" : ""}${wordPart})`, "gi");
   const ownWord = card.word.toLowerCase();
 
@@ -800,87 +790,48 @@ function makeSentenceNodes(card, text) {
     return part.split(/(-)/);
   });
 
-  return pieces.map(part => {
+  return pieces.map((part, i) => {
     if (!part || !/^[A-Za-zÀ-ÿ]/.test(part)) return document.createTextNode(part || "");
-    const found = findBarrons(part.replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, ""));
+    if (/^[B-HJ-Z]$/.test(part) || (part === "A" && /^[:：]/.test(pieces[i + 1] || ""))) return document.createTextNode(part); // "A:", "B:" speakers
+    if (/\d$/.test(pieces[i - 1] || "")) return document.createTextNode(part); // "18th"
+    const token = part.replace(/^['’-]+|['’-]+$/g, "").replace(/['’]s$/i, "");
+    const found = findBarrons(token);
     const button = document.createElement("button");
     button.type = "button";
     button.textContent = part;
-
-    if (SET === "roots" && isOwnWordForm(part.replace(/^['-]+|['-]+$/g, ""), card.word, card.forms)) {
-      button.className = "barrons-word roots-word target";
-      button.title = `This card's word: ${card.word}`;
-      button.addEventListener("pointerenter", event => {
-        if (event.pointerType !== "mouse") return;
-        setLookup(card.word, card.lookup.english, card.lookup.chinese);
-      });
-      button.addEventListener("click", event => { event.stopPropagation(); speak(card.word); });
-      return button;
+    button.dataset.w = part;
+    if (found) { // a headword of this book: highlighted, with a badge showing its level and group
+      const cls = SETS[found.set].cls;
+      const isTarget = found.set === SET && found.head === ownWord;
+      button.className = `barrons-word${cls ? ` ${cls}-word` : ""}${isTarget ? " target" : ""}`;
+      if (!isTarget) {
+        const badge = document.createElement("sup");
+        badge.className = cls ? `unit-badge ${cls}-badge` : "unit-badge";
+        badge.textContent = SETS[found.set].badge(SETS[found.set].index()[found.head][0]);
+        button.append(badge);
+      }
     }
-
-    if (sentenceWords) {
-      bindSentenceWord(button, part, card);
-      return button;
-    }
-
-    if (!found) {
-      button.addEventListener("click", event => {
-        event.stopPropagation();
-        lookupWord(part, card);
-      });
-      return button;
-    }
-
-    const { set, head } = found;
-    const [unit, cardIndex, definition, chinese] = SETS[set].index()[head];
-    const isTarget = set === SET && head === ownWord;
-    const cls = SETS[set].cls;
-    button.className = `barrons-word${cls ? ` ${cls}-word` : ""}${isTarget ? " target" : ""}`;
-    button.title = isTarget
-      ? `This card's word: ${head}`
-      : `${SETS[set].label(unit)}: ${head}. Click to open its flashcard.`;
-    if (!isTarget) {
-      const badge = document.createElement("sup");
-      badge.className = cls ? `unit-badge ${cls}-badge` : "unit-badge";
-      badge.textContent = SETS[set].badge(unit);
-      button.append(badge);
-    }
-    button.addEventListener("pointerenter", event => {
-      if (event.pointerType !== "mouse") return;
-      setLookup(head, definition, chinese);
-      clearTimeout(hoverTimer);
-      hoverTimer = setTimeout(() => speak(part.replace(/'s$/i, "")), 180);
-    });
-    button.addEventListener("pointerleave", () => clearTimeout(hoverTimer));
-    button.addEventListener("click", event => {
-      event.stopPropagation();
-      if (isTarget) { speak(head); return; }
-      openBarronsCard(head, unit, cardIndex, set);
-    });
+    WordPop.bind(button, () => sentenceWordInfo(button, part, card, found));
     return button;
   });
 }
 
-// ---------- Every word of the example sentence: hover or tap = pop-up with 英文／中文 meaning + the word read aloud ----------
-// On for pages that load a word file (g-unitN-words.js, built by tools/gept_lookup/build.py):
-// window.SENTENCE_WORDS = { e: [[word, pos, 中文, English, unit and card index if the word has its own card], …], c: [per card: { form: index in e }] }.
-function bindSentenceWord(button, part, card) {
-  const token = normalizeWord(part);
-  const say = part.replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, "");
-  const map = sentenceWords.c[cards().indexOf(card)] || {};
-  const entry = sentenceWords.e[map[token] ?? map[token.replace(/'s$/, "")]];
-  const info = { word: say, say };
-  if (entry) {
-    const [word, pos, chinese, english, unit, cardIndex] = entry;
-    const same = word.toLowerCase() === say.toLowerCase();
-    Object.assign(info, { word: same ? word : /^[A-Z]/.test(word) ? say : say.toLowerCase(), pos: same ? pos : `${pos} · 原形 ${word}`, english, chinese });
-    if (unit && word !== card.word) {
-      info.openLabel = `Open its flashcard 開啟字卡（${SETCFG.unitName} ${unit}）→`;
-      info.open = () => openBarronsCard(word, unit, cardIndex);
-    }
+// ---------- Every word of the example sentence: hover or tap = pop-up with 英文／中文 meaning + the word read aloud (word-pop.js) ----------
+// What the pop-up shows for a word of the example sentence; a word with its own card in this book gets a link to it.
+function sentenceWordInfo(button, part, card, found) {
+  const info = WordPop.lookup(button, part);
+  let link = info.unit ? { head: info.base, unit: info.unit, cardIndex: info.cardIndex, set: SET } : null;
+  if (found) {
+    const [unit, cardIndex, definition, chinese] = SETS[found.set].index()[found.head];
+    link = { head: found.head, unit, cardIndex, set: found.set };
+    if (!info.chinese) { delete info.load; Object.assign(info, { english: definition, chinese }); }
   }
-  if (!info.chinese) info.load = () => queryDictionary(token); // not in the word file: look it up online
-  bindPopWord(button, info);
+  if (link && link.head.toLowerCase() !== card.word.toLowerCase()) {
+    const { name, unitName } = SETS[link.set];
+    info.openLabel = `Open its flashcard 開啟字卡（${link.set === SET ? "" : `${name} `}${unitName} ${link.unit}）→`;
+    info.open = () => openBarronsCard(link.head, link.unit, link.cardIndex, link.set);
+  }
+  return info;
 }
 
 // ---------- Advanced sentence (Units 31–46): shown under the original sentence ----------
@@ -907,10 +858,6 @@ function renderAdvanced(card) {
 // ---------- Set challenge sentence (roots sets only): one sentence using ≥4 words of this set ----------
 // Data: roots-set-sentences.js (window.ROOTS_SET_SENTENCES = { "<set>": { en, zh } }).
 // Highlighted words: mouse hover = speak + pop-up with POS / English / 中文; tap (touch) does the same.
-let wordPop = null;
-let popHideTimer = null;
-let popSpeakTimer = null;
-let popAnchor = null;
 
 function setWordForCard(token, list) {
   const clean = token.replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, "");
@@ -921,99 +868,6 @@ function setWordForCard(token, list) {
     if (isOwnWordForm(clean, head, list[i].forms)) return i;
   }
   return null;
-}
-
-function ensureWordPop() {
-  if (wordPop) return wordPop;
-  wordPop = document.createElement("div");
-  wordPop.className = "word-pop";
-  wordPop.hidden = true;
-  wordPop.setAttribute("role", "tooltip");
-  wordPop.innerHTML = `<div class="word-pop-head"><button type="button" class="word-pop-say" aria-label="Listen">🔊</button><b class="word-pop-word"></b><span class="word-pop-pos"></span></div><p class="word-pop-en"></p><p class="word-pop-zh"></p><button type="button" class="word-pop-open"></button>`;
-  document.body.append(wordPop);
-  wordPop.addEventListener("pointerenter", () => clearTimeout(popHideTimer));
-  wordPop.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") hideWordPop(250); });
-  wordPop.querySelector(".word-pop-say").addEventListener("click", event => { event.stopPropagation(); speak(wordPop.dataset.say || ""); });
-  document.addEventListener("pointerdown", event => {
-    if (!wordPop.hidden && !wordPop.contains(event.target) && !event.target.closest(".pop-word")) hideWordPop(0);
-  });
-  // Scrolling: the pop-up stays with the word the mouse (or last tap) is on, and closes once that word is left behind.
-  window.addEventListener("scroll", () => {
-    if (wordPop.hidden) return;
-    const r = popAnchor.getBoundingClientRect();
-    if (popAnchor.matches(":hover") && r.bottom > 0 && r.top < window.innerHeight) placeWordPop(popAnchor);
-    else hideWordPop(0);
-  }, { passive: true });
-  document.addEventListener("keydown", event => { if (event.key === "Escape") hideWordPop(0); });
-  return wordPop;
-}
-
-function showWordPop(anchor, info) {
-  const pop = ensureWordPop();
-  clearTimeout(popHideTimer);
-  popAnchor = anchor;
-  if (info.load) {
-    const load = info.load;
-    delete info.load;
-    Object.assign(info, { english: "Looking up…", chinese: "查詢中…" });
-    load().then(result => {
-      Object.assign(info, result);
-      if (popAnchor === anchor && !pop.hidden) showWordPop(anchor, info);
-    });
-  }
-  pop.dataset.say = info.say;
-  pop.querySelector(".word-pop-word").textContent = info.word;
-  pop.querySelector(".word-pop-pos").textContent = info.pos || "";
-  pop.querySelector(".word-pop-en").textContent = info.english || "";
-  pop.querySelector(".word-pop-zh").textContent = info.chinese || "";
-  const open = pop.querySelector(".word-pop-open");
-  open.hidden = !info.open;
-  open.textContent = info.openLabel || "";
-  open.onclick = info.open ? event => { event.stopPropagation(); hideWordPop(0); info.open(); } : null;
-  pop.hidden = false;
-  placeWordPop(anchor);
-  document.querySelectorAll(".pop-word.active").forEach(el => el.classList.remove("active"));
-  anchor.classList.add("active");
-}
-
-function placeWordPop(anchor) {
-  const pop = wordPop;
-  const r = anchor.getBoundingClientRect();
-  const w = pop.offsetWidth, h = pop.offsetHeight;
-  let left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
-  let top = r.bottom + 8;
-  if (top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 8);
-  if (sentenceWords && r.top - h - 8 >= 8) top = r.top - h - 8; // above the word, so the rest of the sentence stays readable
-  pop.style.left = `${left}px`;
-  pop.style.top = `${top}px`;
-}
-
-function hideWordPop(delay = 200) {
-  clearTimeout(popHideTimer);
-  popHideTimer = setTimeout(() => {
-    if (wordPop) wordPop.hidden = true;
-    document.querySelectorAll(".pop-word.active").forEach(el => el.classList.remove("active"));
-  }, delay);
-}
-
-function bindPopWord(button, info) {
-  button.classList.add("pop-word");
-  button.addEventListener("pointerenter", event => {
-    if (event.pointerType !== "mouse") return;
-    showWordPop(button, info);
-    clearTimeout(popSpeakTimer);
-    popSpeakTimer = setTimeout(() => speak(info.say), 180);
-  });
-  button.addEventListener("pointerleave", event => {
-    if (event.pointerType !== "mouse") return;
-    clearTimeout(popSpeakTimer);
-    hideWordPop(250);
-  });
-  button.addEventListener("click", event => {
-    event.stopPropagation();
-    showWordPop(button, info);
-    speak(info.say);
-  });
 }
 
 function makeSetSentenceNodes(text, list) {
@@ -1029,7 +883,7 @@ function makeSetSentenceNodes(text, list) {
       button.type = "button";
       button.className = "set-word";
       button.textContent = part;
-      bindPopWord(button, {
+      WordPop.bind(button, {
         word: card.word, pos: card.pos, english: card.definition, chinese: card.chinese, say: clean,
         openLabel: "Open this card 看字卡 →",
         open: () => {
@@ -1050,7 +904,7 @@ function makeSetSentenceNodes(text, list) {
       button.type = "button";
       button.className = "set-word other-book";
       button.textContent = part;
-      bindPopWord(button, {
+      WordPop.bind(button, {
         word: head, pos: SETS[set].label(unit), english: definition, chinese, say: clean,
         openLabel: "Open its flashcard 開啟字卡 →",
         open: () => openBarronsCard(head, unit, cardIndex, set)
@@ -1118,62 +972,11 @@ function fillSentence(card) {
   return card.sentence.replace(/_{4,}/g, card.answer || card.word);
 }
 
-function lookupWord(rawWord, card) {
-  const word = normalizeWord(rawWord);
-  const local = localLookup[word];
-  if (local) {
-    setLookup(rawWord, local[0], local[1]);
-    return;
-  }
-  setLookup(rawWord, "Looking up English meaning...", "正在查詢中文意思...");
-  fetchDictionary(word, rawWord);
-}
-
-async function fetchDictionary(word, displayWord) {
-  const { english, chinese } = await queryDictionary(word);
-  setLookup(displayWord, english, chinese);
-}
-
-async function queryDictionary(word) {
-  let english = "No offline entry yet. Use the sentence context and try the Cambridge link on the card.";
-  let chinese = "目前沒有離線中文釋義；可之後加入本地字典。";
-
-  try {
-    const response = await fetch(`https://api.datamuse.com/words?sp=${encodeURIComponent(word)}&md=dp&max=1`, { signal: AbortSignal.timeout(5000) });
-    if (response.ok) {
-      const data = await response.json();
-      const raw = data[0]?.defs?.[0];
-      if (raw) {
-        const [pos, ...rest] = raw.split("\t");
-        english = `${pos} — ${rest.join(" ")}`;
-      }
-    }
-  } catch (error) {
-    english = "English lookup is offline right now.";
-  }
-
-  try {
-    const response = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|zh-TW`, { signal: AbortSignal.timeout(5000) });
-    if (response.ok) {
-      const data = await response.json();
-      if (data.responseData?.translatedText) chinese = data.responseData.translatedText;
-    }
-  } catch (error) {
-    chinese = "中文線上查詢目前無法連線。";
-  }
-
-  return { english, chinese };
-}
-
 function setLookup(word, english, chinese) {
   state.lookupText = word;
   els.lookupWord.textContent = word;
   els.lookupEnglish.textContent = english;
   els.lookupChinese.textContent = chinese;
-}
-
-function normalizeWord(word) {
-  return word.toLowerCase().replace(/^['-]+|['-]+$/g, "");
 }
 
 function speak(text, rate = 0.92) {
