@@ -70,7 +70,7 @@
   let busy = false;
   async function sendNow(manual) {
     const s = snapshot();
-    if (busy || !s.done) { if (manual) alert("還沒有對過答案的題目。請先作答並按「對答案」。"); return; }
+    if (busy || !s.done) { if (manual) alert("還沒有批改過的題目。請先作答（頁面有「對答案」按鈕時，請按一下）。"); return; }
     if (s.sig === lastSent()) { if (manual) alert("這份成績已經送給老師了。"); return; }
     busy = true;
     const extra = s.done < s.total ? "部分作答 " + s.done + "/" + s.total : "";
