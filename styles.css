@@ -1282,3 +1282,7 @@ body[data-set="roots"] .meter span { background: linear-gradient(90deg, #3f7d4a,
 .wf-link-row .syn-label { color: #46306e; }
 .wf-link-chip { border-color: rgba(91,63,140,.35); background: #f1ecf8; color: #46306e; }
 .wf-link-chip:hover { background: #e3d7f5; }
+
+/* Long lesson names in the picker must not make the page wider than a phone screen (it also put the word pop-up off screen) */
+.unit-controls { min-width: 0; max-width: 100%; }
+#unitSelect { min-width: 0; max-width: 100%; }

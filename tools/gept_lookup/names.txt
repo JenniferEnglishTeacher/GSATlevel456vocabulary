@@ -1,0 +1,79 @@
+albert|艾伯特|a boy's or man's name
+alexander|亞歷山大|a boy's or man's name
+amanda|阿曼達|a girl's or woman's name
+anderson|安德森|a family name
+ben|班|a boy's or man's name
+brenda|布蘭達|a girl's or woman's name
+brian|布萊恩|a boy's or man's name
+catherine|凱瑟琳|a girl's or woman's name
+david|大衛|a boy's or man's name
+davis|戴維斯|a family name
+einstein|愛因斯坦（著名物理學家）|Albert Einstein, a famous scientist
+emily|艾蜜莉|a girl's or woman's name
+emma|艾瑪|a girl's or woman's name
+graham|葛拉漢|a boy's or man's name; a family name
+helen|海倫|a girl's or woman's name
+huang|黃（姓氏）|a Chinese family name
+jack|傑克|a boy's or man's name
+jason|傑森|a boy's or man's name
+jenny|珍妮|a girl's or woman's name
+jerry|傑瑞|a boy's or man's name
+jessica|潔西卡|a girl's or woman's name
+jimmy|吉米|a boy's or man's name
+jonathan|強納森|a boy's or man's name
+kevin|凱文|a boy's or man's name
+kevin's|凱文的|belonging to Kevin
+laura|蘿拉|a girl's or woman's name
+lin|林（姓氏）|a Chinese family name
+lincoln|林肯（美國第十六任總統）|Abraham Lincoln, the 16th president of the United States
+linda|琳達|a girl's or woman's name
+lisa|麗莎|a girl's or woman's name
+lucas|盧卡斯|a boy's or man's name
+maria|瑪麗亞|a girl's or woman's name
+mary|瑪麗|a girl's or woman's name
+michael|麥可|a boy's or man's name
+miller|米勒（姓氏）|a family name
+mozart|莫札特（奧地利作曲家）|a famous Austrian composer
+oliver|奧利佛|a boy's or man's name
+peter|彼得|a boy's or man's name
+peter's|彼得的|belonging to Peter
+rachel|瑞秋|a girl's or woman's name
+robert|羅伯特|a boy's or man's name
+robert's|羅伯特的|belonging to Robert
+samuel|山繆|a boy's or man's name
+sarah|莎拉|a girl's or woman's name
+shakespeare|莎士比亞（英國劇作家）|a famous English writer of plays and poems
+tchaikovsky|柴可夫斯基（俄國作曲家）|a famous Russian composer
+teresa|德蕾莎|a girl's or woman's name
+tom|湯姆|a boy's or man's name
+watson|華生|a family name
+alzheimer's|阿茲海默症（的）|a disease that slowly damages memory and thinking
+atlantic|大西洋（的）|the ocean between America and Europe/Africa
+broadway|百老匯（紐約劇院區）|the famous theater area in New York
+california|加州|a state on the west coast of the United States
+changhua|彰化|a county in central Taiwan
+dahu|大湖（苗栗縣）|a township in Miaoli, Taiwan, famous for strawberries
+eiffel|艾菲爾（鐵塔）|the Eiffel Tower is a famous tower in Paris
+eurasia|歐亞大陸|the land area of Europe and Asia together
+fifa|國際足球總會|the organization that runs world soccer
+hollywood|好萊塢|the center of the American movie industry
+hong|香港（Hong Kong）|Hong Kong, a large city in southern China
+kong|香港（Hong Kong）|Hong Kong, a large city in southern China
+kenting|墾丁|a beach area in southern Taiwan
+kyoto|京都|an old city in Japan with many temples
+lala|拉拉（山）|Lala Mountain, in Taoyuan, Taiwan
+louvre|羅浮宮|a famous art museum in Paris
+manhattan|曼哈頓|the central area of New York City
+mediterranean|地中海（的）|the sea between Europe and Africa
+munich|慕尼黑|a large city in southern Germany
+nobel|諾貝爾（獎）|the Nobel Prize is a famous international prize
+pacific|太平洋（的）|the largest ocean in the world
+siberia|西伯利亞|a very cold area of Russia
+taichung|臺中|a large city in central Taiwan
+tainan|臺南|a city in southern Taiwan
+taipei|臺北|the capital city of Taiwan
+taoyuan|桃園|a city in northern Taiwan
+thames|泰晤士河|the river that runs through London
+thanksgiving|感恩節|a holiday when American families eat a big meal together
+tokyo|東京|the capital city of Japan
+york|紐約（New York）|New York, a very large city in the United States

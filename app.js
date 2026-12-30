@@ -1,5 +1,6 @@
 const units = window.FLASHCARD_UNITS;
 const localLookup = window.LOCAL_LOOKUP || {};
+const sentenceWords = window.SENTENCE_WORDS || null; // pop-up meanings for every word of the example sentences
 
 // Which zone this page belongs to (books.js lists every zone: 學測 Level 4/5/6, 國中小2000, …).
 const ZONES = window.VOCAB_ZONES || {};
@@ -246,6 +247,7 @@ function flipCard() {
 function render() {
   const data = units[state.unit];
   const card = currentCard();
+  if (wordPop) hideWordPop(0);
   els.unitTitle.textContent = data.title;
   els.unitSelect.value = state.unit;
   state.flipped = true;
@@ -767,6 +769,17 @@ function makeSentenceNodes(card, text) {
     target.type = "button";
     target.className = "barrons-word target";
     target.textContent = card.answer || card.word;
+    if (sentenceWords) {
+      // "____s" = the plural of the answer (grape + s), shown as one word
+      let after = rest.join(card.answer || card.word);
+      const plural = /^s\b/.test(after);
+      if (plural) after = after.slice(1);
+      if (plural && !/s$/.test(target.textContent)) target.textContent += "s";
+      bindPopWord(target, {
+        word: card.word, pos: `${card.pos} · this card 本字卡`, english: card.definition, chinese: card.chinese, say: target.textContent
+      });
+      return [...makeSentenceNodes(card, before), target, ...makeSentenceNodes(card, after)];
+    }
     target.title = `This card's word: ${card.word}`;
     target.addEventListener("pointerenter", event => {
       if (event.pointerType !== "mouse") return;
@@ -802,6 +815,11 @@ function makeSentenceNodes(card, text) {
         setLookup(card.word, card.lookup.english, card.lookup.chinese);
       });
       button.addEventListener("click", event => { event.stopPropagation(); speak(card.word); });
+      return button;
+    }
+
+    if (sentenceWords) {
+      bindSentenceWord(button, part, card);
       return button;
     }
 
@@ -843,6 +861,28 @@ function makeSentenceNodes(card, text) {
   });
 }
 
+// ---------- Every word of the example sentence: hover or tap = pop-up with 英文／中文 meaning + the word read aloud ----------
+// On for pages that load a word file (g-unitN-words.js, built by tools/gept_lookup/build.py):
+// window.SENTENCE_WORDS = { e: [[word, pos, 中文, English, unit and card index if the word has its own card], …], c: [per card: { form: index in e }] }.
+function bindSentenceWord(button, part, card) {
+  const token = normalizeWord(part);
+  const say = part.replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, "");
+  const map = sentenceWords.c[cards().indexOf(card)] || {};
+  const entry = sentenceWords.e[map[token] ?? map[token.replace(/'s$/, "")]];
+  const info = { word: say, say };
+  if (entry) {
+    const [word, pos, chinese, english, unit, cardIndex] = entry;
+    const same = word.toLowerCase() === say.toLowerCase();
+    Object.assign(info, { word: same ? word : /^[A-Z]/.test(word) ? say : say.toLowerCase(), pos: same ? pos : `${pos} · 原形 ${word}`, english, chinese });
+    if (unit && word !== card.word) {
+      info.openLabel = `Open its flashcard 開啟字卡（${SETCFG.unitName} ${unit}）→`;
+      info.open = () => openBarronsCard(word, unit, cardIndex);
+    }
+  }
+  if (!info.chinese) info.load = () => queryDictionary(token); // not in the word file: look it up online
+  bindPopWord(button, info);
+}
+
 // ---------- Advanced sentence (Units 31–46): shown under the original sentence ----------
 function renderAdvanced(card) {
   let block = document.querySelector("#advancedBlock");
@@ -870,6 +910,7 @@ function renderAdvanced(card) {
 let wordPop = null;
 let popHideTimer = null;
 let popSpeakTimer = null;
+let popAnchor = null;
 
 function setWordForCard(token, list) {
   const clean = token.replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, "");
@@ -894,9 +935,15 @@ function ensureWordPop() {
   wordPop.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") hideWordPop(250); });
   wordPop.querySelector(".word-pop-say").addEventListener("click", event => { event.stopPropagation(); speak(wordPop.dataset.say || ""); });
   document.addEventListener("pointerdown", event => {
-    if (!wordPop.hidden && !wordPop.contains(event.target) && !event.target.closest(".set-word")) hideWordPop(0);
+    if (!wordPop.hidden && !wordPop.contains(event.target) && !event.target.closest(".pop-word")) hideWordPop(0);
   });
-  window.addEventListener("scroll", () => hideWordPop(0), { passive: true });
+  // Scrolling: the pop-up stays with the word the mouse (or last tap) is on, and closes once that word is left behind.
+  window.addEventListener("scroll", () => {
+    if (wordPop.hidden) return;
+    const r = popAnchor.getBoundingClientRect();
+    if (popAnchor.matches(":hover") && r.bottom > 0 && r.top < window.innerHeight) placeWordPop(popAnchor);
+    else hideWordPop(0);
+  }, { passive: true });
   document.addEventListener("keydown", event => { if (event.key === "Escape") hideWordPop(0); });
   return wordPop;
 }
@@ -904,6 +951,16 @@ function ensureWordPop() {
 function showWordPop(anchor, info) {
   const pop = ensureWordPop();
   clearTimeout(popHideTimer);
+  popAnchor = anchor;
+  if (info.load) {
+    const load = info.load;
+    delete info.load;
+    Object.assign(info, { english: "Looking up…", chinese: "查詢中…" });
+    load().then(result => {
+      Object.assign(info, result);
+      if (popAnchor === anchor && !pop.hidden) showWordPop(anchor, info);
+    });
+  }
   pop.dataset.say = info.say;
   pop.querySelector(".word-pop-word").textContent = info.word;
   pop.querySelector(".word-pop-pos").textContent = info.pos || "";
@@ -914,26 +971,33 @@ function showWordPop(anchor, info) {
   open.textContent = info.openLabel || "";
   open.onclick = info.open ? event => { event.stopPropagation(); hideWordPop(0); info.open(); } : null;
   pop.hidden = false;
+  placeWordPop(anchor);
+  document.querySelectorAll(".pop-word.active").forEach(el => el.classList.remove("active"));
+  anchor.classList.add("active");
+}
+
+function placeWordPop(anchor) {
+  const pop = wordPop;
   const r = anchor.getBoundingClientRect();
   const w = pop.offsetWidth, h = pop.offsetHeight;
   let left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
   let top = r.bottom + 8;
   if (top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 8);
+  if (sentenceWords && r.top - h - 8 >= 8) top = r.top - h - 8; // above the word, so the rest of the sentence stays readable
   pop.style.left = `${left}px`;
   pop.style.top = `${top}px`;
-  document.querySelectorAll(".set-word.active").forEach(el => el.classList.remove("active"));
-  anchor.classList.add("active");
 }
 
 function hideWordPop(delay = 200) {
   clearTimeout(popHideTimer);
   popHideTimer = setTimeout(() => {
     if (wordPop) wordPop.hidden = true;
-    document.querySelectorAll(".set-word.active").forEach(el => el.classList.remove("active"));
+    document.querySelectorAll(".pop-word.active").forEach(el => el.classList.remove("active"));
   }, delay);
 }
 
 function bindPopWord(button, info) {
+  button.classList.add("pop-word");
   button.addEventListener("pointerenter", event => {
     if (event.pointerType !== "mouse") return;
     showWordPop(button, info);
@@ -1066,6 +1130,11 @@ function lookupWord(rawWord, card) {
 }
 
 async function fetchDictionary(word, displayWord) {
+  const { english, chinese } = await queryDictionary(word);
+  setLookup(displayWord, english, chinese);
+}
+
+async function queryDictionary(word) {
   let english = "No offline entry yet. Use the sentence context and try the Cambridge link on the card.";
   let chinese = "目前沒有離線中文釋義；可之後加入本地字典。";
 
@@ -1093,7 +1162,7 @@ async function fetchDictionary(word, displayWord) {
     chinese = "中文線上查詢目前無法連線。";
   }
 
-  setLookup(displayWord, english, chinese);
+  return { english, chinese };
 }
 
 function setLookup(word, english, chinese) {
